@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de impacto en caja</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--plano:#f5f5f4;--sup:#fff;--tinta:#191919;--tenue:#666;--linea:#e2e2e0;--s1:#257de0;--s2:#f47230;--neg:#dc3c3d;--pos:#257de0;--foco:#257de0;--aviso:#fbb315}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--plano:#111;--sup:#191919;--tinta:#efefef;--tenue:#9c9c9c;--linea:#333;--s1:#338ced;--s2:#e76624;--neg:#eb6263;--pos:#338ced;--foco:#338ced}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plano);color:var(--tinta);font:15px/1.45 system-ui,sans-serif}
+header{padding:20px 24px 8px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 4px}h3{font-size:14px;margin:18px 0 6px}
+p{margin:4px 0}.t{color:var(--tenue)}.p{font-size:13px}
+.cuerpo{display:grid;grid-template-columns:360px minmax(0,1fr);gap:20px;padding:12px 24px 40px;align-items:start}
+section,aside{background:var(--sup);border:1px solid var(--linea);border-radius:8px;padding:16px;min-width:0}
+main{display:grid;gap:20px;min-width:0}
+aside{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+label{display:grid;grid-template-columns:1fr 140px;gap:8px;align-items:center;margin:7px 0;font-size:14px}
+label.c{grid-template-columns:auto 1fr}
+input,select,button{font:inherit;color:inherit;background:var(--sup);border:1px solid var(--linea);border-radius:6px;padding:5px 8px;width:100%;min-width:0}
+input[type=checkbox]{width:auto}
+input:not([type=checkbox]){text-align:right}input.txt{text-align:left}
+:focus-visible{outline:2px solid var(--foco);outline-offset:1px}
+button{cursor:pointer;width:auto}button.pri{background:#1f5fae;color:#fff;border-color:#1f5fae}
+.bot{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+summary{cursor:pointer;font-weight:600;padding:8px 0}details{border-top:1px solid var(--linea)}details:first-of-type{margin-top:12px}
+.pago{display:grid;grid-template-columns:1fr 1fr;gap:5px;border-bottom:1px solid var(--linea);padding:8px 0}.pago .txt{grid-column:1/-1}
+.dos{display:grid;grid-template-columns:1fr 84px 84px;gap:5px 6px;align-items:center;font-size:13px}
+.dos input{padding:4px 5px}.dos b{text-align:right}
+.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:10px}
+.cifras strong{display:block;font-size:28px;font-weight:650;font-variant-numeric:tabular-nums}.cifras div+div{border-left:1px solid var(--linea);padding-left:20px}
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--linea);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--tenue);font-size:13px}
+tr.tot td{font-weight:650}tr.act td{background:color-mix(in srgb,var(--s1) 10%,transparent)}
+.ley{display:flex;gap:16px;font-size:13px;margin:6px 0}.ley i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--tenue);font-size:12px}svg .v{fill:var(--tinta)}
+.barra:hover rect.m,.barra:focus rect.m{opacity:.75}.barra{outline:none}
+#globo{position:fixed;pointer-events:none;background:var(--tinta);color:var(--sup);padding:7px 10px;border-radius:6px;font-size:13px;display:none;white-space:pre-line;z-index:9}
+ul{margin:6px 0;padding-left:20px}li{margin:5px 0}
+#error{color:var(--neg);font-weight:600}#error:empty,#estado:empty{display:none}
+.tabs{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}.tabs button[aria-pressed=true]{background:var(--tinta);color:var(--sup)}
+.cargando{opacity:.55}
+@media (max-width:900px){.cuerpo{grid-template-columns:minmax(0,1fr);padding:12px}aside{position:static;max-height:none;order:2}.cifras{grid-template-columns:1fr;gap:12px}.cifras div+div{border-left:0;padding-left:0}header{padding:16px 12px 4px}}
+</style>
+</head>
+<body>
+<header><h1>Impacto en mi caja: Ley de Rescate Económico</h1>
+<p class="t" id="origen"></p><p id="error" role="alert"></p></header>
+<div class="cuerpo">
+<aside aria-label="Supuestos"><h2>Supuestos</h2><form id="f"></form>
+<div class="bot"><button type="button" class="pri" id="excel">Exportar a Excel</button><button type="button" id="guardar">Guardar mis datos</button><button type="button" id="volver">Deshacer cambios</button></div>
+<p class="p t" id="estado" role="status"></p></aside>
+<main id="r"></main></div><div id="globo"></div>
+<script>
+const $=s=>document.querySelector(s),MES=["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"];
+const K=["2026","2027_sin_reforma","2027_con_reforma"],SIN=K[1],CON=K[2];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const nf=new Intl.NumberFormat("es-CO",{maximumFractionDigits:0}),$$=x=>(Math.round(x)<0?"−$":"$")+nf.format(Math.abs(Math.round(x)));
+const sg=x=>(Math.round(x)>0?"+":"")+$$(x),pc=(x,d=2)=>x==null?"–":(x*100).toFixed(d).replace(".",",")+"%";
+let D,uvt,uvt0,R,mesK=CON,turno=0,reloj;
+
+const CAMPOS={dependientes_adicionales:"Dependientes, deducción anual (0 a 4)",medicina_prepagada_mes:"Medicina prepagada al mes",intereses_vivienda_mes:"Intereses de vivienda al mes",afc_mes:"AFC al mes",pension_voluntaria_mes:"Pensión voluntaria al mes",compras_factura_electronica:"Compras con factura electrónica",gmf_pagado:"4x1000 pagado",arriendo_mes:"Arriendo al mes",costos_arriendo_mes:"Costos del arriendo al mes",retencion_arriendo:"Retención sobre arriendo (%)",otros_ingresos:"Otros ingresos del año",otros_ingresos_mes:"Mes de otros ingresos",costos_otros_ingresos:"Costos de otros ingresos",retencion_otros:"Retención sobre otros",dividendos:"Dividendos del año",dividendos_mes:"Mes de los dividendos",retencion_dividendos:"Retención sobre dividendos",cesantias_consignadas:"Cesantías consignadas"};
+const TIPOS={salarial:"Salarial",no_salarial:"No salarial (40%)",no_cotiza:"No cotiza",prima_legal:"Prima legal"};
+const PCT=new Set(["aumento_2027","retencion_arriendo"]);
+// Every input is bound to a path inside D; "uvt" is the only legal override.
+const val=p=>p==="uvt"?uvt:p.split("/").reduce((o,k)=>o?.[k],D);
+function pon(p,v){if(p==="uvt"){uvt=v;return}const k=p.split("/"),u=k.pop();const o=k.reduce((o,k)=>o[k],D);if(v===null&&k.at(-1)==="retenciones")delete o[u];else o[u]=v}
+const pct=p=>PCT.has(p.split("/").pop())||p.includes("porcentaje_fijo");
+function inp(p,o={}){const v=val(p),x=v==null?"":pct(p)?+(v*100).toFixed(4):v;
+ return `<input data-p="${p}" type="${o.txt?"text":"number"}" step="any" ${o.txt?'class="txt"':'min="0"'} ${o.nul?"data-nul placeholder='–'":""} value="${esc(x)}" aria-label="${esc(o.a||p)}">`}
+const sel=(p,ops,num)=>`<select data-p="${p}" ${num?"data-num":""} aria-label="${p}">${ops.map(([v,t])=>`<option value="${v}" ${String(val(p))===String(v)?"selected":""}>${t}</option>`).join("")}</select>`;
+const lin=(t,c)=>`<label><span>${t}</span>${c}</label>`,chk=(p,t)=>`<label class="c"><input type="checkbox" data-p="${p}" ${val(p)?"checked":""}><span>${t}</span></label>`;
+const meses=MES.map((m,i)=>[i+1,m]);
+function forma(){
+ const abiertos=[...document.querySelectorAll("#f details")].map(d=>d.open);
+ const h=[lin("Salario mensual 2026",inp("salario_2026")),lin("Aumento 2027 (%)",inp("aumento_2027")),lin("Mes del aumento",sel("mes_aumento",meses,1)),lin("UVT 2027",inp("uvt")),
+ chk("promulgada_en_2026","La ley se promulga antes del 31 de diciembre de 2026"),chk("reforma_pensional","Aplicar la reforma pensional desde abril de 2027"),
+ `<details><summary>Bono, primas y extralegales</summary>${D.pagos.map((p,i)=>`<div class="pago">${inp(`pagos/${i}/concepto`,{txt:1,a:"Concepto"})}${sel(`pagos/${i}/mes`,meses,1)}${sel(`pagos/${i}/tipo`,Object.entries(TIPOS))}<select data-un="${i}" aria-label="Unidad"><option value="salarios" ${"salarios"in p?"selected":""}>Salarios</option><option value="valor" ${"valor"in p?"selected":""}>Pesos</option></select>${inp(`pagos/${i}/${"valor"in p?"valor":"salarios"}`,{a:"Monto"})}<button type="button" data-quita="${i}">Quitar</button></div>`).join("")}<div class="bot"><button type="button" id="mas">Agregar pago</button></div></details>`,
+ `<details><summary>Retención en la fuente</summary>${lin("Procedimiento",sel("procedimiento",[[1,"1, tabla del mes"],[2,"2, porcentaje fijo"]],1))}${lin("Tope del 25%",sel("modo_tope_exenta",[["acumulado","Hasta agotarlo"],["mensual","1/12 por mes"]]))}${chk("recalcular_porcentaje_enero_2027","Recalcular el porcentaje de enero de 2027 con la ley nueva")}
+ <p class="p t">Deje vacío lo que no conozca; el modelo lo calcula.</p><div class="dos"><span></span><b>2026</b><b>2027</b><span>% fijo, enero a junio</span>${["2026","2027"].map(a=>inp(`anios/${a}/porcentaje_fijo/s1`,{nul:1})).join("")}<span>% fijo, julio a dic.</span>${["2026","2027"].map(a=>inp(`anios/${a}/porcentaje_fijo/s2`,{nul:1})).join("")}</div>
+ <h3>Retención practicada en 2026</h3><div class="dos">${MES.map((m,i)=>`<span>${m}</span><span style="grid-column:2/-1">${inp(`anios/2026/retenciones/${i+1}`,{nul:1,a:"Retención de "+m})}</span>`).join("")}</div></details>`,
+ `<details><summary>Deducciones y otros ingresos</summary><div class="dos"><span></span><b>2026</b><b>2027</b><span>Dependiente, deducción mensual del 10%</span>${["2026","2027"].map(a=>`<input type="checkbox" data-p="anios/${a}/dependiente_387" ${val(`anios/${a}/dependiente_387`)?"checked":""} aria-label="Dependiente mensual ${a}">`).join("")}${Object.entries(CAMPOS).map(([k,t])=>`<span>${t}</span>${inp(`anios/2026/${k}`,{a:t+" 2026"})}${inp(`anios/2027/${k}`,{a:t+" 2027"})}`).join("")}</div></details>`,
+ `<details><summary>Declaración y calendario</summary>${lin("Dos últimos dígitos del NIT",inp("nit_dos_digitos",{txt:1,nul:1}))}${lin("Años que lleva declarando",inp("anios_declarando"))}${lin("Saldo pagado en 2026",inp("saldo_declaracion_2025"))}${lin("Anticipo pagado para 2026",inp("anticipo_2026"))}${lin("Patrimonio líquido",inp("patrimonio_liquido"))}${chk("residente_fiscal","Residente fiscal en Colombia en 2026 y 2027")}</details>`];
+ $("#f").innerHTML=h.join("");document.querySelectorAll("#f details").forEach((d,i)=>d.open=abiertos[i]||false)}
+$("#f").addEventListener("submit",e=>e.preventDefault());
+$("#f").addEventListener("input",e=>{const t=e.target,p=t.dataset.p;
+ if(t.dataset.un!==undefined){const x=D.pagos[t.dataset.un],v=x.salarios??x.valor,s=D.salario_2026*(1+D.aumento_2027);delete x.salarios;delete x.valor;x[t.value]=t.value==="valor"?Math.round(v*s):+(v/s).toFixed(4);forma();return pide()}
+ if(!p)return;let v=t.type==="checkbox"?t.checked:t.value;
+ if(t.type==="number"||"num"in t.dataset){if(v===""){if(!("nul"in t.dataset)){v=0}else v=null}else v=pct(p)?+(v/100).toFixed(8):+v}
+ else if(t.type==="text"&&"nul"in t.dataset&&v.trim()==="")v=null;
+ pon(p,v);$("#estado").textContent="";pide()});
+$("#f").addEventListener("click",e=>{const q=e.target.dataset.quita;if(q!==undefined)D.pagos.splice(q,1);else if(e.target.id==="mas")D.pagos.push({concepto:"Otro pago",mes:12,salarios:0,tipo:"no_salarial"});else return;forma();pide()});
+
+const api=(r,b)=>fetch(r,b&&{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});
+function pide(){clearTimeout(reloj);reloj=setTimeout(simula,200)}
+async function simula(){const n=++turno;$("#r").classList.add("cargando");
+ try{const r=await api("/api/simular",{datos:D,uvt_2027:uvt}),j=await r.json();if(n!==turno)return;
+  if(!r.ok){$("#error").textContent=j.error+". Los resultados de abajo son los anteriores.";return}
+  $("#error").textContent="";$("#r").classList.remove("cargando");R=j;pinta()}
+ catch(e){if(n===turno)$("#error").textContent="No hay conexión con el simulador. Revise que siga abierto en la terminal."}}
+
+const tabla=(cab,filas)=>`<div class="tabla"><table><thead><tr>${cab.map(c=>`<th scope="col">${c}</th>`).join("")}</tr></thead><tbody>${filas.map(f=>`<tr class="${f.cl||""}">${f.c.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+const redondo=(x,y,w,h,arriba)=>{const r=Math.min(4,h,w/2);return arriba?`M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`:`M${x},${y}V${y+h-r}Q${x},${y+h} ${x+r},${y+h}H${x+w-r}Q${x+w},${y+h} ${x+w},${y+h-r}V${y}Z`};
+const mill=x=>(x/1e6).toFixed(1).replace(".",",").replace("-","−")+" M";
+function columnas(series,fmt){ // series: [{color, v:[12]}]
+ const W=760,H=230,L=52,B=24,T=16,todo=series.flatMap(s=>s.v),mx=Math.max(0,...todo),mn=Math.min(0,...todo),rango=(mx-mn)||1;
+ const paso=[1,2,2.5,5,10].map(k=>k*10**Math.floor(Math.log10(rango/4))).find(p=>rango/p<=5)||rango,top=Math.ceil(mx/paso-1e-9)*paso,bot=Math.floor(mn/paso+1e-9)*paso;
+ const y=v=>T+(top-v)/((top-bot)||1)*(H-T-B),g=(W-L)/12,w=Math.min(22,(g-12)/series.length);let s="";
+ for(let v=bot;v<=top+paso/2;v+=paso)s+=`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--linea)" stroke-width="${Math.abs(v)<1?1.5:1}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${mill(v)}</text>`;
+ MES.forEach((m,i)=>{const x0=L+g*i+(g-w*series.length-2*(series.length-1))/2;
+  s+=`<g class="barra" tabindex="0" data-g="${esc(fmt(i))}"><rect x="${L+g*i}" y="${T}" width="${g}" height="${H-T-B}" fill="transparent"/>${series.map((q,j)=>{const v=q.v[i],a=y(Math.max(v,0)),h=Math.abs(y(v)-y(0));return h<.5?"":`<path d="${redondo(x0+j*(w+2),a,w,h,v>=0)}" fill="${q.color}"/>`}).join("")}<text x="${L+g*(i+.5)}" y="${H-6}" text-anchor="middle">${m}</text></g>`});
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico por mes; los valores están en la tabla del detalle mensual">${s}</svg>`}
+function barras(filas){const W=760,h=30,L=230,C=130,mx=Math.max(1,...filas.map(f=>Math.abs(f.efecto))),hay=filas.some(f=>f.efecto>0.5),x0=hay?L+C+(W-L-2*C)/2:W-20,an=(hay?(W-L-2*C)/2:W-L-C-20);
+ return `<svg viewBox="0 0 ${W} ${filas.length*h+6}" role="img" aria-label="Desglose del impacto por causa">${filas.map((f,i)=>{const w=Math.abs(f.efecto)/mx*an,y=i*h+6,n=f.efecto<0,x=n?x0-w:x0;return `<g class="barra" tabindex="0" data-g="${esc(f.causa+"\n"+sg(f.efecto))}"><text class="v" x="0" y="${y+14}" style="font-size:13px">${esc(f.causa)}</text>${w>=1?`<rect class="m" x="${x}" y="${y}" width="${w}" height="18" rx="4" fill="var(--${n?"neg":"pos"})"/><rect x="${n?x0-Math.min(4,w/2):x0}" y="${y}" width="${Math.min(4,w/2)}" height="18" fill="var(--${n?"neg":"pos"})"/>`:""}<text class="v" x="${n?x-8:x+w+8}" y="${y+14}" text-anchor="${n||!hay?"end":"start"}" style="font-size:13px">${$$(f.efecto)}</text></g>`}).join("")}<line x1="${x0}" x2="${x0}" y1="2" y2="${filas.length*h}" stroke="var(--tenue)"/></svg>`}
+
+const FILAS=[["Ingresos","ingresos"],["Salud","salud"],["Pensión y solidaridad","pension_solidaridad"],["Renta exenta del 25%","exenta_25"],["Base gravable","base_gravable"],["Impuesto de renta","impuesto"],["Me queda (año gravable)","caja_gravable",1],["Retenciones del año","retenciones"],["Saldo al declarar, se paga el año siguiente","saldo_declaracion"],["Saldo pagado de la declaración anterior","saldo_anterior_pagado"],["Caja del año calendario","caja_calendario",1]];
+function pinta(){const E=R.escenarios,s=E[SIN],c=E[CON],r2=x=>x.resumen,i28=R.impacto_gravable-R.impacto_calendario;
+ const dif=s.meses.map((m,i)=>c.meses[i].caja-m.caja),leg=`<div class="ley"><span><i style="background:var(--s1)"></i>Sin reforma</span><span><i style="background:var(--s2)"></i>Con reforma</span></div>`;
+ const extra=r2(c).anticipo_siguiente||r2(s).anticipo_siguiente?[["Anticipo de renta del año siguiente","anticipo_siguiente"]]:[],ah=E[CON].resumen.ahorro_voluntario?[["Ahorro en AFC y pensión voluntaria, incluido en la caja","ahorro_voluntario"]]:[];
+ const cal=R.calendario,cs=cal.escenarios[SIN],cc=cal.escenarios[CON],av=R.ahorro_voluntario;
+ const fecha=f=>f?new Date(f+"T12:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}):null;
+ const me=E[mesK];
+ $("#r").innerHTML=`
+ <section><h2>Lo que me cuesta la reforma</h2><div class="cifras">
+ <div><span class="t">Por el año gravable 2027</span><strong>${sg(R.impacto_gravable)}</strong><span class="p t">${pc(R.impacto_gravable/r2(s).caja_gravable).replace("-","−")} de lo que me quedaría sin reforma</span></div>
+ <div><span class="t">Se siente durante 2027</span><strong>${sg(R.impacto_calendario)}</strong><span class="p t">Menos salud y más retención</span></div>
+ <div><span class="t">Se siente al declarar en 2028</span><strong>${sg(i28)}</strong><span class="p t">Cambio en el saldo por pagar</span></div></div></section>
+ <section><h2>Comparación anual</h2>${tabla(["Pesos",...K.map(k=>esc(E[k].escenario)),"Efecto de la reforma"],[...FILAS,...extra,...ah].map(([t,k,b])=>({cl:b?"tot":"",c:[t,...K.map(q=>$$(E[q].resumen[k])),sg(r2(c)[k]-r2(s)[k])]})))}
+ <p class="p t">La retención es un anticipo del impuesto. No se suman como costo.</p></section>
+ <section><h2>Caja de cada mes en 2027</h2><p class="t p">Después de aportes y retención, sin el pago de la declaración.</p>${leg}${columnas([{color:"var(--s1)",v:s.meses.map(m=>m.caja)},{color:"var(--s2)",v:c.meses.map(m=>m.caja)}],i=>`${MES[i]} 2027\nSin reforma: ${$$(s.meses[i].caja)}\nCon reforma: ${$$(c.meses[i].caja)}\nDiferencia: ${sg(dif[i])}`)}
+ <h3>Diferencia por mes, con reforma menos sin reforma</h3>${columnas([{color:"var(--neg)",v:dif.map(x=>Math.min(x,0))},{color:"var(--pos)",v:dif.map(x=>Math.max(x,0))}].filter(q=>q.v.some(x=>Math.abs(x)>.5)).slice(0,2),i=>`${MES[i]} 2027\nDiferencia: ${sg(dif[i])}`)}</section>
+ <section><h2>De dónde viene el impacto</h2><p class="t p">Año gravable 2027. Cada causa se mide con las anteriores ya aplicadas.</p>${barras(R.desglose.filter(f=>Math.abs(f.efecto)>.5))}</section>
+ <section><h2>Detalle mensual</h2><div class="tabs">${K.map(k=>`<button type="button" data-mes="${k}" aria-pressed="${k===mesK}">${esc(E[k].escenario)}</button>`).join("")}</div>${me.porcentajes?`<p class="p t">Porcentaje fijo: ${pc(me.porcentajes[0])} de enero a junio y ${pc(me.porcentajes[1])} de julio a diciembre.</p>`:""}
+ ${tabla(["Mes","Pagos","IBC en SMMLV","Tarifa salud","Salud","Pensión y solid.","Exenta 25%","Base retención","Retención","Caja del mes"],[...me.meses.map(m=>({c:[MES[m.mes-1],$$(m.bruto),m.ibc_smlmv.toFixed(2).replace(".",","),pc(m.tarifa_salud,1),$$(m.salud),$$(m.pension+m.solidaridad),$$(m.exenta),$$(m.base_retencion),$$(m.retencion)+(m.observada?" *":""),$$(m.caja)]})),{cl:"tot",c:["Total",...["bruto"].map(k=>$$(me.meses.reduce((a,m)=>a+m[k],0))),"","",...[m=>m.salud,m=>m.pension+m.solidaridad,m=>m.exenta,m=>m.base_retencion,m=>m.retencion,m=>m.caja].map(f=>$$(me.meses.reduce((a,m)=>a+f(m),0)))]}])}
+ ${me.meses.some(m=>m.observada)?`<p class="p t">* Retención tomada de sus datos; las demás son calculadas.</p>`:""}</section>
+ <section><h2>Calendario de caja 2027 y 2028</h2>${tabla(["Mes","Declaración de 2026","Disponible sin reforma","Disponible con reforma","Diferencia"],[...cs.meses.map((m,i)=>({c:[MES[i]+" 2027",m.declaracion?$$(m.declaracion):"–",$$(m.disponible),$$(cc.meses[i].disponible),sg(cc.meses[i].disponible-m.disponible)]})),{cl:"tot",c:["Total 2027",$$(cs.saldo_2026),$$(cs.meses[11].acumulado),$$(cc.meses[11].acumulado),sg(cc.meses[11].acumulado-cs.meses[11].acumulado)]},{c:["Declaración pagada en 2028","–",$$(-cs.saldo_2027),$$(-cc.saldo_2027),sg(cs.saldo_2027-cc.saldo_2027)]}])}
+ <p class="p t">${cal.fecha_2027?`Fechas de declaración: ${fecha(cal.fecha_2027)} y ${fecha(cal.fecha_2028)}. Confírmelas con la DIAN.`:"Escriba los dos últimos dígitos del NIT para ver las fechas."}</p></section>
+ <section><h2>Ahorro posible con AFC o pensión voluntaria</h2>${tabla(["Escenario","Aporte anual máximo útil","Impuesto que baja","Ahorro por cada $100"],K.map(k=>({c:[esc(E[k].escenario),$$(av[k].aporte),$$(av[k].ahorro),"$"+(av[k].ahorro_por_peso*100).toFixed(1).replace(".",",")]})))}<p class="p t">El dinero queda sujeto a permanencia mínima, salvo compra de vivienda. Un retiro anticipado devuelve el beneficio.</p></section>
+ <section><h2>Sensibilidad</h2>${Object.entries(R.sensibilidad).map(([g,f])=>`<h3>${esc(g)}</h3>${tabla(["Caso","Me queda sin reforma","Me queda con reforma","Impacto"],f.map(x=>({cl:x.actual?"act":"",c:[esc(x.caso)+(x.actual?" (actual)":""),$$(x.caja_sin),$$(x.caja_con),sg(x.impacto)]})))}`).join("")}</section>
+ <section><h2>Alertas</h2><ul>${R.alertas.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>${R.pendientes.length?`<h3>Datos por confirmar</h3><ul>${R.pendientes.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}${R.verificacion.length?`<h3>Verificación legal</h3>${`<ul>${R.verificacion.map(v=>`<li><b>${esc(v.punto)}.</b> ${esc(v.estado)}. <span class="t">${esc(v.detalle)}</span></li>`).join("")}</ul>`}`:""}<p class="p t">Los resultados son estimaciones y no reemplazan la revisión de un contador.</p></section>`}
+$("#r").addEventListener("click",e=>{if(e.target.dataset.mes){mesK=e.target.dataset.mes;pinta()}});
+const G=$("#globo");function globo(e){const b=e.target.closest?.(".barra");if(!b){G.style.display="none";return}G.textContent=b.dataset.g;G.style.display="block";const q=b.getBoundingClientRect(),x=e.clientX??q.x+q.width/2,y=e.clientY??q.y+20;G.style.left=Math.max(8,Math.min(x+14,innerWidth-G.offsetWidth-8))+"px";G.style.top=Math.max(8,y-G.offsetHeight-10)+"px"}
+$("#r").addEventListener("mousemove",globo);$("#r").addEventListener("focusin",globo);$("#r").addEventListener("mouseleave",()=>G.style.display="none");
+$("#excel").onclick=async()=>{const r=await api("/api/excel",{datos:D,uvt_2027:uvt});if(!r.ok){$("#error").textContent=(await r.json()).error;return}const a=document.createElement("a");a.href=URL.createObjectURL(await r.blob());a.download="impacto_en_caja.xlsx";a.click();URL.revokeObjectURL(a.href)};
+$("#guardar").onclick=async()=>{const r=await api("/api/guardar",{datos:D}),j=await r.json();$("#estado").textContent=r.ok?`Guardado en datos/${j.archivo}, solo en este equipo.`+(uvt!==uvt0?" La UVT no se guarda; cámbiela en parametros/legales.yaml.":""):j.error;if(r.ok)$("#origen").textContent=`Datos: ${j.archivo}`};
+async function carga(){const j=await(await api("/api/datos")).json();D=j.datos;uvt=uvt0=j.uvt_2027;$("#origen").textContent=j.archivo==="ejemplo.yaml"?"Datos ficticios de ejemplo. Cámbielos y guárdelos para usar los suyos.":`Datos: ${j.archivo}`;forma();simula()}
+$("#volver").onclick=carga;carga();
+</script></body></html>

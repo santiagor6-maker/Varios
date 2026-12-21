@@ -1,0 +1,30 @@
+# Datos FICTICIOS. Copie este archivo a datos/mis_datos.yaml (excluido de git) y edítelo.
+salario_2026: 12000000
+aumento_2027: 0.06
+mes_aumento: 1
+procedimiento: 2                # 1 o 2; pregúntelo en nómina
+modo_tope_exenta: acumulado     # acumulado: el tope anual se agota; mensual: 1/12 por mes
+recalcular_porcentaje_enero_2027: false
+promulgada_en_2026: true        # si es false, los cambios de renta quedan para 2028
+reforma_pensional: false        # Ley 2381 de 2024
+nit_dos_digitos: null           # solo los dos últimos, sin dígito de verificación
+anios_declarando: 3
+saldo_declaracion_2025: 0
+anticipo_2026: 0
+residente_fiscal: true
+
+# tipo: salarial | no_salarial (regla del 40%) | no_cotiza | prima_legal
+# Monto en `salarios` (múltiplos del salario del mes) o en `valor` (pesos).
+pagos:
+  - {concepto: Prima legal junio, mes: 6, salarios: 0.5, tipo: prima_legal}
+  - {concepto: Prima legal diciembre, mes: 12, salarios: 0.5, tipo: prima_legal}
+  - {concepto: Bono por resultados, mes: 2, salarios: 1, tipo: no_salarial}
+
+# Las claves omitidas valen cero. La lista completa está en simcaja/parametros.py (ANIO_VACIO).
+anios:
+  "2026":
+    retenciones: {}             # mes: valor retenido según el desprendible
+    porcentaje_fijo: {s1: null, s2: null}
+  "2027": {}
+
+pendientes: []

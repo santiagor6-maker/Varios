@@ -1,0 +1,7 @@
+# Personal income data: never commit anything here except the fictitious example.
+datos/*
+!datos/ejemplo.yaml
+salidas/
+*.xlsx
+__pycache__/
+.pytest_cache/

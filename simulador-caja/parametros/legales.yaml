@@ -1,0 +1,190 @@
+# Parámetros legales por año y escenario. El código no contiene ningún valor legal.
+# `hereda` copia todo el escenario indicado y luego aplica las claves escritas aquí.
+# Tablas de impuesto: [desde_uvt, tarifa, suma_uvt] -> (base - desde) * tarifa + suma.
+# Tarifas por IBC: [desde_smlmv, incluye_el_límite, tarifa]; se aplica a todo el IBC.
+
+escenarios:
+  "2026":
+    nombre: 2026 real
+    anio: 2026
+    uvt: 52374
+    salario_minimo: 1750905
+    ibc_max_smlmv: 25
+    limite_no_salarial: 0.40          # art. 30 Ley 1393 de 2010
+    pension: 0.04
+    salud: [[0, true, 0.04]]
+    solidaridad:                      # art. 27 Ley 100 de 1993 (Ley 797 de 2003)
+      - [0, true, 0.0]
+      - [4, true, 0.01]
+      - [16, true, 0.012]
+      - [17, false, 0.014]
+      - [18, false, 0.016]
+      - [19, false, 0.018]
+      - [20, false, 0.02]
+    exenta_25: {tarifa: 0.25, tope_uvt: 790}          # art. 206 num. 10 ET
+    tope_conjunto: {tarifa: 0.40, tope_uvt: 1340}     # art. 336 ET
+    dependiente_adicional: {uvt: 72, maximo: 4}       # art. 336 ET, fuera del tope conjunto
+    dependiente_387: {tarifa: 0.10, tope_uvt_mes: 32} # art. 387 ET
+    medicina_prepagada_uvt_mes: 16                    # art. 387 ET
+    intereses_vivienda_uvt_mes: 100                   # arts. 119 y 387 ET (1.200 UVT al año)
+    afc_pension_voluntaria: {tarifa: 0.30, tope_uvt: 3800}  # arts. 126-1 y 126-4 ET
+    factura_electronica: {tarifa: 0.01, tope_uvt: 240}      # art. 336 ET, fuera del tope conjunto
+    gmf_deducible: 0.50                               # art. 115 ET
+    interes_cesantias: 0.12
+    # Parte exenta de cesantías según salario promedio en UVT: [hasta_uvt, parte_exenta]
+    cesantias_exentas: [[350, 1.0], [410, 0.9], [470, 0.8], [530, 0.6], [590, 0.4], [650, 0.2], [null, 0.0]]
+    tabla_renta:                      # art. 241 ET
+      - [0, 0.0, 0]
+      - [1090, 0.19, 0]
+      - [1700, 0.28, 116]
+      - [4100, 0.33, 788]
+      - [8670, 0.35, 2296]
+      - [18970, 0.37, 5901]
+      - [31000, 0.39, 10352]
+    tabla_retencion:                  # art. 383 ET
+      - [0, 0.0, 0]
+      - [95, 0.19, 0]
+      - [150, 0.28, 10]
+      - [360, 0.33, 69]
+      - [640, 0.35, 162]
+      - [945, 0.37, 268]
+      - [2300, 0.39, 770]
+    # integrada: suma a la cédula general, con descuento del art. 254-1 ET.
+    # separada: tarifa propia sobre el exceso.
+    dividendos: {modo: integrada, desde_uvt: 1090, tarifa: 0.19}
+    anticipo_renta: [0.25, 0.50, 0.75]  # art. 807 ET: primer, segundo y siguientes años
+    patrimonio_desde_uvt: 72000       # art. 294-3 ET
+    redondeo_impuesto: 1000
+
+  "2027_sin_reforma":
+    nombre: 2027 sin reforma
+    hereda: "2026"
+    anio: 2027
+    uvt: 55673
+    salario_minimo: 1927746
+
+  # Texto conciliado del PL 477 de 2026 Cámara, 328 de 2026 Senado (20 de diciembre de 2026).
+  "2027_con_reforma":
+    nombre: 2027 con reforma
+    hereda: "2027_sin_reforma"
+    salud:                            # art. 25 de la ley, art. 204 Ley 100 de 1993
+      - [0, true, 0.04]
+      - [3, false, 0.045]
+      - [4, false, 0.055]
+      - [10, false, 0.06]
+      - [20, false, 0.065]
+    exenta_25: {tarifa: 0.25, tope_uvt: 630}          # art. 47
+    tope_conjunto: {tarifa: 0.40, tope_uvt: 1180}     # art. 51
+    dependiente_adicional: {uvt: 40, maximo: 4}       # art. 52
+    dividendos: {modo: separada, desde_uvt: 300, tarifa: 0.10}  # art. 49
+    tabla_renta:                      # art. 48
+      - [0, 0.0, 0]
+      - [720, 0.09, 0]
+      - [1090, 0.19, 33]
+      - [1700, 0.28, 149]
+      - [4100, 0.33, 821]
+      - [8670, 0.35, 2329]
+      - [18970, 0.37, 5934]
+      - [31000, 0.39, 10385]
+    tabla_retencion:                  # art. 53
+      - [0, 0.0, 0]
+      - [65, 0.09, 0]
+      - [95, 0.19, 3]
+      - [150, 0.28, 13]
+      - [360, 0.33, 72]
+      - [640, 0.35, 164]
+      - [945, 0.37, 271]
+      - [2300, 0.39, 772]
+    gmf_deducible: 0.0                # art. 69 de la ley (nuevo art. 115 ET): exige causalidad con la actividad
+    patrimonio_desde_uvt: null        # art. 166 de la ley: deroga el impuesto desde 2027
+
+# Impuestos de período: si la ley se promulga en 2027, estas claves rigen desde 2028
+# (art. 338 de la Constitución) y el escenario con reforma conserva las de 2027 sin reforma.
+claves_de_periodo: [tabla_renta, exenta_25, tope_conjunto, dependiente_adicional, dividendos,
+                    gmf_deducible, patrimonio_desde_uvt]
+
+# Otra ley, interruptor independiente. Reemplaza `solidaridad` desde el mes indicado de 2027.
+reforma_pensional:
+  norma: Ley 2381 de 2024, art. 20
+  anio: 2027
+  desde_mes: 4
+  solidaridad:
+    - [0, true, 0.0]
+    - [4, true, 0.015]
+    - [7, true, 0.018]
+    - [11, true, 0.025]
+    - [19, true, 0.028]
+    - [20, false, 0.03]
+
+# Porcentaje fijo calculado en diciembre de 2025.
+uvt_2025: 49799
+
+# Plazos de la declaración de personas naturales, por últimos dos dígitos del NIT (art.
+# 1.6.1.13.2.15 DUR 1625 de 2016). Grupos de dos NIT: 01-02, 03-04, ..., 99-00.
+plazos_renta:
+  - {mes: 8, primer_dia_habil: 7, grupos: 13}
+  - {mes: 9, primer_dia_habil: 1, grupos: 20}
+  - {mes: 10, primer_dia_habil: 1, grupos: 17}
+festivos:            # [mes, día, se_traslada_al_lunes]
+  - [8, 7, false]
+  - [8, 15, true]
+  - [10, 12, true]
+
+# Estado de cada punto al 21 de diciembre de 2026.
+verificacion:
+  - punto: Sanción
+    estado: Pendiente
+    detalle: El Congreso aprobó la conciliación el 21 de diciembre de 2026. Falta firma y publicación en el Diario Oficial.
+  - punto: Vigencia de los cambios de renta
+    estado: Depende de la fecha de promulgación
+    detalle: >-
+      El art. 166 dice que la ley rige desde su promulgación y no fija el año gravable 2027 para la tabla de renta. Si se
+      promulga en 2027, el art. 338 de la Constitución llevaría los cambios de renta a 2028.
+  - punto: Salud del trabajador
+    estado: Confirmado en el texto conciliado, art. 25
+    detalle: Tramos y tarifas iguales a los del documento base, desde el 1 de enero de 2027 y sobre todo el IBC.
+  - punto: Tabla del art. 241
+    estado: Confirmada en el texto conciliado, art. 48
+    detalle: Igual a la del documento base.
+  - punto: Tabla del art. 383
+    estado: Corregida con el texto conciliado, art. 53
+    detalle: Desde 640 UVT quedó en 35% + 164, 37% + 271 y 39% + 772, no en 39% + 164 como en el proyecto.
+  - punto: Topes de 630 y 1.180 UVT y 40 UVT por dependiente
+    estado: Confirmados en el texto conciliado, arts. 47, 51 y 52
+    detalle: El límite del 40% se mantiene.
+  - punto: Dividendos
+    estado: Confirmados en el texto conciliado, art. 49
+    detalle: 10% sobre lo que exceda 300 UVT, para utilidades ya gravadas en la sociedad. Las no gravadas en ella pagan antes la tarifa del art. 240.
+  - punto: 4x1000
+    estado: Cambia con el texto conciliado, art. 69
+    detalle: Desaparece la deducción del 50% sin causalidad. Un empleado la pierde.
+  - punto: Impuesto al patrimonio
+    estado: Derogado en el texto conciliado, art. 166
+    detalle: Solo importa si el patrimonio líquido llega a 72.000 UVT.
+  - punto: Procedimiento 2 en el primer semestre de 2027
+    estado: Sin regla de transición
+    detalle: >-
+      El texto conciliado no modifica el art. 386 ni ordena recalcular. Se mantiene el porcentaje de diciembre de 2026.
+      Es una lectura del texto; confírmela con nómina o un concepto de la DIAN.
+  - punto: UVT de 2027
+    estado: Pendiente
+    detalle: $55.673 sigue como proyecto de resolución. No se encontró la resolución definitiva.
+  - punto: Salario mínimo de 2027
+    estado: Fuente secundaria
+    detalle: Prensa y firmas reportan el acuerdo en $1.927.746. No se leyó el decreto.
+  - punto: Solidaridad en la reforma pensional
+    estado: Confirmada por búsqueda, sin abrir el documento oficial
+    detalle: >-
+      Art. 20 de la Ley 2381 - 1,5% desde 4 y 1,8% desde 7 hasta menos de 11 salarios mínimos; 2,5% desde 11. Las dos cifras
+      eran ciertas, para tramos distintos. La sentencia C-264 de 2026 fijó la vigencia en el 1 de abril de 2027.
+  - punto: Cesantías, AFC, vivienda, medicina prepagada y factura electrónica
+    estado: Confirmados en el Estatuto Tributario compilado por la DIAN
+    detalle: Arts. 206 num. 4, 126-1, 126-4, 119, 387 y 336 num. 5. La ley nueva no los modifica.
+  - punto: Regla del 40%
+    estado: Vigente, con interpretación en disputa
+    detalle: >-
+      Art. 30 de la Ley 1393 de 2010 y sentencia de unificación 25185 de 2021 del Consejo de Estado. Qué pagos entran al
+      cálculo depende de los pactos de la empresa.
+  - punto: Fechas de la declaración
+    estado: Calculadas
+    detalle: Con la regla de días hábiles del art. 1.6.1.13.2.15 del DUR 1625. La DIAN no ha publicado el calendario de 2027.
