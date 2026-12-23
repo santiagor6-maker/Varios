@@ -60,7 +60,7 @@ for e in evs:
 print(len(evs),{l:sum(e["level"]==l for e in evs) for l in "ABCD"}); print(*err,sep="\n")
 evs.sort(key=lambda e:(e["start"],e["end"],e["title"]))
 with open("events.json","w") as f: f.write("[\n"+",\n".join(json.dumps(e,ensure_ascii=False) for e in evs)+"\n]\n")
-json.dump([dict(w=P.W,snow=P.SNOW,tip=P.SNOWTIP,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
+json.dump([dict(w=P.W,snow=P.SNOW,tip=P.SNOWTIP,note=P.SNOWNOTE,june=P.JUNE,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
 
 # --- workbook, same layout as the previous agenda, expanded ---
 from openpyxl import Workbook
@@ -85,21 +85,24 @@ def add(ws,vals,fill=None,bold=False,h=None):
         if isinstance(v,tuple): c.hyperlink=v[1]; c.font=Font(color=LINK,underline="single")
         if isinstance(c.value,D.date): c.number_format="dd/mm/yyyy"; c.alignment=Alignment(vertical="top",horizontal="left")
         w=ws.column_dimensions[c.column_letter].width
-        if isinstance(c.value,str): lines=max(lines,-(-len(c.value)*1.12//w))
-    ws.row_dimensions[r].height=h or 15.5*lines+4
-def evs3(us,n=4): return [(ids[u]["title"]+(" (sin entradas el 23 dic)" if ids[u].get("sale") else ""),link(ids[u])) for u in us[:n]]+[""]*(n-len(us[:n]))
+        if isinstance(c.value,str): lines=max(lines,-(-len(c.value)//w))
+    ws.row_dimensions[r].height=h or 14.5*lines+4
+def short(t):
+    if len(t)>36: t=re.split(r" \(|: ",t)[0]
+    return t if len(t)<=38 else t[:36].rsplit(" ",1)[0]+"…"
+def evs3(us,n=4): return [(short(ids[u]["title"])+(" (agotado)" if ids[u].get("sale") else ""),link(ids[u])) for u in us[:n]]+[""]*(n-len(us[:n]))
 def price(us): return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:2] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
-ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,30,26,36,36,30,30])
+ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,30,26,40,40,40,40])
 def head(t,color=BLUE):
     ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=11)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
-def BUD(w): return f"{w['budget']} para dos (estimación)" if "budget" in w else "gasto según la semana de nieve"
+def BUD(w): return ("Solo entradas, para dos: " if w['budget'].startswith('desde') else "Total estimado para dos: ")+w['budget'] if "budget" in w else "gasto según la semana de nieve"
 def line(d,m,t,us,fill): 
     e=ids[us[0]] if us else {}
     add(ws,[dt(d) if d else "",DAY[dt(d).weekday()] if d else "",m,t,"",price(us),e.get("way",""),*evs3(us)],fill)
-head("Semana de nieve: "+P.SNOWTIP.split(". ")[0].replace("Mi recomendación","mi recomendación"))
-for a,t,u in P.SNOW: line(None,a,t,[u],"F4F6FA")
-add(ws,["","","Por qué",P.SNOWTIP]+[""]*7,"F4F6FA")
+head("Semana de nieve. "+P.SNOWTIP)
+for o in P.SNOW: add(ws,["","",o["name"]+", "+o["week"],f"Total para dos: {o['total']}. Transporte {o['trip']}, forfaits {o['pas']}, alojamiento {o['bed']}. Te pierdes: {o['miss']}","",ids[o["uid"]]["price"],o["way"],*evs3([o["uid"]])],"F4F6FA")
+add(ws,["","","Cómo se calcula",P.SNOWNOTE]+[""]*7,"F4F6FA")
 for n,w in enumerate(P.W):
     head(f'{w["label"]} · {w.get("title") or w["name"]} · {BUD(w)}')
     vs=w.get("variants"); base="FFFFFF"
@@ -131,5 +134,6 @@ for n,(a,b_,c,us) in enumerate(P.BOOK):
 ws.auto_filter.ref=ws.dimensions
 ws=sheet("Lista pendiente",["Actividad","Propuesta","REAL","Enlace 1","Enlace 2","Enlace 3"],[28,60,22,36,36,36])
 for a,b_,us,l,w in P.WISH: add(ws,[a,b_,""]+([(l[0],l[1])]+[""]*2 if l and not us else evs3(us,3)))
+for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT])
 wb.save("agenda-paris-2027.xlsx")
