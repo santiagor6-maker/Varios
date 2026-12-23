@@ -116,6 +116,17 @@ EXTRA=[
  ev('x-134','Adam Green','musica','2027-02-18','2027-02-18','B',['https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/guides/204147-paris-can-t-miss-concerts-in-february-2026'],venue='Alhambra',area='París 10',priority=3),
  ev('x-135','Croire (?): mentalismo con invitados','escena','2027-03-21','2027-03-21','B',['https://www.sortiraparis.com/en/what-to-see-in-paris/shows/guides/135376-shows-and-plays-to-see-in-february-2026-in-paris'],venue='Théâtre Clavel',area='París 19',dates_note='Nueve noches entre noviembre y el 21 de marzo, la última. Es en francés.',priority=3),
  ev('x-136','Thunder From Down Under','escena','2027-02-27','2027-02-27','B',['https://www.sortiraparis.com/en/what-to-see-in-paris/shows/guides/135376-shows-and-plays-to-see-in-february-2026-in-paris'],venue='Casino de Paris',area='París 9',time='20:00',price='Desde 30 €',priority=3),
+ ev('x-137','Centre Pompidou Francilien: apertura con «150 000 !»','expo','2027-03-01','2027-05-31','B',['https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/358450-the-centre-pompidou-francilien-the-150-000-exhibition-is-taking-shape-in-massy', 'https://www.centrepompidou.fr/fr/le-centre-pompidou/action-territoriale/centre-pompidou-francilien-fabrique-de-lart-a-massy'],venue='Centre Pompidou Francilien',area='Massy (Essonne)',date_flex='abre en marzo, día sin anunciar',dates_note='Abre en marzo de 2027. El día exacto, el horario y el precio no están publicados.',price='Sin publicar',why='El Pompidou de París está en obras; aquí abre sus almacenes y su taller al público, con una primera gran exposición.',priority=1),
+ ev('x-138','Ezra Collective: jazz de Londres para bailar','musica','2027-02-24','2027-02-24','C',['https://75.agendaculturel.fr/concert/ezra-collective.html', 'https://www.jds.fr/paris/concerts/ezra-collective-1639305_A'],venue='Zénith Paris - La Villette',area='París 19',time='20:00',price='42 a 48 €',why='Jazz con afrobeat y ritmos caribeños, muy bailable.',priority=1),
+ ev('x-139','Chaillot Expérience: los 50 años del Pompidou','escena','2027-03-19','2027-03-20','B',['https://www.paris.fr/evenements/chaillot-experience-chaillot-x-pompidou-112564'],venue='Chaillot, Théâtre national de la Danse',area='París 16',price='8 a 12 €',why='Danza, talleres y visitas en el teatro frente a la Torre Eiffel, con una sola entrada para el día.',priority=2),
+ ev('x-140','The Belt, Ambiguous Dance Company','escena','2027-03-31','2027-04-03','B',['https://www.paris.fr/evenements/the-belt-de-ambiguous-dance-company-112571'],venue='Parc de la Villette',area='París 19',why='La compañía surcoreana, con Chaillot fuera de su sala por obras.',priority=3),
+ ev('x-141','Ópera: The Fairy Queen, de Purcell','escena','2027-03-23','2027-03-23','C',['https://www.music-opera.com/fr/salle/versailles-opera-royal.html'],venue='Opéra Royal del Palacio de Versalles',area='Versalles',price='Desde 68 €',why='Ópera barroca en el teatro de madera del palacio.',priority=2),
+ ev('x-142','Le Bourgeois gentilhomme, con música de Lully','escena','2027-05-11','2027-05-16','C',['https://www.music-opera.com/fr/salle/versailles-opera-royal.html'],venue='Opéra Royal del Palacio de Versalles',area='Versalles',price='Desde 92 €',why='Molière con orquesta barroca, en el teatro real y dirigido por Denis Podalydès.',priority=2),
+ ev('x-143',"L'Avare, de Molière",'escena','2027-02-13','2027-03-09','B',['https://www.sortiraparis.com/en/what-to-see-in-paris/theater/articles/315836-the-miser-at-the-comedie-francaise-six-performances-from-december-19-to-january-2'],venue='Comédie-Française, Salle Richelieu',area='París 1',dates_note='En cartel desde el 30 de noviembre. Se alterna con otras obras: mira qué días toca.',why='El clásico francés en la compañía de Molière; es en francés.',priority=2),
+ ev('x-144',"L'École de danse, de Goldoni",'escena','2027-02-13','2027-03-22','B',['https://actualitte.com/article/132000/theatre/comedie-francaise-une-saison-2026-2027-entre-moliere-ernaux-et-leila-slimani'],venue='Comédie-Française, Salle Richelieu',area='París 1',dates_note='Hasta el 22 de marzo, en alternancia con otras obras.',priority=3,why='Comedia italiana sobre una academia de baile, en francés.'),
+ ev('x-145','Berlin mon garçon, de Marie NDiaye','escena','2027-02-24','2027-03-26','B',['https://actualitte.com/article/132000/theatre/comedie-francaise-une-saison-2026-2027-entre-moliere-ernaux-et-leila-slimani'],venue='Théâtre du Vieux-Colombier',area='París 6',priority=3),
+ ev('x-146','La Fournaise, de Ananda Devi','escena','2027-02-13','2027-03-14','B',['https://actualitte.com/article/132000/theatre/comedie-francaise-une-saison-2026-2027-entre-moliere-ernaux-et-leila-slimani'],venue='Studio-Théâtre de la Comédie-Française',area='París 1',priority=3),
+ ev('x-147',"Vampire's Mountain, de Philippe Quesne",'escena','2027-03-20','2027-04-04','C',['https://75.agendaculturel.fr/theatre/vampire-s-mountain.html'],venue="Odéon-Théâtre de l'Europe",area='París 6',dates_note='Otra agenda da el inicio el 21 de marzo.',priority=3),
  ev("x-20","Eurostar París–Ámsterdam","practico",*ALL,"B",["https://www.eurostar.com/rw-en/travel-info/travel-planning/eurostar-fares-and-fees","https://thelocal.fr/20261214/eurostar-loses-monopoly-on-amsterdam-paris-train-line"],venue="Gare du Nord",area="París 10",dates_note="El trayecto dura desde 3 h 20. No pude comprobar la disponibilidad del 16 al 18 de abril.",price="Desde 35 € por trayecto; sube a 55–135 € al agotarse lo barato",booking="Compra cuanto antes. GoVolta vende un tren más lento desde 19 €.",why="Baja en Schiphol si duermes en Leiden o Haarlem.",priority=2),
  ev("x-21","Autobús y entrada combinada a Keukenhof","practico","2027-03-18","2027-05-09","C",["https://holland-explorer.com/combiticket-keukenhof/","https://www.amsterdamtips.com/keukenhof-transport"],venue="Línea 850 desde Haarlem, 854 desde Leiden",area="Lisse",dates_note="Precio visto en un revendedor; otra web dice que el de 2027 saldrá poco antes de la temporada.",price="33,50 € por persona, entrada y autobús",why="Evita el coche en el fin de semana con más tráfico.",priority=2),
  ev("x-22","Tren a Chaumont-sur-Loire","practico",*ALL,"B",["https://www.sncf-connect.com/en-en/train/timetables/paris/onzain","https://www.ter.sncf.com/centre-val-de-loire/decouvrir/pack-remi-3-en-1/domaine-chaumont"],venue="Paris-Austerlitz – Onzain",area="Valle del Loira",dates_note="Entre 1 h 33 y 2 h 10 según el tren (horarios de 2026). La estación está a unos 20 minutos a pie del castillo.",price="Entrada al dominio: 21 € en 2026, 17 € con el pack de tren",why="Llegas sin coche a jardines y castillo.",priority=2),
@@ -152,6 +163,7 @@ PATCH={
  "6-45":dict(booking="La web del estadio mostraba venta para las tres fechas el 23 de diciembre; Sortiraparis dice que en otras webs ya no quedan entradas normales. Compruébalo cuanto antes."),
  "1-08":dict(date_flex="venta dudosa",booking="La web del estadio mantiene el botón de reserva, pero la federación no tenía entradas de venta general el 23 de diciembre. Puede abrir más adelante: vigila billetterie.ffr.fr y su reventa oficial."),
  "6-79":dict(dates_note="La taquilla en línea muestra pases hasta el 28 de febrero y alguna agenda, hasta el 28 de marzo; otras guías la terminan el 31 de diciembre. Confirma antes de contar con ella.",priority=2),"4-01":dict(dates_note="Domingo 14 de febrero según varias guías; otra da como probable el domingo 7. La fecha oficial y el recorrido se anuncian en enero."),**{k:dict(price=v) for k,v in {'6-59': '39 a 119 €', '2-29': 'Sin tarifa oficial; una agenda, desde 46 €', '7-01': 'Visita libre, 14 €', '7-15': 'De pie, gratis con reserva; tribuna, 28 € en 2026', '3-x01': '18 €, reducida 10 € (tarifa habitual)', '1-21': 'Sin publicar hasta el sorteo', '1-31': 'Sin publicar hasta el sorteo', '1-42': 'Sin publicar hasta el sorteo', '1-50': 'Sin publicar', '7-12': 'Sin publicar', '6-68': 'Sin publicar', '6-67': 'Varía según el concierto', '4-16': 'Varía según el monumento', '2-05': 'Sin publicar; pistas anexas, 39 € en 2026'}.items()},"6-08":dict(price="25 a 145 €; plazas de 10 y 12 € con muy mala visibilidad"),"6-11":dict(price="35 a 175 €; plazas de 10 y 12 € con muy mala visibilidad"),"6-12":dict(price="25 a 145 €; plazas de 10 y 12 € con muy mala visibilidad"),"2-20":dict(date_flex="puede cambiar por las elecciones",dates_note="Fecha oficial: domingo 11 de abril. El 23 de diciembre se adelantó a ese mismo día la primera vuelta presidencial, así que la carrera puede moverse. No reserves todavía."),
+ "x-62":dict(level="B",price="10 € anticipada",src=["https://www.paris.fr/evenements/la-cumbia-del-infinito-129630","https://75.agendaculturel.fr/concert/la-cumbia-del-infinito.html"]),
  "6-06":dict(price="30 a 100 € en la web del teatro el 23 de diciembre",why="La mejor puerta de entrada a la ópera: cómica, colorida y muy melódica."),"6-17":dict(way="unos 50 min, metro 1 y 5"),
  "7-49":dict(title="Semana en Suiza: mejores fechas"),
  "5-32":dict(booking="Compra en ludiverse-paris.com, después de confirmar la fecha en esa web."),"6-55":dict(booking="HelloAsso. Las entradas no se devuelven: confirma cartel y fecha antes de pagar."),"6-19":dict(price="13 a 58 €"),
@@ -163,7 +175,7 @@ SPORT=[("Balonmano",r"handball|balonmano|starligue"),("Fútbol",r"ligue 1|ligue 
  ("Atletismo y carreras",r"atletismo|marat|semi de paris|trail|10k|run\b|course du grand|indoor \(atl|carrera"),("Ciclismo",r"parís-niza|roubaix|tour de|vélo"),
  ("Motor",r"motor|heures|motogp|f1|kart|montlhéry|tour auto"),("Hockey",r"hockey"),("Voleibol",r"voleibol"),("Combate",r"mma|fighting|jiu"),("Golf",r"golf")]
 OUT={"6-34","6-x11","6-37","2-53"}  # sold out per the record itself; booking text already says what is left
-LATIN={"x-100","x-50","x-51","x-58","x-59","x-60","x-61","x-62","x-65","x-66","x-67","x-68","x-69","x-70","x-74","6-23","6-24","6-22","6-x04","6-50","6-51","6-52","6-53","6-54","6-55","x-03","x-04","x-33","6-56","x-35","x-36","x-37"}
+LATIN={"x-100","x-138","x-50","x-51","x-58","x-59","x-60","x-61","x-62","x-65","x-66","x-67","x-68","x-69","x-70","x-74","6-23","6-24","6-22","6-x04","6-50","6-51","6-52","6-53","6-54","6-55","x-03","x-04","x-33","6-56","x-35","x-36","x-37"}
 SYN=[(r"marat[óo]n|marathon","maraton marathon"),(r"magia|magie|mago|ilusion|illusion|mentalis","magia mago ilusionismo"),(r"impresionis|impressionnis|monet|renoir|liebermann|orangerie","impresionismo impresionista"),(r"musical\b|singin|roi lion|kinky boots|the rise","musical comedia musical"),(r"flamenc","flamenco flamenca"),(r"vallenato|cumbia|colombian","colombia colombiano colombiana"),(r"\bjazz","jazz"),(r"kart","karts karting kart"),(r"ballet|danza\b|dance\b|baile|bailar","danza ballet baile"),(r"circo|cirque","circo cirque"),(r"vinos?\b|vins?\b|wine|viñador","vino vinos cata degustacion"),(r"escape","escape room"),(r"juegos","juegos de mesa"),(r"salsa|cumbia|colombian|cuban|reguetón|brasileñ|mariachi","latino latina musica latina"),(r"castillo|château","castillo castillos"),(r"ópera","opera"),(r"brocante|antigüedades|vintage|pulgas","mercadillo mercado rastro brocante"),(r"cerezo|hanami","sakura cerezos"),(r"disney|astérix|acclimatation|folies gruss|circo|cirque|puy du fou|zoo|harry potter","ninos familia"),(r"nieve en","esqui ski nieve"),(r"reguetón|karol","reggaeton regueton")]
 CATKW=dict(musica="concierto concert musica",expo="exposicion museo",juegos="juego",salon="feria salon",escena="espectaculo")
 SPKW={"Fútbol":"football futbol partido","Baloncesto":"basket basketball partido","Rugby":"partido","Balonmano":"handball partido","Voleibol":"voley partido","Hípica":"caballo caballos carrera","Tenis y pádel":"tenis","Atletismo y carreras":"correr running"}
@@ -177,6 +189,56 @@ WAY=[(r"plenitude|4 temps","A pie desde La Défense"),(r"jean-bouin","unos 40 mi
  (r"montreuil","unos 50 min, RER A y metro 9"),(r"grand parquet|fontainebleau","unos 1 h 20, RER A, tren R y autobús"),(r"zingaro","unos 50 min, RER A y metro 7"),(r"carreau du temple","unos 35 min, RER A y metro 3"),(r"cirque d'hiver","unos 35 min, RER A y metro 8"),
  (r"jacquemart","unos 25 min, metro 1 y a pie"),(r"gaveau|pleyel","unos 20 min, metro 1 y a pie"),(r"châtelet","unos 20 min, RER A directo"),(r"cigale","unos 30 min, RER A y metro 12"),(r"notre-dame","unos 25 min, RER A y a pie"),(r"l'olympia","unos 20 min, RER A hasta Auber y a pie"),(r"palais des congrès","unos 15 min, metro 1 directo"),(r"institut du monde arabe|jussieu|saint-bernard","unos 35 min, RER A y metro 7"),(r"luxembourg","unos 35 min, RER A y RER B")]
 DEAD={"https://www.paris.fr/evenements/the-rise-123594"}  # 404 on 23 Dec
+WAYID={'7-12': 'unas 2 h, RER A y RER D hasta La Ferté-Alais, y lanzadera del festival (en 2025 iba de 8:00 a 13:00)',
+ '4-18': 'unas 1 h 20, RER A y D hasta Gare du Nord, tren TER de 25 min y 25 min a pie',
+ '7-04': 'unas 2 h, RER A, tren R hasta Melun y taxi; una guía cita también un autobús desde París, con reserva',
+ '2-62': 'mejor en coche, unos 45 min; sin tren cercano',
+ 'x-12': 'mejor en coche o taxi, unos 40 min; la estación más próxima, Chilly-Mazarin (RER C), queda a 2,7 km',
+ 'x-11': 'unos 50 min, RER A y metro 9',
+ '7-01': 'unas 2 h, tren de Saint-Lazare a Vernon y lanzadera',
+ '7-11': 'alrededor de 1 h, RER A directo',
+ '7-14': 'casi 3 h, tren desde Austerlitz hasta Onzain y lanzadera',
+ 'x-23': 'unas 2 h 45, tren desde Austerlitz',
+ '5-45': 'alrededor de 1 h 30 en tren por Saint-Lazare; más rápido en coche',
+ '3-49': 'unos 45 min, tren L hasta Versailles Rive Droite y a pie',
+ '4-11': 'unos 45 min, tren L hasta Versailles Rive Droite y a pie',
+ '4-28': 'unos 45 min, tren L hasta Versailles Rive Droite y a pie',
+ 'x-141': 'unos 45 min, tren L hasta Versailles Rive Droite y a pie',
+ 'x-142': 'unos 45 min, tren L hasta Versailles Rive Droite y a pie',
+ '3-13': 'unos 25 min, metro 1 y 9',
+ '3-26': 'unos 25 min, metro 1 y 9',
+ '3-27': 'unos 25 min, metro 1 y 9',
+ '3-23': 'unos 30 min, metro 1 y 9 y a pie',
+ '3-37': 'unos 20 min, metro 1 directo',
+ '3-38': 'unos 20 min, metro 1 directo',
+ '3-62': 'unos 30 min, metro 1 y a pie',
+ '3-63': 'unos 30 min, metro 1 y a pie',
+ '3-64': 'unos 25 min, RER A y metro 8 o 9',
+ '3-x02': 'unos 30 min, RER A y metro 14',
+ '1-04': 'unos 30 min, RER A y metro 14',
+ '1-15': 'unos 30 min, RER A y metro 14',
+ '1-20': 'unos 30 min, RER A y metro 14',
+ '4-01': 'unos 40 min, RER A y metro 14 hasta Olympiades',
+ '4-07': 'unos 35 min, RER A y RER B',
+ '2-07': 'unos 10 min, RER A o metro 1 hasta Étoile',
+ '5-01': 'unos 45 min, RER A hasta Joinville-le-Pont y a pie',
+ '4-x12': 'unos 30 min, metro 1 y a pie',
+ '6-56': 'unos 35 min, tranvías T2 y T3a',
+ '6-57': 'unos 35 min, RER A y metro 4',
+ '6-75': 'unos 20 min, RER A directo',
+ '6-x37': 'unos 35 min, RER A y RER B',
+ 'x-53': 'unos 25 min, RER A y metro 8 o 9',
+ 'x-55': 'unos 25 min, metro 1 y a pie',
+ 'x-66': 'unos 50 min, metro 1 y 5',
+ '4-x06': 'unos 40 min, metro 1 y 4',
+ '4-24': 'unos 30 min, metro 1 y 2',
+ 'x-137': 'cerca de 1 h, RER A y RER B hasta Les Baconnets',
+ 'x-139': 'unos 25 min, RER A o metro 1 y metro 6',
+ 'x-143': 'unos 20 min, metro 1 directo',
+ 'x-144': 'unos 20 min, metro 1 directo',
+ 'x-146': 'unos 20 min, metro 1 directo',
+ 'x-145': 'unos 30 min, metro 1 y 4',
+ 'x-147': 'unos 30 min, RER A y metro 4'}
 def enrich(e):
     e["src"]=[u for u in e["src"] if u not in DEAD]
     if e.get("book_url") in DEAD: del e["book_url"]
@@ -203,4 +265,5 @@ def enrich(e):
     if e["category"]!="escapada" and not many:
         for r,w in WAY:
             if re.search(r,(e.get("venue") or "").lower()): e["way"]=w; break
+    if e["id"] in WAYID: e["way"]=WAYID[e["id"]]
     return e

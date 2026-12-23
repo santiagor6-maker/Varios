@@ -161,6 +161,10 @@
     },
     "week": [
      [
+      "Ezra Collective, jazz para bailar, el miércoles 24 en el Zénith",
+      "x-138"
+     ],
+     [
       "Werther en la Bastilla el 22 o el 25 de febrero",
       "6-01"
      ],
@@ -223,7 +227,7 @@
        [
         "2027-02-27",
         "Sábado, 21:30",
-        "Cumbia Ya!, orquesta colombiana de once músicos, en el Studio de l'Ermitage. Compra pronto: caben unas 250 personas.",
+        "Cumbia Ya!, orquesta colombiana de once músicos, en el Studio de l'Ermitage. Compra pronto, caben unas 250 personas, y confirma la fecha con la sala. Si falla, una agenda anuncia otra el 27 de marzo.",
         [
          "x-59"
         ]
@@ -368,6 +372,10 @@
      ]
     ],
     "week": [
+     [
+      "L'Avare en la Comédie-Française, hasta el martes 9",
+      "x-143"
+     ],
      [
       "Orchestra Baobab, el miércoles 10 en el Casino de Paris",
       "x-100"
@@ -614,6 +622,10 @@
     ],
     "week": [
      [
+      "Estreno del Centre Pompidou Francilien en Massy, con el día por anunciar",
+      "x-137"
+     ],
+     [
       "CLaP, cine latinoamericano, desde el martes 30",
       "x-70"
      ],
@@ -736,9 +748,10 @@
      [
       "2027-04-10",
       "Sábado, 9:30–16:00",
-      "Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. Confirma la fecha en su web antes de comprar. Sal antes de las 16:00.",
+      "Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. Confirma la fecha en su web antes de comprar. Si cambia, hay noche de juegos gratis de La Vie en Jeux todos los miércoles. Sal antes de las 16:00.",
       [
-       "5-32"
+       "5-32",
+       "5-x04"
       ]
      ],
      [
@@ -999,7 +1012,7 @@
      [
       "2027-05-02",
       "Domingo, mañana",
-      "Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva y mira cómo llegar, porque queda al sur de París, cerca de Orly.",
+      "Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva. Queda al sur de París, cerca de Orly, y sin coche conviene un taxi desde la estación.",
       [
        "x-12"
       ]
@@ -1092,6 +1105,10 @@
      ]
     ],
     "week": [
+     [
+      "Molière y Lully en el teatro del Palacio de Versalles, del 11 al 16",
+      "x-142"
+     ],
      [
       "Kurt Elling, voz de jazz, el martes 11",
       "x-76"
@@ -1229,9 +1246,10 @@
      [
       "2027-05-22",
       "Sábado, noche",
-      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor. La entrada no se devuelve: confirma el cartel antes de pagar. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas: si aparece una, cambia el plan.",
+      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor. La entrada no se devuelve: confirma el cartel antes de pagar. Si no se celebra, la Noche de los Museos es ese mismo sábado y es gratis. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas: si aparece una, cambia el plan.",
       [
        "6-55",
+       "3-74",
        "6-23"
       ]
      ],
@@ -1319,7 +1337,7 @@
      [
       "2027-05-30",
       "Domingo",
-      "Roland-Garros si tienes pista. Si no, Festival Jogging en el Carreau du Temple, con entrada libre.",
+      "Roland-Garros si tienes entrada. Si no, Festival Jogging en el Carreau du Temple, con entrada libre.",
       [
        "2-05",
        "4-x11"
@@ -1387,7 +1405,7 @@
    }
   ],
   "tip": "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte.",
-  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, 396 € según una agencia. Los alojamientos de Andorra y Sierra Nevada son estimación mía. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia.",
+  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, 396 € según una agencia. Los precios de alojamiento son estimación mía: comprueba el de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos.",
   "june": [
    [
     "Suiza, del 19 al 26",
