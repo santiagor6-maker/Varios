@@ -70,8 +70,11 @@
       "6-x37"
      ]
     ],
-    "rain": "6-58",
-    "free": "4-01",
+    "rain": [
+     "El desfile es al aire libre. A cubierto, Bruselas 1900 en el Petit Palais.",
+     "3-10"
+    ],
+    "free": "5-01",
     "study": [
      "Una hora de velas y música en el Grand Rex",
      "6-77"
@@ -80,13 +83,14 @@
    {
     "id": "f02",
     "label": "19–21 feb",
-    "name": "Caballos y rugby",
+    "name": "Zingaro",
     "start": "2027-02-19",
     "end": "2027-02-21",
     "cost": "alto",
     "variants": {
      "a": {
       "away": "alts",
+      "name": "Vuelta de la nieve",
       "title": "Vuelta de la nieve",
       "slots": [
        [
@@ -129,7 +133,7 @@
        [
         "2027-02-20",
         "Sábado, 19:30",
-        "Teatro ecuestre Zingaro en Aubervilliers: es de lo más singular de la temporada.",
+        "Teatro ecuestre Zingaro en Aubervilliers, de lo más singular de la temporada. La fecha solo aparece en webs de venta: confirma el pase antes de pagar.",
         [
          "6-79"
         ]
@@ -159,7 +163,10 @@
       "3-37"
      ]
     ],
-    "rain": "3-10",
+    "rain": [
+     "Todo es a cubierto salvo el rugby. Tarde alternativa en la Alhambra del Instituto del Mundo Árabe.",
+     "3-42"
+    ],
     "free": "3-64",
     "study": [
      "Marie Laurencin en el Luxemburgo: abre todos los días",
@@ -175,31 +182,39 @@
     "cost": "alto",
     "variants": {
      "a": {
-      "title": "Circo, Billie Holiday y PSG–Lens",
+      "title": "Billie Holiday, circo y PSG–Lens",
       "slots": [
        [
         "2027-02-26",
         "Viernes, hasta las 21:00",
-        "Vallotton abre ese día en el Jacquemart-André.",
+        "Nocturna del Louvre con «L'Objet», recién inaugurada.",
         [
-         "3-19"
+         "3-01"
         ]
        ],
        [
         "2027-02-27",
-        "Sábado, primera hora de la tarde",
-        "Cirque d'Hiver Bouglione, pendiente en tu lista. Elige el pase más temprano: el concierto empieza a las 18:00.",
+        "Sábado, 10:00",
+        "Exposición de Billie Holiday en la Philharmonie, con reserva. Los conciertos de ese fin de semana ya no mostraban entradas: mira si hay devoluciones.",
+        [
+         "6-17",
+         "6-x03"
+        ]
+       ],
+       [
+        "2027-02-27",
+        "Sábado, tarde",
+        "Cirque d'Hiver Bouglione, pendiente en tu lista. Termina una semana después.",
         [
          "6-78"
         ]
        ],
        [
         "2027-02-27",
-        "Sábado, 18:00",
-        "Homenaje a Billie Holiday en la Philharmonie; llega antes y ve la exposición.",
+        "Sábado, noche",
+        "Concierto en uno de los clubes de la rue des Lombards. El programa de primavera aún no ha salido.",
         [
-         "6-x03",
-         "6-17"
+         "6-x38"
         ]
        ],
        [
@@ -257,21 +272,24 @@
       "5-06"
      ]
     ],
-    "rain": "6-x34",
-    "free": "3-63",
+    "rain": [
+     "El plan ya es a cubierto. Si te sobra tiempo en La Villette, la muestra de magia está al lado de la Philharmonie.",
+     "3-32"
+    ],
+    "free": "3-64",
     "study": [
-     "Dee Dee Bridgewater, domingo a las 19:00",
-     "6-16"
+     "Vallotton en el Jacquemart-André, hora y media",
+     "3-19"
     ]
    },
    {
     "id": "f04",
     "label": "5–7 mar",
-    "name": "Todo gratis",
+    "name": "Louvre y Chatou",
     "start": "2027-03-05",
     "end": "2027-03-07",
     "cost": "bajo",
-    "title": "Louvre, Chatou y Versalles casi gratis",
+    "title": "Louvre y Versalles gratis, Chatou y baloncesto",
     "slots": [
      [
       "2027-03-05",
@@ -302,7 +320,7 @@
      [
       "2027-03-07",
       "Domingo, primera hora",
-      "Versalles gratis por última vez en la temporada; aprovecha el último día de Marie-Antoinette de Sofia Coppola.",
+      "Versalles gratis por última vez en la temporada, con franja reservada. Primero el palacio y, desde las 12:00, el Petit Trianon: es el último día de la muestra de Sofia Coppola.",
       [
        "3-68",
        "3-50"
@@ -331,7 +349,10 @@
       "1-21"
      ]
     ],
-    "rain": "6-59",
+    "rain": [
+     "En lugar de Chatou, último fin de semana de Fayet en la Fondation Louis Vuitton.",
+     "3-11"
+    ],
     "free": "2-18",
     "study": [
      "Primer domingo gratis en Orsay o la Orangerie, con reserva",
@@ -341,7 +362,7 @@
    {
     "id": "f05",
     "label": "12–14 mar",
-    "name": "Fuego y son cubano",
+    "name": "Eliades Ochoa",
     "start": "2027-03-12",
     "end": "2027-03-14",
     "cost": "medio",
@@ -375,7 +396,7 @@
      [
       "2027-03-14",
       "Domingo",
-      "Feria de vinos en Saint-Germain-en-Laye. Chatou queda en la misma rama del RER A y ese es su último día.",
+      "Feria de vinos en Saint-Germain-en-Laye. Ya conoces la ciudad; esta vez vas a catar, en las antiguas caballerizas reales. Si no fuiste a Chatou, queda de camino y es su último día.",
       [
        "5-14",
        "5-08"
@@ -396,8 +417,11 @@
       "4-07"
      ]
     ],
-    "rain": "6-30",
-    "free": "3-64",
+    "rain": [
+     "En lugar de Chatou, biombos japoneses en el Guimet.",
+     "3-26"
+    ],
+    "free": "3-62",
     "study": [
      "Exposición sobre tenis femenino en Roland-Garros",
      "3-52"
@@ -406,7 +430,7 @@
    {
     "id": "f06",
     "label": "19–21 mar",
-    "name": "Vino y danza",
+    "name": "Vinos y ballet",
     "start": "2027-03-19",
     "end": "2027-03-21",
     "cost": "medio",
@@ -469,8 +493,11 @@
       "3-04"
      ]
     ],
-    "rain": "6-x09",
-    "free": "5-20",
+    "rain": [
+     "En lugar de la brocante, la Alhambra: el Instituto del Mundo Árabe está enfrente.",
+     "3-42"
+    ],
+    "free": "4-08",
     "study": [
      "Mande-Jazz Ensemble, sábado a las 20:00",
      "6-x06"
@@ -542,7 +569,10 @@
       "3-08"
      ]
     ],
-    "rain": "6-61",
+    "rain": [
+     "En lugar de los jardines, quédate dentro del palacio de Versalles.",
+     "3-49"
+    ],
     "free": "5-22",
     "study": [
      "Chaplin con orquesta, sábado a las 16:00",
@@ -615,8 +645,11 @@
       "1-31"
      ]
     ],
-    "rain": "6-10",
-    "free": "2-07",
+    "rain": [
+     "Después de ver un rato del maratón, Duchamp en el Grand Palais queda junto a los Campos Elíseos.",
+     "3-04"
+    ],
+    "free": "3-63",
     "study": [
      "Paseo corto bajo los cerezos del Jardin des Plantes",
      "4-14"
@@ -644,7 +677,8 @@
       "Sábado, 9:30–16:00",
       "Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. El kart con realidad virtual de EVA también está en Montreuil.",
       [
-       "5-32"
+       "5-32",
+       "x-11"
       ]
      ],
      [
@@ -665,8 +699,8 @@
      ],
      [
       "2027-04-11",
-      "Domingo, 14:00",
-      "Carreras en ParisLongchamp. Es la primera vuelta de las presidenciales: ambiente especial y posibles concentraciones por la noche.",
+      "O bien, domingo 14:00",
+      "Carreras en ParisLongchamp. Sceaux queda al otro lado de la ciudad: elige uno de los dos. Es la primera vuelta de las presidenciales: ambiente especial y posibles concentraciones por la noche.",
       [
        "2-66",
        "7-53"
@@ -687,11 +721,14 @@
       "3-02"
      ]
     ],
-    "rain": "3-44",
-    "free": "4-13",
-    "study": [
-     "Una hora en la Orangerie: 1927 y los nenúfares",
+    "rain": [
+     "En lugar de Sceaux o Longchamp, la Orangerie: 1927 y los nenúfares.",
      "3-08"
+    ],
+    "free": "4-14",
+    "study": [
+     "Leonor Fini en el Museo de Arte Moderno",
+     "3-13"
     ]
    },
    {
@@ -701,20 +738,21 @@
     "start": "2027-04-16",
     "end": "2027-04-18",
     "cost": "alto",
+    "budget": "unos 600–900 € para dos: tren 140–400 €, dos noches 300–400 €, Keukenhof 67 € y comidas",
     "title": "Escapada: desfile de flores en Holanda",
     "slots": [
      [
       "2027-04-16",
       "Viernes, tarde",
-      "Tren a Ámsterdam. Reserva pronto: es el fin de semana grande de las flores.",
+      "Eurostar a media tarde desde la Gare du Nord. Baja en Schiphol y duerme en Haarlem: allí termina el desfile y sale el autobús a Keukenhof.",
       [
-       "7-66"
+       "x-20"
       ]
      ],
      [
       "2027-04-17",
       "Sábado",
-      "Bloemencorso: 80.º desfile de carrozas entre Noordwijk y Haarlem. Elige un pueblo del recorrido y llega con margen.",
+      "Bloemencorso: 80.º desfile de carrozas entre Noordwijk y Haarlem. Con base en Haarlem, pasea por la ciudad y ve la llegada, hacia las 21:00. Si prefieres verlo de día, acércate a Lisse o Hillegom antes del corte de carreteras.",
       [
        "7-25"
       ]
@@ -722,9 +760,10 @@
      [
       "2027-04-18",
       "Domingo",
-      "Keukenhof a la apertura y tren de vuelta por la tarde.",
+      "Autobús 850 a Keukenhof para la apertura de las 8:00, carrozas expuestas en Haarlem hasta las 17:00 y tren de vuelta a última hora.",
       [
-       "7-24"
+       "7-24",
+       "x-21"
       ]
      ],
      [
@@ -757,7 +796,10 @@
       "2-54"
      ]
     ],
-    "rain": "6-44",
+    "rain": [
+     "El desfile sale aunque llueva: lleva impermeable. En París, Amazonas en el Louvre.",
+     "3-02"
+    ],
     "free": "4-14",
     "study": [
      "Paris Racket Playground: probar palas y raquetas",
@@ -792,7 +834,7 @@
      [
       "2027-04-24",
       "Día por fijar",
-      "Stade Français–Racing 92, el derbi parisino. Comparte estadio con Paris FC–Lens: no se jugarán a la vez, así que elige cuando salgan los horarios.",
+      "Stade Français–Racing 92, el derbi parisino. Comparte estadio con Paris FC–Lens: no se jugarán a la vez, así que elige cuando salgan los horarios. Si el derbi cae en domingo, ve a Fontainebleau el sábado.",
       [
        "1-41",
        "1-39"
@@ -811,8 +853,8 @@
     ],
     "week": [
      [
-      "Orozco-Estrada dirige la Orquesta de París el jueves 29",
-      "6-22"
+      "Joyaux, de Balanchine, martes 27 o jueves 29",
+      "6-09"
      ],
      [
       "Notre-Dame: música francesa el martes 27",
@@ -823,7 +865,10 @@
       "3-x09"
      ]
     ],
-    "rain": "2-39",
+    "rain": [
+     "El concurso sigue con lluvia. Dentro del castillo tienes el Napoleón de LEGO.",
+     "3-57"
+    ],
     "free": "5-38",
     "study": [
      "Elba Ramalho, sábado a las 19:00",
@@ -833,7 +878,7 @@
    {
     "id": "f12",
     "label": "30 abr–2 may",
-    "name": "Risas y feria",
+    "name": "Ricky Gervais",
     "start": "2027-04-30",
     "end": "2027-05-02",
     "cost": "medio",
@@ -861,7 +906,8 @@
       "Domingo, 14:00",
       "Prix Ganay en ParisLongchamp, o footgolf en Morangis si prefieres jugar tú.",
       [
-       "2-67"
+       "2-67",
+       "x-12"
       ]
      ]
     ],
@@ -879,7 +925,10 @@
       "1-42"
      ]
     ],
-    "rain": "6-x35",
+    "rain": [
+     "En lugar de Longchamp, The Broad en la Fondation Louis Vuitton, en la misma zona.",
+     "3-x01"
+    ],
     "free": "3-67",
     "study": [
      "Campos Elíseos sin coches el domingo",
@@ -893,6 +942,7 @@
     "start": "2027-05-06",
     "end": "2027-05-09",
     "cost": "alto",
+    "budget": "unos 300–450 € para dos el Loira: trenes, una noche, entradas y comidas; U2 aparte, desde 84 € por persona",
     "title": "Puente: Loira y U2",
     "slots": [
      [
@@ -907,17 +957,18 @@
      [
       "2027-05-07",
       "Viernes",
-      "Tren al Loira: festival de jardines de Chaumont y noche en Blois o Amboise. Reserva alojamiento con meses de margen.",
+      "Tren desde Austerlitz hasta Onzain y a pie al festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",
       [
-       "7-14"
+       "7-14",
+       "x-22"
       ]
      ],
      [
       "2027-05-08",
       "Sábado festivo",
-      "Mañana de castillo y regreso a París por la tarde.",
+      "Castillo Real de Amboise a primera hora y, si quieres más, el Clos Lucé de Leonardo a pie. Vuelta a París por la tarde.",
       [
-       "7-59"
+       "x-23"
       ]
      ],
      [
@@ -933,7 +984,7 @@
     ],
     "week": [
      [
-      "Disneyland: del 11 al 13 de mayo se esperan días tranquilos",
+      "Disneyland: entre semana, mejor que en puente",
       "7-11"
      ],
      [
@@ -945,11 +996,14 @@
       "3-05"
      ]
     ],
-    "rain": "5-41",
+    "rain": [
+     "En el Loira, refúgiate en el castillo de Amboise. En París, la Foire de Paris sigue abierta.",
+     "5-41"
+    ],
     "free": "3-71",
     "study": [
-     "La Fille mal gardée en el Palais Garnier",
-     "6-11"
+     "Solange Pessoa y Kishio Suga en la Fondation Cartier",
+     "3-38"
     ]
    },
    {
@@ -981,7 +1035,7 @@
      [
       "2027-05-16",
       "Domingo",
-      "Festival aéreo de La Ferté-Alais, con la fecha aún por confirmar. Alternativa segura: Journées des Plantes en Chantilly.",
+      "Festival aéreo de La Ferté-Alais, con la fecha aún por confirmar. Alternativa con fecha cerrada: Journées des Plantes en Chantilly. Ya viste el castillo; esto es un gran mercado de flores en el parque.",
       [
        "7-12",
        "4-18"
@@ -1011,7 +1065,10 @@
       "6-68"
      ]
     ],
-    "rain": "6-63",
+    "rain": [
+     "En lugar de los aviones o Chantilly, la colección Bemberg en el Grand Palais.",
+     "3-05"
+    ],
     "free": "5-45",
     "study": [
      "Especias y océano Índico en el Guimet",
@@ -1024,49 +1081,49 @@
     "name": "Noche latina",
     "start": "2027-05-21",
     "end": "2027-05-23",
-    "cost": "medio",
-    "title": "Lafourcade, salsa y Gran Steeple",
+    "cost": "alto",
+    "title": "Salsa cubana, Gran Steeple y mariachi",
     "slots": [
      [
       "2027-05-21",
-      "Viernes, noche",
-      "Paris Salsa Festival, primera edición.",
+      "Viernes, 21:15",
+      "Joselito Acedo, guitarra flamenca en La Scala.",
       [
-       "6-55"
+       "6-57"
       ]
      ],
      [
       "2027-05-22",
-      "Sábado, día",
-      "Journée Yannick Noah en Roland-Garros, incluida en la venta del 30 de marzo.",
+      "Opcional, sábado de día",
+      "Journée Yannick Noah en Roland-Garros, solo si compraste el 30 de marzo.",
       [
-       "2-04",
-       "2-02"
+       "2-04"
       ]
      ],
      [
       "2027-05-22",
-      "Sábado, 20:00",
-      "Natalia Lafourcade con Alondra de la Parra en la Philharmonie. Compra esta entrada pronto.",
+      "Sábado, noche",
+      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas: si aparece una, cambia el plan.",
       [
+       "6-55",
        "6-23"
       ]
      ],
      [
-      "2027-05-22",
-      "Sábado, al salir",
-      "Noche Europea de los Museos: elige uno que cierre a medianoche.",
-      [
-       "3-74"
-      ]
-     ],
-     [
       "2027-05-23",
-      "Domingo",
+      "Domingo, tarde",
       "Grand Steeple-Chase en Auteuil. Si te toca Roland-Garros en el sorteo, el cuadro principal empieza ese mismo día.",
       [
        "2-69",
        "2-05"
+      ]
+     ],
+     [
+      "2027-05-23",
+      "Domingo, 19:00",
+      "Flor de Toloache, mariachi de mujeres de Nueva York, en la Philharmonie. Mira la hora de la gran carrera para salir de Auteuil a tiempo.",
+      [
+       "6-24"
       ]
      ]
     ],
@@ -1084,11 +1141,14 @@
       "2-x02"
      ]
     ],
-    "rain": "6-64",
+    "rain": [
+     "En lugar de Roland-Garros o Auteuil, William Klein en el Jeu de Paume.",
+     "3-39"
+    ],
     "free": "3-74",
     "study": [
-     "Colección Bemberg: dos horas en el Grand Palais",
-     "3-05"
+     "Reyes y reinas de África en el Quai Branly",
+     "3-23"
     ]
    },
    {
@@ -1120,18 +1180,19 @@
      [
       "2027-05-29",
       "Sábado, hora por fijar",
-      "PSG–Toulouse, última jornada de liga.",
+      "PSG–Toulouse, última jornada de liga. Si prefieres música, Lang Lang toca ese sábado a las 20:00.",
       [
-       "1-60"
+       "1-60",
+       "6-26"
       ]
      ],
      [
       "2027-05-30",
-      "Domingo, 16:00",
-      "Lang Lang y la Gewandhaus de Leipzig. O Roland-Garros, si tienes pista.",
+      "Domingo",
+      "Roland-Garros si tienes pista. Si no, Festival Jogging en el Carreau du Temple, con entrada libre.",
       [
-       "6-26",
-       "2-05"
+       "2-05",
+       "4-x11"
       ]
      ],
      [
@@ -1145,16 +1206,15 @@
     ],
     "week": [
      [
-      "Festival Jogging, arte y deporte, del 27 al 30",
-      "4-x11"
-     ],
-     [
       "Paris Beer Festival, finales de mayo",
       "5-47"
      ]
     ],
-    "rain": "4-x12",
-    "free": "4-25",
+    "rain": [
+     "En lugar del arte de calle, «Tiburón» en la Cinémathèque.",
+     "3-x02"
+    ],
+    "free": "4-x12",
     "study": [
      "Grande Tablée de Pigalle, viernes",
      "4-24"
@@ -1173,25 +1233,64 @@
    [
     "Ya: poca oferta",
     "Conciertos que más encajan contigo",
-    "Aforo pequeño o público muy fiel. Son la primera compra que haría.",
+    "Todos seguían a la venta el 23 de diciembre según la web consultada. Son la primera compra que haría.",
     [
      "6-x04",
-     "6-23",
+     "6-24",
      "6-50",
-     "6-22"
+     "6-19"
     ]
    ],
    [
     "Ya: en venta",
     "Deporte con fecha cerrada",
-    "No dependen de la televisión, así que puedes comprar sin riesgo de cambio de día.",
+    "Puedes comprar sin riesgo de que la liga cambie el día.",
     [
      "2-52",
      "2-40",
      "2-34",
-     "1-11",
      "2-47",
      "2-48"
+    ]
+   ],
+   [
+    "Ya: en venta",
+    "Ópera, danza y circo del plan",
+    "La web de la Ópera ya no muestra las plazas más baratas de algunas funciones. Zingaro: confirma el pase.",
+    [
+     "6-06",
+     "6-27",
+     "6-11",
+     "6-12",
+     "6-78",
+     "6-79"
+    ]
+   ],
+   [
+    "Esta semana y cada mes",
+    "PSG–Lens",
+    "Hora fijada, pero la web del club aún no mostraba el botón de compra. Activa la alerta.",
+    [
+     "1-11"
+    ]
+   ],
+   [
+    "Vigilar reventa oficial",
+    "Sin entradas el 23 de diciembre",
+    "No pagues en webs no oficiales.",
+    [
+     "1-27",
+     "6-23",
+     "6-22"
+    ]
+   ],
+   [
+    "Ya: en venta",
+    "Junio con acento latino",
+    "Don Omar el 25 de junio y Karol G el 1 de julio, al lado de casa. Comprueba si quedan entradas.",
+    [
+     "x-03",
+     "x-04"
     ]
    ],
    [
@@ -1224,21 +1323,32 @@
     ]
    ],
    [
-    "Finales de enero",
+    "Ya",
     "Holanda y Loira",
-    "Tren y hotel para el desfile de flores; alojamiento para el puente de la Ascensión.",
+    "Eurostar y hotel para el desfile de flores; alojamiento para el puente de la Ascensión.",
     [
+     "x-20",
      "7-25",
      "7-24",
      "7-14"
     ]
    ],
    [
-    "Marzo, primera quincena",
+    "Antes de finales de marzo",
     "Sorteo de Roland-Garros",
-    "Si te toca, el aviso llega por correo: revisa también el spam.",
+    "La inscripción cerró el 17 de diciembre y la tuya está hecha. Si te toca, avisan por correo: revisa también el spam.",
     [
      "2-05"
+    ]
+   ],
+   [
+    "Unas dos semanas antes",
+    "Domingos gratis",
+    "Versalles, Orsay y la Orangerie piden franja reservada aunque la entrada sea gratis.",
+    [
+     "3-68",
+     "3-65",
+     "3-66"
     ]
    ],
    [
@@ -1359,11 +1469,11 @@
    ],
    [
     "Philharmonie",
-    "Billie Holiday, Lafourcade y la Filarmónica Joven de Colombia.",
+    "Billie Holiday, la Filarmónica Joven de Colombia y Flor de Toloache siguen a la venta.",
     [
      "6-17",
-     "6-23",
-     "6-x04"
+     "6-x04",
+     "6-24"
     ],
     null,
     "f15"
@@ -1403,61 +1513,56 @@
    [
     "Karts",
     "RKC, junto al aeródromo de Pontoise, tiene cuatro circuitos y pide reserva. Alternativa bajo techo: el kart con realidad virtual de EVA en Montreuil.",
-    [],
     [
-     "Ficha de RKC",
-     "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/342920-rkc-karting-paris-the-karting-complex-just-a-stone-s-throw-from-pontoise"
+     "x-10",
+     "x-11"
     ],
+    null,
     null
    ],
    [
     "Footgolf",
     "Green Park, en Morangis. Una central de reservas da 20 € entre semana y 22 € en fin de semana; confirma antes.",
-    [],
     [
-     "Ficha de Funbooker",
-     "https://www.funbooker.com/es/actividad/footgolf-en-morangis-91/ver"
+     "x-12"
     ],
+    null,
     "f12"
    ],
    [
     "Probar golf",
     "Lésigny-Réveillon: abierto todo el año; el campo de prácticas tiene luz.",
-    [],
     [
-     "Ficha de Visit Paris Region",
-     "https://www.visitparisregion.com/fr/golf-de-lesigny-reveillon"
+     "x-13"
     ],
+    null,
     null
    ],
    [
     "Barco sin licencia",
     "Marin d'Eau Douce, en La Villette: barco de cinco plazas desde 45 € la hora. Mejor desde abril.",
-    [],
     [
-     "Ficha de Visit Paris Region",
-     "https://www.visitparisregion.com/fr/marin-d-eau-douce"
+     "x-14"
     ],
+    null,
     null
    ],
    [
     "La Tête dans les Nuages",
     "No hace falta ir a Ópera: hay sala en el centro comercial Les 4 Temps, en La Défense.",
-    [],
     [
-     "Visita de Sortiraparis (2024)",
-     "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/313668-la-tete-dans-les-nuages-our-discovery-of-the-indoor-leisure-store-at-la-defense"
+     "x-15"
     ],
+    null,
     null
    ],
    [
     "Escape room en la calle",
     "No encontré tarifa vigente de Street Escape. La oficina de turismo vende uno sobre arte urbano en la Butte-aux-Cailles.",
-    [],
     [
-     "Entrada en Paris je t'aime",
-     "https://ticket.parisjetaime.com/en/other-activities-and-experiences-c11/escape-game-around-street-art-at-butte-aux-cailles-266"
+     "x-16"
     ],
+    null,
     null
    ],
    [
@@ -1480,7 +1585,7 @@
    ],
    [
     "Disneyland",
-    "Cumple 35 años desde el 12 de abril; del 11 al 13 de mayo se esperan días tranquilos.",
+    "Cumple 35 años desde el 12 de abril. Ve entre semana, después del puente de la Ascensión.",
     [
      "7-11"
     ],
@@ -1508,6 +1613,9 @@
    ]
   ],
   "pract": [
+   "x-20",
+   "x-21",
+   "x-22",
    "7-53",
    "7-54",
    "7-55",
