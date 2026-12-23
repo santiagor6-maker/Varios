@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Primavera en París</title>
+<meta name="claude:search" content="Agenda interactiva de París del 13 de febrero al 31 de mayo de 2027. Una línea de metro recorre 16 fines de semana con plan, alternativas y reservas; incluye un buscador de unos 500 eventos con filtros, fuentes y nivel de verificación. También llamada calendario, guía o planificador de viaje.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blue:light-dark(#0a3aa0,#0b2a70);--blue2:light-dark(#072c7d,#071d50);--bg:light-dark(#fff,#0d1220);--ink:light-dark(#101a33,#eef2fb);--soft:light-dark(#4c5774,#aab5d0);--rule:light-dark(#d4dbea,#2a3554);--fill:light-dark(#eef3fc,#16203a);--link:light-dark(#0a3aa0,#9dbdff);--gold:#ffcd00;--fav:light-dark(#8a5a00,#ffcd00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;font-weight:800;text-wrap:balance}
+a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--blue2)}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+header{background:var(--blue);color:#fff;padding-top:28px}
+h1{font-size:clamp(32px,5.4vw,52px)}
+.lead{max-width:62ch;margin-top:10px;color:#dfe8ff}
+.line{display:flex;overflow-x:auto;padding:26px max(16px,4vw) 22px;scroll-snap-type:x proximity;scrollbar-color:#9db6f0 transparent}
+.st{flex:0 0 138px;scroll-snap-align:center;background:none;border:0;color:#fff;text-align:left;padding:0 12px 6px 0;position:relative;min-height:112px;display:flex;flex-direction:column;align-items:flex-start}
+.st::before{content:"";position:absolute;top:13px;left:0;right:0;height:10px;background:var(--gold)}
+.st:first-child::before{left:14px}.st:last-child::before{right:calc(100% - 20px)}
+.st i{display:block;position:relative;width:36px;height:36px;border-radius:50%;background:var(--blue);border:7px solid #fff}
+.st[aria-current=true] i{background:var(--gold)}
+.st b{display:block;margin-top:8px;font-weight:800;line-height:1.15}.st span{font-size:14px;color:#dfe8ff}
+.st[aria-current=true] b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+nav{background:var(--blue2);position:sticky;top:0;z-index:5}
+nav div{display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;padding:12px 14px;min-height:48px;font-weight:600;border-bottom:4px solid transparent}
+nav a[aria-current]{border-color:var(--gold)}
+main{padding-block:32px 64px}section[hidden]{display:none}
+h2{font-size:clamp(26px,3.6vw,38px)}h3{font-size:20px}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.top p{color:var(--soft)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.b{min-height:44px;padding:8px 16px;border:2px solid var(--blue);border-color:var(--link);background:transparent;color:var(--link);border-radius:22px;font-weight:600}
+.b[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}.b:disabled{opacity:.4;cursor:default}
+.snow{background:var(--fill);padding:14px 16px;margin-bottom:24px;display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;border-radius:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:40px}
+.slot{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 20px;padding:18px 0;border-top:2px solid var(--rule)}
+.slot:first-child{border-top:4px solid var(--blue);border-top-color:var(--link)}
+.slot h3{font-size:17px}.slot h3 small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.slot p{max-width:66ch;margin-bottom:8px}
+aside h3{margin:0 0 4px}aside .g{margin-bottom:26px}aside .g>p{font-size:15px;color:var(--soft)}
+details{border-top:1px solid var(--rule)}details:last-child{border-bottom:1px solid var(--rule)}
+summary{list-style:none;cursor:pointer;padding:10px 0;min-height:44px;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 10px;align-items:start}
+summary::-webkit-details-marker{display:none}
+.d{width:26px;height:26px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center;line-height:1}
+summary b{font-weight:600;overflow-wrap:break-word}summary .m{display:block;font-size:14px;color:var(--soft)}
+.lv{font-size:13px;font-weight:600;white-space:nowrap;border-radius:4px;padding:2px 7px;background:var(--fill)}
+.lv.D,.lv.C{background:light-dark(#fff0c2,#4a3a05);color:light-dark(#5c4300,#ffe9a3)}
+.body{padding:2px 0 16px 40px;font-size:15px}.body p{margin-bottom:6px;max-width:68ch}.body dl{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 10px;margin:8px 0}.body dt{color:var(--soft)}.body dd{margin:0}
+.act{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}.act a,.act button{min-height:44px;display:inline-flex;align-items:center;background:none;border:0;padding:0;color:var(--link);text-decoration:underline;font-weight:600}
+.act button[aria-pressed=true]{color:var(--fav)}
+.fil{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.fil label{font-size:14px;color:var(--soft)}.fil input,.fil select{display:block;width:100%;min-height:46px;font-size:16px;padding:8px 12px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px}
+.cnt{margin:18px 0 8px;font-weight:600}.mon{margin:30px 0 8px;font-size:22px}
+.list{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px;align-items:start}.list details:last-child{border-bottom:0}
+.bk{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 28px;padding:20px 0;border-top:2px solid var(--rule)}.bk>b{color:var(--link)}.bk p{margin:4px 0 8px;max-width:66ch}
+.wish{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.wish>div{padding:18px 0;border-top:2px solid var(--rule)}.wish p{margin:4px 0 8px}
+.note{background:var(--fill);padding:16px 18px;border-radius:6px;margin:24px 0;max-width:78ch}.note h3{margin-bottom:6px}.note p+p{margin-top:8px}
+.lnk{display:inline-flex;min-height:44px;align-items:center;font-weight:600}
+@media(max-width:820px){.cols,.list,.wish{grid-template-columns:minmax(0,1fr)}.cols{gap:28px}.fil{grid-template-columns:repeat(3,minmax(0,1fr))}.fil label:first-child{grid-column:1/-1}}
+@media(max-width:560px){.slot,.bk{grid-template-columns:minmax(0,1fr)}.slot h3 small{display:inline;margin-left:6px}.fil{grid-template-columns:repeat(2,minmax(0,1fr))}.st{flex-basis:124px}.body{padding-left:0}summary{grid-template-columns:30px minmax(0,1fr)}summary .lv{grid-column:2;justify-self:start}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<header><div class="wrap"><h1>Primavera en París, 2027</h1>
+<p class="lead">Del 13 de febrero al 31 de mayo: 16 fines de semana con un plan principal y alternativas. Cada evento dice de dónde sale la fecha. Consultado el 23 de diciembre de 2026.</p></div>
+<div class="line" id="line" aria-label="Fines de semana"></div></header>
+<nav aria-label="Secciones"><div class="wrap" id="nav"><a href="#fines">Fines de semana</a><a href="#eventos">Todos los eventos</a><a href="#reservas">Reservas</a><a href="#lista">Tu lista</a><a href="#junio">Junio</a><a href="#practico">Práctico</a></div></nav>
+<main class="wrap">
+<p id="load">Cargando la agenda…</p>
+<section id="s-fines" hidden><div id="wk"></div></section>
+<section id="s-eventos" hidden><div class="top"><h2>Todos los eventos</h2></div>
+<div class="fil"><label>Buscar<input id="q" type="search" placeholder="Rugby, Louvre, jazz…" autocomplete="off"></label>
+<label>Mes<select id="fm"><option value="">Todos</option><option value="2027-02">Febrero</option><option value="2027-03">Marzo</option><option value="2027-04">Abril</option><option value="2027-05">Mayo</option></select></label>
+<label>Tipo<select id="fc"><option value="">Todos</option></select></label>
+<label>Fuente<select id="fl"><option value="">Todas</option><option value="A">Organizador</option><option value="AB">Organizador o publicada</option><option value="CD">Por confirmar</option></select></label></div>
+<div class="btns" id="tg"><button class="b" id="t-top" aria-pressed="false">Imprescindibles</button><button class="b" id="t-free" aria-pressed="false">Gratis</button><button class="b" id="t-near" aria-pressed="false">Cerca de La Défense</button><button class="b" id="t-fav" aria-pressed="false">Guardados</button><button class="b" id="t-clr">Quitar filtros</button></div>
+<p class="cnt" id="cnt" role="status"></p><div id="res"></div><button class="b" id="more">Ver más</button></section>
+<section id="s-reservas" hidden><div class="top"><h2>Qué reservar y cuándo</h2><p>El estado de venta es del 23 de diciembre de 2026: puede cambiar.</p></div><div id="bk"></div></section>
+<section id="s-lista" hidden><div class="top"><h2>Tu lista pendiente</h2><p>Lo que quedó sin hacer en la agenda anterior y dónde encaja ahora.</p></div><div class="wish" id="ws"></div></section>
+<section id="s-junio" hidden><div class="top"><h2>Junio: vacaciones</h2><p>Sin plan cerrado. Solo lo que conviene saber antes de elegir destino.</p></div><div class="list" id="ju"></div></section>
+<section id="s-practico" hidden><div class="top"><h2>Práctico</h2><p>Festivos, elecciones, obras, tarifas y cierres.</p></div><div class="list" id="pr"></div>
+<div class="note"><h3>Cómo leer la fuente de cada evento</h3><p><b>Organizador:</b> fecha leída en la web del recinto, club u organizador. <b>Publicada:</b> aparece en otro medio o web fiable, o en un extracto de la web del organizador. <b>Solo terceros:</b> agendas o prensa sin confirmar en origen. <b>Fecha estimada:</b> aún no se ha anunciado; se calcula con ediciones anteriores o con la regla habitual.</p>
+<p>Paris je t'aime, L'Officiel des spectacles y el Museo de Orsay no permiten la consulta automática. Sus datos vienen de extractos de búsqueda y de una segunda fuente cuando la hay. Confirma siempre en la web oficial antes de pagar.</p></div></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const C={deporte:['D','Deporte','#c2231b'],expo:['E','Exposiciones','#7a3fa0'],festival:['F','Festivales y fiestas','#b8480a'],salon:['S','Salones y ferias','#00695c'],musica:['M','Música','#1565c0'],escena:['T','Teatro, ópera y danza','#ad1457'],gastronomia:['G','Gastronomía','#7a5c00'],juegos:['J','Juegos','#37632b'],paseo:['P','Paseos','#00708a'],escapada:['V','Escapadas','#4e4b9e'],practico:['i','Práctico','#4c5774']};
+const L={A:'Organizador',B:'Publicada',C:'Solo terceros',D:'Fecha estimada'},LL={A:'Fecha leída en la web del organizador.',B:'Fecha publicada en otra web fiable o en un extracto de la web oficial.',C:'Solo en agendas o prensa: confirma antes de comprar.',D:'Aún sin anunciar: es una estimación.'};
+const D1=s=>{const d=pd(s);return d.getDate()+' '+MO[d.getMonth()]};const DW=['dom','lun','mar','mié','jue','vie','sáb'],MO=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],ML={'2027-02':'Febrero','2027-03':'Marzo','2027-04':'Abril','2027-05':'Mayo'};
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},fd=(s,y)=>{const d=pd(s);return DW[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()]+(y||d.getFullYear()!==2027?' '+d.getFullYear():'')};
+const when=e=>e.start===e.end?fd(e.start):fd(e.start)+' – '+fd(e.end);
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+let E=[],X={},P,cur='f01',snow=store('paris27-snow')||'a',fav=new Set(store('paris27-fav')||[]),shown=60;const T={top:0,free:0,near:0,fav:0};
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return''}},ok=u=>/^https:\/\//.test(u||'');
+const gcal=e=>{const z=s=>s.replaceAll('-',''),n=pd(e.end);n.setDate(n.getDate()+1);const f=n.getFullYear()+String(n.getMonth()+1).padStart(2,'0')+String(n.getDate()).padStart(2,'0');
+ const tbc=e.date_flex||'CD'.includes(e.level);return'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent((tbc?'(Por confirmar) ':'')+e.title)+'&dates='+z(e.start)+'/'+f+'&location='+encodeURIComponent(e.venue||'')+'&details='+encodeURIComponent([e.time&&'Hora: '+e.time,e.price&&'Precio: '+e.price,(e.src||[])[0]].filter(Boolean).join('\n'))};
+const row=(e,d)=>{const c=C[e.category]||C.practico;return`<details data-id="${esc(e.id)}"><summary><span class="d" style="background:${c[2]}" aria-label="${c[1]}">${c[0]}</span><span><b>${esc(e.title)}</b><span class="m">${esc(d||when(e))}${e.date_flex&&e.level!=='D'?' · por confirmar':''}${e.venue?' · '+esc(e.venue):''}${/^\d\d:\d\d$/.test(e.time||'')?' · '+esc(e.time):''}${e.free?' · Gratis':''}</span></span><span class="lv ${esc(e.level)}">${L[e.level]}</span></summary></details>`};
+const body=e=>{const r=(k,v)=>v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';return`<div class="body">${e.why?`<p>${esc(e.why)}</p>`:''}<dl>${r('Fechas',e.date_flex&&!(e.dates_note||'').length?e.date_flex:e.dates_note)}${r('Hora',e.time)}${r('Precio',e.price||(e.free?'Gratis':'Sin publicar'))}${r('Zona',e.area)}${r('Entradas',e.booking)}${r('Fuente',LL[e.level])}</dl><div class="act">${ok(e.book_url)?`<a href="${esc(e.book_url)}" target="_blank" rel="noopener">Web de entradas</a>`:''}${(e.src||[]).filter(u=>ok(u)&&u!==e.book_url).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join('')}<a href="${esc(gcal(e))}" target="_blank" rel="noopener">Añadir a Google Calendar</a><button data-fav="${esc(e.id)}" aria-pressed="${fav.has(e.id)}">${fav.has(e.id)?'Guardado':'Guardar'}</button></div></div>`};
+const rows=a=>a.map(u=>X[u]?row(X[u]):'').join('');
+document.addEventListener('toggle',v=>{const d=v.target;if(d.matches?.('details[data-id]')&&d.open&&!d.querySelector('.body'))d.insertAdjacentHTML('beforeend',body(X[d.dataset.id]))},true);
+document.addEventListener('click',v=>{const f=v.target.closest('[data-fav]');if(f){const i=f.dataset.fav;fav.has(i)?fav.delete(i):fav.add(i);store('paris27-fav',[...fav]);f.setAttribute('aria-pressed',fav.has(i));f.textContent=fav.has(i)?'Guardado':'Guardar'}
+ const s=v.target.closest('[data-snow]');if(s){snow=s.dataset.snow;store('paris27-snow',snow);week()}});
+const COST={bajo:'gasto bajo, menos de 60 € para dos',medio:'gasto medio, 60–150 € para dos',alto:'gasto alto, más de 150 € para dos'};
+function week(){const i=P.w.findIndex(w=>w.id===cur),w=P.w[i],v=w.variants?w.variants[snow]:w;
+ $('line').innerHTML=P.w.map(x=>`<button class="st" id="st-${x.id}" data-w="${x.id}" aria-current="${x.id===cur}"><i></i><b>${esc(x.name)}</b><span>${esc(x.label)}</span></button>`).join('');
+ const g=(t,p,u)=>`<div class="g"><h3>${t}</h3>${p?`<p>${esc(p)}</p>`:''}${rows(u)}</div>`;
+ $('wk').innerHTML=(w.variants?`<div class="snow"><b>¿Qué semana es la nieve?</b><div class="btns"><button class="b" data-snow="a" aria-pressed="${snow==='a'}">14–21 feb, Andorra</button><button class="b" data-snow="b" aria-pressed="${snow==='b'}">21–28 feb, Les Sept Laux o Sierra Nevada</button></div></div>`:'')+
+ `<div class="top"><div><p>${esc(w.label)} de 2027 · ${COST[snow==='a'&&w.variants&&i<2||snow==='b'&&w.variants&&i===2?(i===2?'alto':'bajo'):w.cost]}${w.variants&&!(i===0&&snow==='b')?', sin contar el viaje de esquí':''}</p><h2>${esc(v.title)}</h2></div><div class="btns"><button class="b" id="prev" ${i?'':'disabled'}>Anterior</button><button class="b" id="next" ${i<P.w.length-1?'':'disabled'}>Siguiente</button></div></div>
+ <div class="cols"><div>${v.slots.map(([d,m,t,u])=>`<div class="slot"><h3>${esc(m)}<small>${esc(D1(d))}</small></h3><div><p>${esc(t)}</p>${rows(u)}</div></div>`).join('')}</div>
+ <aside>${v.away&&v.away!=='week'?'':g('Si llueve','',[w.rain])+g('Gratis','',[w.free])+g('Si toca estudiar',w.study[0]+'.',[w.study[1]])}${v.away===true||v.away==='week'?'<div class="g"><h3>Esa semana estás en la nieve</h3><p>No hay planes de entre semana en París. Cambia la opción de arriba si te quedas.</p></div>':g(w.weekname||'La semana siguiente',w.week.map(x=>x[0]).join('. ')+'.',w.week.map(x=>x[1]))}</aside></div>`;
+ const go=k=>()=>{location.hash=P.w[i+k].id};$('prev').onclick=go(-1);$('next').onclick=go(1)}
+$('line').addEventListener('click',v=>{const b=v.target.closest('[data-w]');if(b)location.hash=b.dataset.w});
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function list(){const q=norm($('q').value).split(/\s+/).filter(Boolean),m=$('fm').value,c=$('fc').value,l=$('fl').value;
+ const r=E.filter(e=>!e.june&&(!m||(e.start.slice(0,7)<=m&&e.end.slice(0,7)>=m))&&(!c||e.category===c)&&(!l||l.includes(e.level))&&(!T.top||e.priority===1)&&(!T.free||e.free)&&(!T.near||e.near)&&(!T.fav||fav.has(e.id))&&q.every(x=>e._s.includes(x)));
+ const long=e=>(pd(e.end)-pd(e.start))/864e5>21,a=r.filter(e=>!long(e)),b=r.filter(long).sort((x,y)=>x.end<y.end?-1:1);
+ $('cnt').textContent=r.length?`${r.length} eventos: ${a.length} con fecha concreta y ${b.length} en temporada larga`:'Ningún evento cumple esos filtros. Quita alguno para ver más.';
+ let h='',n=0,k='';const buf=[];const flush=()=>{if(buf.length)h+=`<div class="list">${buf.join('')}</div>`;buf.length=0};
+ for(const e of a){if(n++>=shown)break;const mm=m||(e.start<'2027-02-13'?'2027-02':e.start.slice(0,7));if(mm!==k){flush();k=mm;h+=`<h3 class="mon">${ML[k]}</h3>`}buf.push(row(e))}flush();
+ if(n<shown&&b.length){h+='<h3 class="mon">En temporada, por fecha de cierre</h3>';for(const e of b){if(n++>=shown)break;buf.push(row(e))}flush()}
+ $('res').innerHTML=h;$('more').hidden=r.length<=shown;$('more').textContent=`Ver más (${Math.max(0,r.length-shown)})`}
+for(const i of['q','fm','fc','fl'])$(i).addEventListener('input',()=>{shown=60;list()});
+for(const k in T)$('t-'+k).onclick=v=>{T[k]^=1;v.currentTarget.setAttribute('aria-pressed',!!T[k]);shown=60;list()};
+$('t-clr').onclick=()=>{for(const i of['q','fm','fc','fl'])$(i).value='';for(const k in T){T[k]=0;$('t-'+k).setAttribute('aria-pressed',false)}shown=60;list()};
+$('more').onclick=()=>{shown+=60;list()};
+function route(first){let h=location.hash.slice(1),v=h;if(/^f\d\d$/.test(h)&&P.w.some(w=>w.id===h)){cur=h;v='fines'}if(!['fines','eventos','reservas','lista','junio','practico'].includes(v))v='fines';
+ for(const s of document.querySelectorAll('main section'))s.hidden=s.id!=='s-'+v;for(const a of $('nav').children)a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ week();{const s=$('st-'+cur),l=$('line');l.scrollLeft=s.offsetLeft-l.clientWidth/2+s.clientWidth/2}if(v==='eventos')list();
+ if(!first){const y=document.querySelector('nav').offsetTop;if(v!=='fines'&&scrollY>y)scrollTo(0,y)}}
+const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error(r.status);return r.json()};
+Promise.all([get('events.json'),get('plan.json')]).then(([e,p])=>{E=e;P=p[0];for(const x of E){X[x.id]=x;x._s=norm([x.title,x.venue,x.area,x.why,(C[x.category]||[])[1]].join(' '))}
+ $('fc').innerHTML+=Object.entries(C).map(([k,c])=>`<option value="${k}">${c[1]}</option>`).join('');
+ const n=new Date(),t=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');cur=(P.w.find(w=>w.end>=t)||P.w[0]).id;
+ $('bk').innerHTML=P.book.map(([a,b,c,u])=>`<div class="bk"><b>${esc(a)}</b><div><h3>${esc(b)}</h3><p>${esc(c)}</p>${rows(u)}</div></div>`).join('');
+ $('ws').innerHTML=P.wish.map(([a,b,u,l,w])=>`<div><h3>${esc(a)}</h3><p>${esc(b)}</p>${rows(u)}${l?`<a class="lnk" href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a> `:''}${w&&w[0]==='f'?`<a class="lnk" href="#${w}">Ver fin de semana</a>`:''}</div>`).join('');
+ $('ju').innerHTML=E.filter(x=>x.june).map(x=>row(x)).join('');$('pr').innerHTML=rows(P.pract);
+ $('load').remove();route(1);addEventListener('hashchange',()=>route())}).catch(()=>{$('load').textContent='No se pudo cargar la agenda. Recarga la página.'});
+}
+</script></body></html>
