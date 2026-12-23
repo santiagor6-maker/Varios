@@ -85,7 +85,7 @@ def add(ws,vals,fill=None,bold=False,h=None):
         if isinstance(v,tuple): c.hyperlink=v[1]; c.font=Font(color=LINK,underline="single")
         if isinstance(c.value,D.date): c.number_format="dd/mm/yyyy"; c.alignment=Alignment(vertical="top",horizontal="left")
         w=ws.column_dimensions[c.column_letter].width
-        if isinstance(c.value,str): lines=max(lines,-(-len(c.value)//(w*1.08))) if ws.title!='Calendario Semana' or i<7 else lines
+        if isinstance(c.value,str): lines=max(lines,sum(-(-len(p)//(w*1.08)) or 1 for p in c.value.split('\n'))) if ws.title!='Calendario Semana' or i<7 else lines
     ws.row_dimensions[r].height=h or 14.5*int(lines)+4
 def short(t):
     if len(t)>38: t=re.sub(r" \([^)]*\)","",t)
@@ -93,15 +93,21 @@ def short(t):
     if len(t)>38 and len(p)>1: t=p[1] if p[0] in ("Ballet","Ópera","Seis Naciones","Danza","Musical","Ópera cómica") else p[0]
     return t if len(t)<=38 else t[:36].rsplit(" ",1)[0]+"…"
 def evs3(us,n=4): return [(short(ids[u]["title"])+(" (agotado)" if ids[u].get("sale") else ""),link(ids[u])) for u in us[:n]]+[""]*(n-len(us[:n]))
-def price(us): return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:2] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
+def price(us):
+    p=[(short(ids[u]["title"]),ids[u].get("price") or "Gratis") for u in us[:3] if ids[u].get("price") or ids[u].get("free")]
+    if len(us)>1: return "\n".join(f"{a}: {b}" for a,b in p)
+    return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:3] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
 ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,30,26,40,40,40,40])
 def head(t,color=BLUE):
     ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=7)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
 def BUD(w): return ("Solo entradas, para dos: " if w['budget'].startswith('desde') else "Total estimado para dos: ")+w['budget'] if "budget" in w else "gasto según la semana de nieve"
+def ways(us):  # name the event when a slot offers more than one
+    us=[u for u in us if ids[u]["category"]!="practico"]
+    w=[(short(ids[u]["title"]),ids[u]["way"]) for u in us if ids[u].get("way")]
+    return w[0][1] if len(us)==1 and w else w[0][1] if w and len(w)==len(us) and len({x for _,x in w})==1 else "\n".join(f"{a}: {b}" for a,b in w)
 def line(d,m,t,us,fill): 
-    e=ids[us[0]] if us else {}
-    add(ws,[dt(d) if d else "",DAY[dt(d).weekday()] if d else "",m,t,"",price(us),e.get("way",""),*evs3(us)],fill)
+    add(ws,[dt(d) if d else "",DAY[dt(d).weekday()] if d else "",m,t,"",price(us),ways(us),*evs3(us)],fill)
 head("Semana de nieve. "+P.SNOWTIP)
 for o in P.SNOW: add(ws,["","",o["name"]+", "+o["week"],f"Total para dos: {o['total']}. Transporte {o['trip']}, forfaits {o['pas']}, alojamiento {o['bed']}. Te pierdes: {o['miss']}","",ids[o["uid"]]["price"],o["way"],*evs3([o["uid"]])],"F4F6FA")
 add(ws,["","","Cómo se calcula",P.SNOWNOTE]+[""]*7,"F4F6FA")
@@ -118,7 +124,7 @@ for n,w in enumerate(P.W):
     line(None,"Gratis"+away,ids[w["free"]].get("why",""),[w["free"]],g)
     line(None,"Si toca estudiar"+away,w["study"][0]+".",[w["study"][1]],g)
     for t,u in w["week"]: line(None,w.get("weekname","Entre semana, después")+away,t+".",[u],g)
-H=["Desde","Hasta","Evento","Descripción","Hora","Lugar","Zona","Precio","Fuente de la fecha","Tipo","Deporte","Entradas","Imprescindible","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[11,11,34,40,16,24,18,24,13,14,13,34,14,40,26,38,38]
+H=["Desde","Hasta","Evento","Descripción","Hora","Lugar","Zona","Precio","Fuente de la fecha","Tipo","Deporte","Entradas","Imprescindible","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[12,12,36,42,18,27,20,27,14,14,13,34,14,40,26,38,38]
 def evrow(e): return [dt(e["start"]),dt(e["end"]),e["title"],e.get("why",""),e.get("time",""),e.get("venue",""),e.get("area",""),e.get("price") or ("Gratis" if e.get("free") else "No encontrado: mira la taquilla" if e["category"]!="practico" else ""),LV[e["level"]],CAT[e["category"]],e.get("sport",""),e.get("booking",""),"Sí" if e.get("priority")==1 else "",e.get("dates_note",""),e.get("way",""),(link(e),link(e)),(e["src"][0],e["src"][0])]
 def dump(name,rows):
     ws=sheet(name,H,Wd)
