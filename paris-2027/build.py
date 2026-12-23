@@ -88,7 +88,9 @@ def add(ws,vals,fill=None,bold=False,h=None):
         if isinstance(c.value,str): lines=max(lines,-(-len(c.value)//w))
     ws.row_dimensions[r].height=h or 14.5*lines+4
 def short(t):
-    if len(t)>36: t=re.split(r" \(|: ",t)[0]
+    if len(t)>38: t=re.sub(r" \([^)]*\)","",t)
+    p=t.split(": ")
+    if len(t)>38 and len(p)>1: t=p[1] if p[0] in ("Ballet","Ópera","Seis Naciones","Danza","Musical","Ópera cómica") else p[0]
     return t if len(t)<=38 else t[:36].rsplit(" ",1)[0]+"…"
 def evs3(us,n=4): return [(short(ids[u]["title"])+(" (agotado)" if ids[u].get("sale") else ""),link(ids[u])) for u in us[:n]]+[""]*(n-len(us[:n]))
 def price(us): return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:2] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
