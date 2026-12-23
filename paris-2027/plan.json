@@ -84,7 +84,7 @@
    {
     "id": "f02",
     "label": "19–21 feb",
-    "name": "Zingaro",
+    "name": "Ballet y circo",
     "start": "2027-02-19",
     "end": "2027-02-21",
     "variants": {
@@ -112,8 +112,8 @@
      },
      "b": {
       "away": "week",
-      "budget": "desde unos 110 €",
-      "title": "Última noche de Zingaro antes de la nieve",
+      "budget": "desde unos 110 €; 150 € con Zingaro",
+      "title": "Palais Garnier y Cirque d'Hiver",
       "slots": [
        [
         "2027-02-19",
@@ -125,7 +125,7 @@
        ],
        [
         "2027-02-20",
-        "Sábado, mediodía",
+        "Sábado, 11:00",
         "Art Capital en el Grand Palais. Si el Stade Français–Burdeos cae en sábado, cámbialo por el rugby.",
         [
          "5-03",
@@ -134,17 +134,24 @@
        ],
        [
         "2027-02-20",
-        "Sábado, 19:30",
-        "Teatro ecuestre Zingaro en Aubervilliers, de lo más singular de la temporada. La fecha solo aparece en webs de venta: confirma el pase antes de pagar. Si falla, circo ecuestre de los Gruss, a un paso de La Défense.",
+        "Sábado, 14:00",
+        "Cirque d'Hiver Bouglione, pendiente en tu lista. Termina el 7 de marzo, así que es tu mejor tarde para verlo. Confirma la hora; si no, el sábado 6 de marzo.",
         [
-         "6-79",
-         "x-43"
+         "6-78"
+        ]
+       ],
+       [
+        "2027-02-20",
+        "Opcional, sábado 19:30",
+        "Zingaro, teatro con caballos en Aubervilliers, solo si la taquilla confirma el pase. Las guías no se ponen de acuerdo en cuándo termina.",
+        [
+         "6-79"
         ]
        ],
        [
         "2027-02-21",
         "Domingo",
-        "Salida a la nieve. Si al final no viajas esa semana, este es el día de Francia–Escocia en el Stade de France, si consigues entrada: la federación lo mostraba agotado temporalmente.",
+        "Salida a la nieve. Si al final no viajas esa semana, este es el día de Francia–Escocia en el Stade de France, si consigues entrada: en diciembre no había venta general.",
         [
          "1-08"
         ]
@@ -216,9 +223,10 @@
        [
         "2027-02-27",
         "Sábado, noche",
-        "Concierto en uno de los clubes de la rue des Lombards. El programa de primavera aún no ha salido.",
+        "Concierto en uno de los clubes de la rue des Lombards. El programa de primavera aún no ha salido. Si prefieres bailar, Salsa Atelier Festival.",
         [
-         "6-x38"
+         "6-x38",
+         "x-46"
         ]
        ],
        [
@@ -259,6 +267,14 @@
          "1-11",
          "7-65"
         ]
+       ],
+       [
+        "2027-02-28",
+        "Si llegas pronto y sin fútbol",
+        "Fayet en la Fondation Louis Vuitton: le queda una semana.",
+        [
+         "3-11"
+        ]
        ]
       ]
      }
@@ -267,10 +283,6 @@
      [
       "Filarmónica Joven de Colombia el martes 2",
       "6-x04"
-     ],
-     [
-      "Salsa Atelier, si no fuiste a la nieve: 26 al 28",
-      "x-46"
      ],
      [
       "Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €",
@@ -346,6 +358,10 @@
     ],
     "week": [
      [
+      "Au Fil des Voix, músicas del mundo del 8 al 20",
+      "x-50"
+     ],
+     [
       "Paris Basketball–Panathinaikos el jueves 11",
       "2-23"
      ],
@@ -396,9 +412,10 @@
      [
       "2027-03-13",
       "Sábado, 20:00",
-      "Eliades Ochoa, de Buena Vista Social Club, en el Grand Rex. Si prefieres rugby, Irlanda–Francia es a las 21:10.",
+      "Eliades Ochoa, de Buena Vista Social Club, en el Grand Rex. Alternativas: Au Fil des Voix en el Trianon, o Irlanda–Francia en un pub a las 21:10.",
       [
        "6-50",
+       "x-51",
        "1-20"
       ]
      ],
@@ -442,7 +459,7 @@
     "name": "Vinos y ballet",
     "start": "2027-03-19",
     "end": "2027-03-21",
-    "budget": "desde unos 110 €; con el PSG, 150 € a precio de referencia",
+    "budget": "desde unos 145 €; con el PSG, 180 € a precio de referencia",
     "title": "Joffrey Ballet y viñadores independientes",
     "slots": [
      [
@@ -464,17 +481,17 @@
      [
       "2027-03-20",
       "Sábado, noche",
-      "PSG–Estrasburgo o Stade Français–Pau, según el día que fije la liga. Si no encajan, Eduardo Manostijeras con orquesta.",
+      "PSG–Estrasburgo o Stade Français–Pau, según el día que fije la liga. Si no encajan, clausura de Au Fil des Voix en el Cabaret Sauvage.",
       [
        "1-22",
        "1-24",
-       "6-60"
+       "x-52"
       ]
      ],
      [
       "2027-03-21",
       "Domingo, mañana",
-      "Brocante de diseño junto a Jussieu.",
+      "Brocante de diseño, un mercadillo de antigüedades y vintage, junto a Jussieu.",
       [
        "5-20"
       ]
@@ -482,8 +499,9 @@
      [
       "2027-03-21",
       "Domingo, tarde",
-      "Cine a 5 € si se confirma el Printemps du Cinéma.",
+      "Les Folies Gruss, circo con caballos en el Bois de Boulogne: es su penúltimo domingo. Mira el horario. Por menos dinero, cine a 5 € si se confirma el Printemps du Cinéma.",
       [
+       "x-43",
        "6-65"
       ]
      ]
@@ -655,8 +673,8 @@
       "2-29"
      ],
      [
-      "Joyaux, de Balanchine, en la Bastilla",
-      "6-09"
+      "Aura, luz y música en los Invalides",
+      "x-55"
      ],
      [
       "Champions: posibles cuartos del PSG",
@@ -679,7 +697,7 @@
     "name": "Juegos de mesa",
     "start": "2027-04-09",
     "end": "2027-04-11",
-    "budget": "desde unos 200 €, casi todo por Maalouf",
+    "budget": "desde unos 200 €, casi todo por Maalouf; kart aparte",
     "title": "Ludiverse, Maalouf y cerezos",
     "slots": [
      [
@@ -693,9 +711,16 @@
      [
       "2027-04-10",
       "Sábado, 9:30–16:00",
-      "Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. Confirma la fecha en su web antes de comprar. El kart con realidad virtual de EVA también está en Montreuil.",
+      "Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. Confirma la fecha en su web antes de comprar. Sal antes de las 16:00.",
       [
-       "5-32",
+       "5-32"
+      ]
+     ],
+     [
+      "2027-04-10",
+      "Sábado, 16:15",
+      "Kart con realidad virtual en EVA, también en Montreuil: media hora de carrera y de vuelta a La Défense.",
+      [
        "x-11"
       ]
      ],
@@ -759,7 +784,7 @@
     "name": "Tulipanes",
     "start": "2027-04-16",
     "end": "2027-04-18",
-    "budget": "unos 600–900 €: tren 140–400 €, dos noches 300–400 €, Keukenhof 67 € y comidas",
+    "budget": "unos 600–1.000 €: tren 140–400 €, dos noches 300–400 €, Keukenhof 67 € y comidas",
     "title": "Escapada: desfile de flores en Holanda",
     "slots": [
      [
@@ -821,7 +846,7 @@
      "El desfile sale aunque llueva: lleva impermeable. En París, Amazonas en el Louvre.",
      "3-02"
     ],
-    "free": "4-14",
+    "free": "x-56",
     "study": [
      "Paris Racket Playground: probar palas y raquetas",
      "5-35"
@@ -910,8 +935,8 @@
     "name": "Ricky Gervais",
     "start": "2027-04-30",
     "end": "2027-05-02",
-    "budget": "desde unos 130 €, más el hipódromo",
-    "title": "Ricky Gervais, Foire de Paris y Longchamp",
+    "budget": "desde unos 170 €",
+    "title": "Ricky Gervais, Foire de Paris y footgolf",
     "slots": [
      [
       "2027-04-30",
@@ -932,11 +957,18 @@
      ],
      [
       "2027-05-02",
-      "Domingo, 14:00",
-      "Prix Ganay en ParisLongchamp, o footgolf en Morangis si prefieres jugar tú.",
+      "Domingo, mañana",
+      "Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva y mira cómo llegar, porque queda al sur de París, cerca de Orly.",
       [
-       "2-67",
        "x-12"
+      ]
+     ],
+     [
+      "2027-05-02",
+      "O bien, domingo 14:00",
+      "Prix Ganay en ParisLongchamp.",
+      [
+       "2-67"
       ]
      ]
     ],
@@ -948,6 +980,10 @@
      [
       "John Legend en L'Olympia, 3 y 4 de mayo",
       "6-x32"
+     ],
+     [
+      "Kinky Boots, hasta el domingo 9",
+      "x-53"
      ],
      [
       "Champions: posibles semifinales del PSG",
@@ -1110,7 +1146,7 @@
     "name": "Noche latina",
     "start": "2027-05-21",
     "end": "2027-05-23",
-    "budget": "desde unos 230 €, más el hipódromo",
+    "budget": "desde unos 260 €, más el hipódromo",
     "title": "Salsa cubana, Gran Steeple y mariachi",
     "slots": [
      [
@@ -1119,6 +1155,14 @@
       "Joselito Acedo, guitarra flamenca en La Scala.",
       [
        "6-57"
+      ]
+     ],
+     [
+      "2027-05-22",
+      "Sábado, 11:00",
+      "Exposición de Billie Holiday en la Philharmonie, si no la viste en febrero.",
+      [
+       "6-17"
       ]
      ],
      [
@@ -1264,7 +1308,7 @@
     "pas": "450 €",
     "bed": "380–580 € un estudio",
     "total": "1.050–1.450 €",
-    "miss": "Francia–Escocia y el fin de semana de Billie Holiday; la exposición sigue hasta julio."
+    "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
    {
     "name": "Sierra Nevada",
@@ -1286,11 +1330,11 @@
     "pas": "790 €",
     "bed": "600–1.000 €",
     "total": "1.750–2.350 €",
-    "miss": "Meeting de atletismo, desfile lunar, ballet y Zingaro. Sales al día siguiente de aterrizar."
+    "miss": "Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."
    }
   ],
   "tip": "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte.",
-  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, 396 € según una agencia. Los alojamientos de Andorra y Sierra Nevada son estimación mía. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la noche de Zingaro. No elijas semana por Francia–Escocia: la federación mostraba el partido agotado temporalmente, así que consigue antes la entrada. En las dos semanas hay vacaciones escolares en dos zonas de Francia.",
+  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, 396 € según una agencia. Los alojamientos de Andorra y Sierra Nevada son estimación mía. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia.",
   "june": [
    [
     "Suiza, del 19 al 26",
@@ -1495,12 +1539,19 @@
     ]
    ],
    [
+    "Mediados de marzo",
+    "Vaux-le-Vicomte",
+    "El castillo anuncia entonces fechas y venta de 2027.",
+    [
+     "7-04"
+    ]
+   ],
+   [
     "Abril",
-    "Castillos y jardines",
-    "Giverny, Vaux-le-Vicomte y La Ferté-Alais no han publicado su calendario de 2027.",
+    "Jardines y aviones",
+    "Giverny y La Ferté-Alais no han publicado su calendario de 2027.",
     [
      "7-01",
-     "7-04",
      "7-12"
     ]
    ]

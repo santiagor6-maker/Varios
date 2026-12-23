@@ -118,11 +118,12 @@ for n,w in enumerate(P.W):
     line(None,"Gratis"+away,ids[w["free"]].get("why",""),[w["free"]],g)
     line(None,"Si toca estudiar"+away,w["study"][0]+".",[w["study"][1]],g)
     for t,u in w["week"]: line(None,w.get("weekname","Entre semana, después")+away,t+".",[u],g)
-H=["Desde","Hasta","Evento","Descripción","Tipo","Deporte","Hora","Lugar","Zona","Precio","Entradas","Imprescindible","Fuente de la fecha","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[12,12,40,46,14,13,20,28,22,28,34,14,16,40,26,38,38]
-def evrow(e): return [dt(e["start"]),dt(e["end"]),e["title"],e.get("why",""),CAT[e["category"]],e.get("sport",""),e.get("time",""),e.get("venue",""),e.get("area",""),e.get("price") or ("Gratis" if e.get("free") else "No encontrado: mira la taquilla" if e["category"]!="practico" else ""),e.get("booking",""),"Sí" if e.get("priority")==1 else "",LV[e["level"]],e.get("dates_note",""),e.get("way",""),(link(e),link(e)),(e["src"][0],e["src"][0])]
+H=["Desde","Hasta","Evento","Descripción","Hora","Lugar","Zona","Precio","Fuente de la fecha","Tipo","Deporte","Entradas","Imprescindible","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[11,11,34,40,16,24,18,24,13,14,13,34,14,40,26,38,38]
+def evrow(e): return [dt(e["start"]),dt(e["end"]),e["title"],e.get("why",""),e.get("time",""),e.get("venue",""),e.get("area",""),e.get("price") or ("Gratis" if e.get("free") else "No encontrado: mira la taquilla" if e["category"]!="practico" else ""),LV[e["level"]],CAT[e["category"]],e.get("sport",""),e.get("booking",""),"Sí" if e.get("priority")==1 else "",e.get("dates_note",""),e.get("way",""),(link(e),link(e)),(e["src"][0],e["src"][0])]
 def dump(name,rows):
     ws=sheet(name,H,Wd)
-    for e in rows: add(ws,evrow(e),h=62)
+    for e in rows:
+        v=evrow(e); add(ws,v,h=14.5*max(-(-len(str(x))//(Wd[i]*.92)) for i,x in enumerate(v[:13]) if x)+5)
     ws.auto_filter.ref=ws.dimensions; ws.freeze_panes="D2"
 span=lambda e:(dt(e["end"])-dt(e["start"])).days
 main=[e for e in evs if not e.get("june") and e["category"]!="practico"]
@@ -138,4 +139,9 @@ ws=sheet("Lista pendiente",["Actividad","Propuesta","REAL","Enlace 1","Enlace 2"
 for a,b_,us,l,w in P.WISH: add(ws,[a,b_,""]+([(l[0],l[1])]+[""]*2 if l and not us else evs3(us,3)))
 for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT])
+from openpyxl.worksheet.page import PageMargins
+for ws in wb:  # print only the columns that matter on paper: A4 landscape
+    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C"}.get(ws.title,"I")
+    ws.print_area=f"A1:{last}{ws.max_row}"; ws.page_setup.paperSize=9; ws.page_margins=PageMargins(.3,.3,.4,.4,.2,.2); ws.oddFooter.center.text="&A · &P de &N"
+wb["Calendario Semana"].column_dimensions["D"].width=60
 wb.save("agenda-paris-2027.xlsx")
