@@ -3,6 +3,7 @@ import re
 def ev(id,title,cat,start,end,level,src,**k): return dict(id=id,title=title,category=cat,start=start,end=end,level=level,src=src,**k)
 ALL=("2027-02-13","2027-05-31")
 VPR="https://www.visitparisregion.com/fr/"; SAP="https://www.sortiraparis.com/"
+SV="https://www.salsavida.com/fr/event/france/paris/"
 EXTRA=[
  ev("x-01","Juste Debout: final mundial de danza urbana","escena","2027-03-13","2027-03-14","B",["https://www.juste-debout.com/en"],dates_note="Fechas de la web oficial, leídas en un extracto del buscador. Preselecciones el 11 y 12 de marzo. El recinto aún no está anunciado.",venue="Recinto por anunciar",area="París",why="La gran cita mundial del hip-hop de baile, con batallas en directo.",booking="Entradas desde la web oficial cuando se publique el recinto",priority=2),
  ev("x-02","Final de la StarLigue de balonmano","deporte","2027-06-05","2027-06-05","B",["https://www.paris.fr/evenements/finale-daikin-starligue-2027-a-l-accor-arena-129858"],time="21:00",venue="Accor Arena",area="París 12",dates_note="Sábado 5 de junio, de 21:00 a 23:00.",why="Primera vez que el título francés se decide a partido único.",booking="billetterie.lnh.fr",priority=2,june=True),
@@ -20,27 +21,39 @@ EXTRA=[
  ev("x-14","Barco eléctrico sin licencia en La Villette","paseo",*ALL,"B",[VPR+"marin-d-eau-douce"],venue="Marin d'Eau Douce, Bassin de la Villette",area="París 19",dates_note="Mejor desde abril; el horario de primavera de 2027 no está publicado.",price="Barco de 5 plazas desde 45 € la hora",why="Pícnic a bordo por el canal del Ourcq.",priority=2),
  ev("x-15","La Tête dans les Nuages: recreativas y bolos","juegos",*ALL,"B",[SAP+"en/what-to-do-in-paris/gaming/articles/313668-la-tete-dans-les-nuages-our-discovery-of-the-indoor-leisure-store-at-la-defense"],venue="Westfield Les 4 Temps",area="La Défense",dates_note="Actividad permanente. La ficha consultada es de 2024.",price="Entrada libre; se paga cada juego",why="Más de 150 máquinas y láser tag, a pie de casa.",priority=2),
  ev("x-16","Juego de escape en la calle, Butte-aux-Cailles","juegos",*ALL,"B",["https://ticket.parisjetaime.com/en/other-activities-and-experiences-c11/escape-game-around-street-art-at-butte-aux-cailles-266"],venue="Butte-aux-Cailles",area="París 13",dates_note="Actividad permanente, a la venta en la oficina de turismo.",why="Un barrio con arte urbano y pistas que resolver.",priority=2),
+ ev("x-30","Semana de nieve en Andorra: Grandvalira","escapada","2027-02-14","2027-02-21","C",["https://www.estiber.com/blog/precios-de-los-forfait-en-grandvalira-2024-2025/","https://www.grandvalira.com/en/ski-pass/season-andorra-pass"],venue="Grandvalira",area="Andorra",dates_note="Semana aún sin decidir. Coincide con vacaciones escolares de las zonas A y C.",price="Forfait de 6 días: 396 € según una agencia; confirma en la web oficial",booking="Alojamiento y forfait en cuanto elijas semana",why="El dominio más grande de las tres opciones y el forfait más caro.",priority=2),
+ ev("x-31","Semana de nieve en Les Sept Laux","escapada","2027-02-21","2027-02-28","B",["https://www.lejma.fr/2026/12/13/les-7-laux-hiver-2026-2027-forfaits-wizluge-offres-malines-et-nouveautes-a-connaitre-avant-de-chausser-les-skis/","https://www.forfait2ski.com/les-7-laux/"],venue="Les 7 Laux",area="Isère, cerca de Grenoble",dates_note="Semana aún sin decidir. La estación abre del 19 de diciembre a finales de marzo. Coincide con las zonas A y B.",price="Forfait de 6 días: 225 € en temporada alta",booking="TGV hasta Grenoble y autobús o coche",why="La opción con mejor precio y sin avión.",priority=2),
+ ev("x-32","Semana de nieve en Sierra Nevada","escapada","2027-02-21","2027-02-28","C",["https://www.granadadirect.com/sierra-nevada/forfait/","https://viajessantamona.com/blog/sierra-nevada-2026-2027-forfait-y-donde-dormir"],venue="Sierra Nevada",area="Granada, España",dates_note="Semana aún sin decidir. La temporada está prevista hasta el 25 de abril.",price="Día de adulto: 52 a 69 € según fecha",booking="Vuelo a Granada o Málaga",why="Sol, y Granada para una noche de tapas.",priority=2),
+ ev("x-33","Morat: YEM World Tour","musica","2027-06-16","2027-06-16","B",["https://www.axs.com/fr/events/1438985/morat-tickets","https://75.agendaculturel.fr/concert/morat-yem-wold-tour.html"],venue="Le Bataclan",area="París 11",dates_note="Miércoles 16 de junio, según una agenda cultural.",price="Desde 35,20 €",why="La banda bogotana en una sala pequeña: vale la pena mirar si estás en París.",booking="Compra en la web de la sala o en AXS, no en reventa",priority=1,june=True),
+ ev("x-35","Paris SM Dance Life Festival: salsa y bachata","festival","2027-04-22","2027-04-25","C",[SV+"paris-sm-dance-life-festival/"],venue="H4 Hotel Wyndham Paris Pleyel",area="Saint-Denis",dates_note="Solo en una agenda de salsa, que da el final entre el 25 y el 26.",why="Un fin de semana de clases y baile social.",priority=3),
+ ev("x-36","Paris Sensual Festival: bachata","festival","2027-05-21","2027-05-23","C",[SV+"paris-sensual-festival/"],venue="Espace Liberté",area="Massy",dates_note="Solo en una agenda de salsa. Coincide con el Paris Salsa Festival.",why="Séptima edición, dedicada a la bachata.",priority=3),
+ ev("x-37","Festival de cine brasileño de París (29.ª edición)","festival","2027-04-01","2027-04-30","D",["https://parisjetaime.com/evenement/festival-du-cinema-bresilien-de-paris-l-arlequin-e1467"],venue="Cinéma L'Arlequin",area="París 6",date_flex="abril, días por anunciar",dates_note="La oficina de turismo solo da el mes. En 2026 fue del 7 al 14 de abril.",why="Una semana de cine brasileño en versión original.",priority=2),
+ ev("x-38","Circulation(s): festival de fotografía joven europea","expo","2027-05-22","2027-07-18","B",["https://parisjetaime.com/evenement/circulations-festival-e207","https://75.agendaculturel.fr/exposition/circulation-s-circulation-s-expo.html"],venue="CENTQUATRE-PARIS",area="París 19",dates_note="Del sábado 22 de mayo al domingo 18 de julio.",why="Fotografía nueva en un centro cultural lleno de vida.",priority=2),
+ ev("x-39","Puertas abiertas de los talleres de Belleville","paseo","2027-05-13","2027-05-30","D",["https://parisjetaime.com/evenement/portes-ouvertes-des-ateliers-d-artistes-de-belleville-e034"],venue="Talleres de Belleville; información en la Galerie des AAB",area="París 20",date_flex="mayo, cuatro días por anunciar",dates_note="La oficina de turismo solo da el mes. En 2026 fue del 28 al 31 de mayo.",time="14:00-20:00",price="Gratis",free=True,why="Más de 170 artistas abren su taller.",priority=2),
+ ev("x-40","Festival de Films de Femmes de Créteil","festival","2027-03-01","2027-03-31","D",["https://parisjetaime.com/evenement/festival-international-de-films-de-femmes-e148"],venue="Maison des Arts de Créteil",area="Créteil",date_flex="marzo, días por anunciar",dates_note="La oficina de turismo solo da el mes. En 2026 fue del 6 al 14 de marzo.",why="Cine dirigido por mujeres de todo el mundo.",priority=3),
+ ev("x-41","Carnaval de París: desfile del Bœuf Gras","festival","2027-03-01","2027-03-31","D",["https://parisjetaime.com/evenement/carnaval-de-paris-e107","https://www.carnifest.com/paris-carnival-procession-carnaval-de-paris-2027/"],venue="Barrios del este",area="París 20",date_flex="fecha dudosa: compruébala",dates_note="La oficina de turismo dice marzo y otra web, del 5 al 7. La tradición lo pondría antes de tu llegada: mira carnaval-paris.org.",price="Gratis",free=True,why="Comparsas y fanfarrias por la calle.",priority=3),
+ ev("x-42","Festival de Saint-Denis","musica","2027-06-03","2027-06-30","B",["https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/162124-festival-de-saint-denis-2027-returns-on-june-3-with-the-first-concerts-announced"],venue="Basílica de Saint-Denis y otras salas",area="Saint-Denis",date_flex="final por anunciar",dates_note="Empieza el jueves 3 de junio; el final no se ha anunciado.",why="Música clásica bajo las bóvedas de los reyes de Francia.",priority=3,june=True),
  ev("x-20","Eurostar París–Ámsterdam","practico",*ALL,"B",["https://www.eurostar.com/rw-en/travel-info/travel-planning/eurostar-fares-and-fees","https://thelocal.fr/20261214/eurostar-loses-monopoly-on-amsterdam-paris-train-line"],venue="Gare du Nord",area="París 10",dates_note="El trayecto dura desde 3 h 20. No pude comprobar la disponibilidad del 16 al 18 de abril.",price="Desde 35 € por trayecto; sube a 55–135 € al agotarse lo barato",booking="Compra cuanto antes. GoVolta vende un tren más lento desde 19 €.",why="Baja en Schiphol si duermes en Leiden o Haarlem.",priority=2),
  ev("x-21","Autobús y entrada combinada a Keukenhof","practico","2027-03-18","2027-05-09","C",["https://holland-explorer.com/combiticket-keukenhof/","https://www.amsterdamtips.com/keukenhof-transport"],venue="Línea 850 desde Haarlem, 854 desde Leiden",area="Lisse",dates_note="Precio visto en un revendedor; otra web dice que el de 2027 saldrá poco antes de la temporada.",price="33,50 € por persona, entrada y autobús",why="Evita el coche en el fin de semana con más tráfico.",priority=2),
  ev("x-22","Tren a Chaumont-sur-Loire","practico",*ALL,"B",["https://www.sncf-connect.com/en-en/train/timetables/paris/onzain","https://www.ter.sncf.com/centre-val-de-loire/decouvrir/pack-remi-3-en-1/domaine-chaumont"],venue="Paris-Austerlitz – Onzain",area="Valle del Loira",dates_note="Entre 1 h 33 y 2 h 10 según el tren (horarios de 2026). La estación está a unos 20 minutos a pie del castillo.",price="Entrada al dominio: 21 € en 2026, 17 € con el pack de tren",why="Llegas sin coche a jardines y castillo.",priority=2),
  ev("x-23","Castillo Real de Amboise","escapada",*ALL,"B",["https://www.chateau-amboise.com/en/","https://chateau-amboise.com/en/tarifs"],venue="Château royal d'Amboise",area="Amboise, valle del Loira",dates_note="Abre todos los días salvo el 1 de enero y el 25 de diciembre.",price="17,30 € (tarifa de 2026)",why="Terraza sobre el Loira y la tumba de Leonardo da Vinci.",priority=2),
 ]
 PRICE={
- "1-08":"Desde 35 € según la web del estadio; revisa si queda esa categoría",
+ "1-08":"No encontrado; los 35 € que muestra la web del estadio son del aparcamiento",
  "6-78":"22 a 72 €, según la agenda consultada",
  "7-14":"21 € en 2026",
  "7-04":"22 € en 2026",
- "1-11":"No lo encontré. Referencia: PSG–Brest, desde 45 €; Lens será más caro",
- "1-60":"No lo encontré. Referencia: PSG–Brest, desde 45 €",
- "1-16":"No lo encontré. Referencia: PSG–Brest, desde 45 €",
- "1-22":"No lo encontré. Referencia: PSG–Brest, desde 45 €",
- "1-35":"No lo encontré. Referencia: PSG–Brest, desde 45 €",
+ "1-11":"No encontrado. Referencia: PSG–Brest, desde 45 €; Lens será más caro",
+ "1-60":"No encontrado. Referencia: PSG–Brest, desde 45 €",
+ "1-16":"No encontrado. Referencia: PSG–Brest, desde 45 €",
+ "1-22":"No encontrado. Referencia: PSG–Brest, desde 45 €",
+ "1-35":"No encontrado. Referencia: PSG–Brest, desde 45 €",
  "1-24":"Venta sin abrir. Referencia: Burdeos, desde 80 €; estudiantes desde 15 €",
  "1-36":"Venta sin abrir. Referencia: Burdeos, desde 80 €; estudiantes desde 15 €",
  "1-41":"Venta sin abrir. Referencia: Burdeos, desde 80 €; estudiantes desde 15 €",
  "1-30":"Venta sin abrir. Referencia: pack Brest + Lens, desde 32 €",
  "2-04":"Sin publicar. Opening Week 2026: desde unos 15–29 € según la fuente",
- "3-19":"Sin publicar para esta muestra",
+ "3-19":"No encontrado para esta muestra",
 }
 PATCH={
  "3-37":dict(time="Mar 11:00-22:00; mié-dom 11:00-20:00",why="Excusa para ver el nuevo edificio de Jean Nouvel, con suelos móviles; abre hasta tarde los martes."),
@@ -48,7 +61,8 @@ PATCH={
  "7-11":dict(dates_note="Empieza el lunes 12 de abril; fin sin anunciar. Una previsión de afluencia de terceros marca el 11 de mayo entre los días tranquilos."),
  "6-06":dict(price="30 a 100 € en la web del teatro; las plazas más baratas ya no aparecen"),
  "6-01":dict(price="Desde 38 € en la web del teatro el 23 de diciembre"),
- "6-04":dict(price="Desde 72 € en la web del teatro el 23 de diciembre"),
+ "6-02":dict(price="38 a 205 € en la web del teatro el 23 de diciembre"),"6-03":dict(price="38 a 205 € en la web del teatro el 23 de diciembre"),"6-05":dict(price="38 a 180 € en la web del teatro el 23 de diciembre"),"6-07":dict(price="45 a 180 € en la web del teatro el 23 de diciembre"),
+ "6-04":dict(price="110 a 155 € en la web del teatro el 23 de diciembre"),
  "6-26":dict(price="13 a 153 €",booking="El 23 de diciembre quedaban tres categorías para el sábado 29; el domingo 30 no mostraba entradas.",why="Lang Lang toca dos conciertos de Beethoven con una de las grandes orquestas alemanas."),
  "6-24":dict(price="26 a 36 € (Flor de Toloache)",booking="Flor de Toloache, domingo 23, seguía a la venta el 23 de diciembre. ¡Que viva México! y Lafourcade no mostraban entradas.",book_url="https://philharmoniedeparis.fr/en/activite/29183"),
  "6-23":dict(price="13 a 48 €"),"6-22":dict(price="13 a 88 €",src=["https://philharmoniedeparis.fr/en/activite/29675","https://75.agendaculturel.fr/concert/max-richter.html"]),
@@ -56,12 +70,13 @@ PATCH={
  "6-66":dict(book_url="https://www.cinemadureel.org/en/"),"1-11":dict(booking="La web del club aún no mostraba el botón de compra para este partido el 23 de diciembre. Reventa oficial: Ticketplace."),
 }
 SOLD={"6-16","6-18","6-21","6-22","6-23","6-25","6-x02","6-x03","6-x05","6-36","1-27","6-x23"}  # organiser page showed no standard tickets on 23 Dec
-SPORT=[("Fútbol",r"ligue 1|ligue 2|première ligue|champions league|coupe de france: cuartos|final de la coupe de france$|nations league|parc des princes|clásico femenino|fútbol"),
- ("Rugby",r"rugby|top 14|seis naciones|champions cup"),("Baloncesto",r"basket|nanterre 92|baloncesto"),("Balonmano",r"handball|balonmano|starligue"),
- ("Tenis y pádel",r"roland-garros|tenis|pádel|racket|wta|tennis"),("Hípica",r"longchamp|auteuil|vincennes.*trot|trote|hermès|ecuestre|équestres|hípica|steeple|prix de |hipódromo|jockey|csi 5"),
+SPORT=[("Balonmano",r"handball|balonmano|starligue"),("Fútbol",r"ligue 1|ligue 2|première ligue|champions league|coupe de france: cuartos|final de la coupe de france$|nations league|parc des princes|clásico femenino|fútbol"),
+ ("Rugby",r"rugby|top 14|seis naciones|champions cup"),("Baloncesto",r"basket|nanterre 92|baloncesto"),("Tenis y pádel",r"roland-garros|tenis|pádel|racket|wta|tennis"),("Hípica",r"longchamp|auteuil|vincennes.*trot|trote|hermès|ecuestre|équestres|hípica|steeple|prix de |hipódromo|jockey|csi 5"),
  ("Atletismo y carreras",r"atletismo|marat|semi de paris|trail|10k|run\b|course du grand|indoor \(atl|carrera"),("Ciclismo",r"parís-niza|roubaix|tour de|vélo"),
  ("Motor",r"motor|heures|motogp|f1|kart|montlhéry|tour auto"),("Hockey",r"hockey"),("Voleibol",r"voleibol"),("Combate",r"mma|fighting|jiu"),("Golf",r"golf")]
-SYN=[(r"flamenc","flamenco flamenca"),(r"\bjazz","jazz"),(r"kart","karts karting kart"),(r"ballet|danza|dance|bail","danza ballet baile"),(r"circo|cirque","circo cirque"),(r"vin|vino|wine","vino vinos"),(r"escape","escape room"),(r"juegos","juegos de mesa"),(r"salsa|cumbia|lafourcade|colomb|cub|latin|reguet|karol|don omar|orozco|brasil","latino latina musica latina"),(r"castillo|château","castillo castillos"),(r"ópera","opera")]
+OUT={"6-34","6-x11","6-37","2-53"}  # sold out per the record itself; booking text already says what is left
+LATIN={"6-23","6-24","6-22","6-x04","6-50","6-51","6-52","6-53","6-54","6-55","x-03","x-04","x-33","6-56","x-35","x-36","x-37"}
+SYN=[(r"flamenc","flamenco flamenca"),(r"\bjazz","jazz"),(r"kart","karts karting kart"),(r"ballet|danza\b|dance\b|baile|bailar","danza ballet baile"),(r"circo|cirque","circo cirque"),(r"vinos?\b|vins?\b|wine|viñador","vino vinos"),(r"escape","escape room"),(r"juegos","juegos de mesa"),(r"salsa|cumbia|colombian|cuban|reguetón|brasileñ|mariachi","latino latina musica latina"),(r"castillo|château","castillo castillos"),(r"ópera","opera")]
 # Approximate door-to-door from the La Défense hub; own estimate, order matters.
 WAY=[(r"plenitude|4 temps","A pie desde La Défense"),(r"jean-bouin","unos 40 min, metro 1 y 9 o 10"),(r"parc des princes","unos 40 min, metro 1 y 9"),(r"roland-garros|auteuil","unos 40 min, metro 1, 9 y 10"),
  (r"accor arena","unos 30 min, RER A y metro 14"),(r"adidas arena","unos 35 min, RER E y metro 12"),(r"^stade de france","unos 40 min, RER A y RER B o D"),(r"philharmonie|cité de la musique|cité des sciences|la villette","unos 40 min, RER E y metro 5 o 7"),
@@ -81,7 +96,9 @@ def enrich(e):
     if e["id"] in SOLD:
         e["sale"]="none"; e["priority"]=max(2,e.get("priority") or 2)
         e["booking"]=("Solo quedaban palcos y VIP en la web del estadio el 23 de diciembre. Vigila billetterie.fff.fr y la reventa oficial." if e["id"]=="1-27" else "Sin entradas en la web oficial el 23 de diciembre. Vuelve a mirar por si salen devoluciones o reventa oficial.")
-    kw=" ".join(w for r,w in SYN if re.search(r,t)); 
+    kw=" ".join(w for r,w in SYN if re.search(r"\b(?:"+r+")",t) and not (w.startswith("latino") and e["category"] not in ("musica","festival","escena")))
+    if e["id"] in LATIN and "latino" not in kw: kw=(kw+" latino latina musica latina").strip()
+    if e["id"] in OUT: e["sale"]="none"
     if kw: e["kw"]=kw
     if e["category"]!="escapada":
         for r,w in WAY:

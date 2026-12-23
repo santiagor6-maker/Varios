@@ -60,14 +60,13 @@ for e in evs:
 print(len(evs),{l:sum(e["level"]==l for e in evs) for l in "ABCD"}); print(*err,sep="\n")
 evs.sort(key=lambda e:(e["start"],e["end"],e["title"]))
 with open("events.json","w") as f: f.write("[\n"+",\n".join(json.dumps(e,ensure_ascii=False) for e in evs)+"\n]\n")
-json.dump([dict(w=P.W,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
+json.dump([dict(w=P.W,snow=P.SNOW,tip=P.SNOWTIP,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
 
 # --- workbook, same layout as the previous agenda, expanded ---
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 DAY="Lun Mar Mié Jue Vie Sáb Dom".split(); LV=dict(A="Organizador",B="Otra web fiable",C="Solo terceros",D="Fecha estimada")
 CAT=dict(deporte="Deporte",expo="Exposición",festival="Festival",salon="Salón",musica="Música",escena="Teatro y danza",gastronomia="Gastronomía",juegos="Juegos",paseo="Paseo",escapada="Escapada",practico="Práctico")
-COST=dict(bajo="Bajo: menos de 60 € para dos",medio="Medio: 60–150 € para dos",alto="Alto: más de 150 € para dos")
 BLUE,LINK="0A3AA0","0A3AA0"; dt=D.date.fromisoformat; thin=Side(style="thin",color="D4DBEA")
 wb=Workbook(); wb.remove(wb.active)
 def link(e): return e.get("book_url") or e["src"][0]
@@ -88,21 +87,25 @@ def add(ws,vals,fill=None,bold=False,h=None):
         w=ws.column_dimensions[c.column_letter].width
         if isinstance(c.value,str): lines=max(lines,-(-len(c.value)*1.12//w))
     ws.row_dimensions[r].height=h or 15.5*lines+4
-def evs3(us): return [(ids[u]["title"]+(" (sin entradas el 23 dic)" if ids[u].get("sale") else ""),link(ids[u])) for u in us[:3]]+[""]*(3-len(us[:3]))
-def price(us): return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:2] if ids[u]["category"]!="practico")).strip(" /")
-ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3"],[12,7,24,58,24,30,30,32,32,32])
+def evs3(us,n=4): return [(ids[u]["title"]+(" (sin entradas el 23 dic)" if ids[u].get("sale") else ""),link(ids[u])) for u in us[:n]]+[""]*(n-len(us[:n]))
+def price(us): return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:2] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
+ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,30,26,36,36,30,30])
 def head(t,color=BLUE):
-    ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=10)
+    ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=11)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
+def BUD(w): return f"{w['budget']} para dos (estimación)" if "budget" in w else "gasto según la semana de nieve"
 def line(d,m,t,us,fill): 
     e=ids[us[0]] if us else {}
     add(ws,[dt(d) if d else "",DAY[dt(d).weekday()] if d else "",m,t,"",price(us),e.get("way",""),*evs3(us)],fill)
+head("Semana de nieve: "+P.SNOWTIP.split(". ")[0].replace("Mi recomendación","mi recomendación"))
+for a,t,u in P.SNOW: line(None,a,t,[u],"F4F6FA")
+add(ws,["","","Por qué",P.SNOWTIP]+[""]*7,"F4F6FA")
 for n,w in enumerate(P.W):
-    head(f'{w["label"]} · {w.get("title") or w["name"]} · {w.get("budget") or COST[w["cost"]]}')
+    head(f'{w["label"]} · {w.get("title") or w["name"]} · {BUD(w)}')
     vs=w.get("variants"); base="FFFFFF"
     for key,v in (vs or {"":w}).items():
         f={"a":"E3F1FB","b":"FFF4D6","":base}[key]
-        if vs: head({"a":"Si la nieve es del 14 al 21 de febrero: ","b":"Si la nieve es del 21 al 28 de febrero: "}[key]+v["title"],"5B7FC7" if key=="a" else "8A6A10")
+        if vs: head({"a":"Si la nieve es del 14 al 21 de febrero: ","b":"Si la nieve es del 21 al 28 de febrero: "}[key]+v["title"]+" · "+v["budget"],"5B7FC7" if key=="a" else "8A6A10")
         for d,m,t,us in v["slots"]: line(d,m,t,us,f)
     g="F4F6FA"
     away=" (solo si estás en París)" if vs else ""
@@ -120,9 +123,13 @@ span=lambda e:(dt(e["end"])-dt(e["start"])).days
 main=[e for e in evs if not e.get("june") and e["category"]!="practico"]
 dump("Actividades",sorted((e for e in main if span(e)<=21),key=lambda e:(max(e["start"],"2027-02-13"),e["end"])))
 dump("Exposiciones y temporadas",sorted((e for e in main if span(e)>21),key=lambda e:e["end"]))
-ws=sheet("Reservas",["Cuándo","Qué","Detalle","Hecho","Enlace 1","Enlace 2","Enlace 3","Enlace 4"],[26,32,56,10,34,34,34,34])
-for a,b_,c,us in P.BOOK: add(ws,[a,b_,c,""]+[(ids[u]["title"],link(ids[u])) for u in us[:4]]+[""]*(4-len(us[:4])))
+ws=sheet("Reservas",["Cuándo","Bloque","Evento","Fecha","Precio","Consejo","Hecho","Enlace"],[26,30,44,22,36,56,10,42])
+for n,(a,b_,c,us) in enumerate(P.BOOK):
+    for k,u in enumerate(us):
+        e=ids[u]; f=lambda x:dt(x).strftime("%d/%m/%Y")
+        add(ws,[a,b_,e["title"]+(" (sin entradas el 23 dic)" if e.get("sale") else ""),f(e["start"]) if e["start"]==e["end"] else f(e["start"])+" a "+f(e["end"]),e.get("price",""),c if k==0 else e.get("booking",""),"",(link(e),link(e))],"F4F6FA" if n%2 else None)
+ws.auto_filter.ref=ws.dimensions
 ws=sheet("Lista pendiente",["Actividad","Propuesta","REAL","Enlace 1","Enlace 2","Enlace 3"],[28,60,22,36,36,36])
-for a,b_,us,l,w in P.WISH: add(ws,[a,b_,""]+([(l[0],l[1])]+[""]*2 if l and not us else evs3(us)))
+for a,b_,us,l,w in P.WISH: add(ws,[a,b_,""]+([(l[0],l[1])]+[""]*2 if l and not us else evs3(us,3)))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT])
 wb.save("agenda-paris-2027.xlsx")
