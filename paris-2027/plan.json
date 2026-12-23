@@ -181,7 +181,7 @@
      "Todo es a cubierto salvo el rugby. Tarde alternativa en la Alhambra del Instituto del Mundo Árabe.",
      "3-42"
     ],
-    "free": "3-64",
+    "free": "x-163",
     "study": [
      "Marie Laurencin en el Luxemburgo: abre todos los días",
      "3-20"
@@ -413,7 +413,7 @@
     "name": "Eliades Ochoa",
     "start": "2027-03-12",
     "end": "2027-03-14",
-    "budget": "desde unos 155 €",
+    "budget": "desde unos 155 € comprando la barbacoa este año; 165 € desde enero",
     "title": "Barbacoa, vino y Eliades Ochoa",
     "slots": [
      [
@@ -646,7 +646,7 @@
      "En lugar de los jardines, quédate dentro del palacio de Versalles.",
      "3-49"
     ],
-    "free": "4-x06",
+    "free": "x-162",
     "study": [
      "Chaplin con orquesta, sábado a las 16:00",
      "6-x07"
@@ -836,7 +836,7 @@
      [
       "2027-04-16",
       "Viernes, tarde",
-      "Eurostar a media tarde desde la Gare du Nord. Baja en Schiphol y duerme en Haarlem: allí termina el desfile y sale el autobús a Keukenhof.",
+      "Eurostar a media tarde desde la Gare du Nord; el viaje dura unas 3 h 20. Si ese viernes tienes clase o trabajo, busca uno de última hora o sal el sábado temprano, que el desfile acaba de noche. Baja en Schiphol y duerme en Haarlem: allí termina el desfile y sale el autobús a Keukenhof.",
       [
        "x-20"
       ]
@@ -1138,6 +1138,7 @@
      "En el Loira, refúgiate en el castillo de Amboise. En París, la Foire de Paris sigue abierta.",
      "5-41"
     ],
+    "freetext": "Solo si no viajas al Loira: el Louvre, el viernes por la noche.",
     "free": "3-71",
     "study": [
      "Solange Pessoa y Kishio Suga en la Fondation Cartier",
@@ -1163,10 +1164,17 @@
      ],
      [
       "2027-05-15",
-      "Sábado, día",
-      "Finales de la Copa de Francia de balonmano en Bercy. Plan romántico para la noche: Vaux-le-Vicomte a la luz de las velas, si confirma que abre ese sábado. Alternativa de fútbol: la final de la Coupe de France, esa misma noche en el Stade de France, cuando salga la venta.",
+      "Sábado, 10:30–19:15",
+      "Finales de la Copa de Francia de balonmano en Bercy. El orden de los partidos aún no está publicado: mira cuáles te interesan. Las finales siguen el domingo de 9:30 a 17:30.",
       [
-       "2-47",
+       "2-47"
+      ]
+     ],
+     [
+      "2027-05-15",
+      "O bien, sábado desde las 17:00",
+      "En lugar del balonmano, Vaux-le-Vicomte a la luz de las velas, si confirma que abre ese sábado. Cuenta casi dos horas de ida y comprueba antes la lanzadera y el último tren de vuelta. La final de la Coupe de France es ese mismo día en el Stade de France: solo da tiempo a una de las tres cosas.",
+      [
        "7-04",
        "1-50"
       ]
@@ -1390,7 +1398,7 @@
     "trip": "200–400 €",
     "pas": "450 €",
     "bed": "380–580 € un estudio",
-    "total": "1.050–1.450 €",
+    "total": "1.030–1.430 €",
     "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
    {
@@ -1401,7 +1409,7 @@
     "trip": "250–500 €",
     "pas": "620–830 €, a precio de día suelto",
     "bed": "600–1.000 €",
-    "total": "1.450–2.300 €",
+    "total": "1.470–2.330 €",
     "miss": "Lo mismo que con Les Sept Laux."
    },
    {
@@ -1412,7 +1420,7 @@
     "trip": "350–550 €",
     "pas": "790 €",
     "bed": "600–1.000 €",
-    "total": "1.750–2.350 €",
+    "total": "1.740–2.340 €",
     "miss": "Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."
    }
   ],

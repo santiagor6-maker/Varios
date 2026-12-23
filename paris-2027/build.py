@@ -80,7 +80,7 @@ def sheet(name,head,widths,filt=True):
 def add(ws,vals,fill=None,bold=False,h=None):
     ws.append([v[0] if isinstance(v,tuple) else v for v in vals]); r=ws.max_row; lines=1
     for i,v in enumerate(vals):
-        c=ws.cell(r,i+1); c.alignment=Alignment(vertical="top",wrap_text=True,indent=1 if i else 0); c.border=Border(bottom=thin); c.font=Font(bold=bold)
+        c=ws.cell(r,i+1); c.alignment=Alignment(vertical="top",wrap_text=True,indent=1 if i else 0); c.border=Border(bottom=thin,right=thin); c.font=Font(bold=bold)
         if fill: c.fill=PatternFill("solid",fgColor=fill)
         if isinstance(v,tuple): c.hyperlink=v[1]; c.font=Font(color=LINK,underline="single")
         if isinstance(c.value,D.date): c.number_format="dd/mm/yyyy"; c.alignment=Alignment(vertical="top",horizontal="left")
@@ -97,7 +97,7 @@ def price(us):
     p=[(short(ids[u]["title"]),ids[u].get("price") or "Gratis") for u in us[:3] if ids[u].get("price") or ids[u].get("free")]
     if len(us)>1: return "\n".join(f"{a}: {b}" for a,b in p)
     return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:3] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
-ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,30,26,40,40,40,40])
+ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,32,32,40,40,40,40])
 def head(t,color=BLUE):
     ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=7)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
@@ -108,9 +108,6 @@ def ways(us):  # name the event when a slot offers more than one
     return w[0][1] if len(us)==1 and w else w[0][1] if w and len(w)==len(us) and len({x for _,x in w})==1 else "\n".join(f"{a}: {b}" for a,b in w)
 def line(d,m,t,us,fill): 
     add(ws,[dt(d) if d else "",DAY[dt(d).weekday()] if d else "",m,t,"",price(us),ways(us),*evs3(us)],fill)
-head("Semana de nieve. "+P.SNOWTIP)
-for o in P.SNOW: add(ws,["","",o["name"]+", "+o["week"],f"Total para dos: {o['total']}. Transporte {o['trip']}, forfaits {o['pas']}, alojamiento {o['bed']}. Te pierdes: {o['miss']}","",ids[o["uid"]]["price"],o["way"],*evs3([o["uid"]])],"F4F6FA")
-add(ws,["","","Cómo se calcula",P.SNOWNOTE]+[""]*7,"F4F6FA")
 for n,w in enumerate(P.W):
     head(f'{w["label"]} · {w.get("title") or w["name"]} · {BUD(w)}')
     vs=w.get("variants"); base="FFFFFF"
@@ -121,9 +118,13 @@ for n,w in enumerate(P.W):
     g="F4F6FA"
     away=" (solo si estás en París)" if vs else ""
     line(None,"Si llueve"+away,w["rain"][0],[w["rain"][1]],g)
-    line(None,"Gratis"+away,ids[w["free"]].get("why",""),[w["free"]],g)
+    line(None,"Gratis"+away,w.get("freetext") or ids[w["free"]].get("why",""),[w["free"]],g)
     line(None,"Si toca estudiar"+away,w["study"][0]+".",[w["study"][1]],g)
     for t,u in w["week"]: line(None,w.get("weekname","Entre semana, después")+away,t+".",[u],g)
+cal=ws; ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Te pierdes","Enlace"],[18,20,18,16,24,22,38,40,34])
+for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"],x["trip"],x["pas"],x["bed"],x["way"],x["miss"],evs3([x["uid"]],1)[0]])
+for t in [P.SNOWTIP]+re.split(r"(?<=[.]) (?=Forfaits|Los precios|Muchos|No elijas|En las dos|Antes de pagar)",P.SNOWNOTE):
+    ws.append([t]); ws.merge_cells(start_row=ws.max_row,start_column=1,end_row=ws.max_row,end_column=8); c=ws.cell(ws.max_row,1); c.alignment=Alignment(wrap_text=True,vertical="top"); ws.row_dimensions[ws.max_row].height=15*(-(-len(t)//180))+5
 H=["Desde","Hasta","Evento","Descripción","Hora","Lugar","Zona","Precio","Fuente de la fecha","Tipo","Deporte","Entradas","Imprescindible","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[12,12,36,42,18,27,20,27,14,14,13,34,14,40,26,38,38]
 def evrow(e): return [dt(e["start"]),dt(e["end"]),e["title"],e.get("why",""),e.get("time",""),e.get("venue",""),e.get("area",""),e.get("price") or ("Gratis" if e.get("free") else "No encontrado: mira la taquilla" if e["category"]!="practico" else ""),LV[e["level"]],CAT[e["category"]],e.get("sport",""),e.get("booking",""),"Sí" if e.get("priority")==1 else "",e.get("dates_note",""),e.get("way",""),(link(e),link(e)),(e["src"][0],e["src"][0])]
 def dump(name,rows):
@@ -147,7 +148,7 @@ for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT])
 from openpyxl.worksheet.page import PageMargins
 for ws in wb:  # print only the columns that matter on paper: A4 landscape
-    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C"}.get(ws.title,"I")
+    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"H"}.get(ws.title,"I")
     ws.print_area=f"A1:{last}{ws.max_row}"; ws.page_setup.paperSize=9; ws.page_margins=PageMargins(.3,.3,.4,.4,.2,.2); ws.oddFooter.center.text="&A · &P de &N"
 wb["Calendario Semana"].column_dimensions["D"].width=60
 wb.save("agenda-paris-2027.xlsx")
