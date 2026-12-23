@@ -191,8 +191,8 @@
     "end": "2027-02-28",
     "variants": {
      "a": {
-      "budget": "desde unos 150 €, más el PSG: 90 € a precio de referencia, y Lens costará más",
-      "title": "Billie Holiday, circo y PSG–Lens",
+      "budget": "desde unos 185 €, más el PSG: 90 € a precio de referencia, y Lens costará más",
+      "title": "Billie Holiday, cumbia y PSG–Lens",
       "slots": [
        [
         "2027-02-26",
@@ -222,11 +222,10 @@
        ],
        [
         "2027-02-27",
-        "Sábado, noche",
-        "Concierto en uno de los clubes de la rue des Lombards. El programa de primavera aún no ha salido. Si prefieres bailar, Salsa Atelier Festival.",
+        "Sábado, 21:30",
+        "Cumbia Ya!, orquesta colombiana de once músicos, en el Studio de l'Ermitage. Compra pronto: caben unas 250 personas.",
         [
-         "6-x38",
-         "x-46"
+         "x-59"
         ]
        ],
        [
@@ -269,6 +268,14 @@
         ]
        ],
        [
+        "2027-02-27",
+        "Si vuelves el sábado",
+        "Cumbia Ya! toca esa noche a las 21:30. Si no llegas, una agenda anuncia otra fecha el 27 de marzo.",
+        [
+         "x-59"
+        ]
+       ],
+       [
         "2027-02-28",
         "Si llegas pronto y sin fútbol",
         "Fayet en la Fondation Louis Vuitton: le queda una semana.",
@@ -280,6 +287,10 @@
      }
     },
     "week": [
+     [
+      "Chris Potter, saxo de jazz, el miércoles 3",
+      "x-71"
+     ],
      [
       "Filarmónica Joven de Colombia el martes 2",
       "6-x04"
@@ -309,7 +320,7 @@
     "name": "Louvre y Chatou",
     "start": "2027-03-05",
     "end": "2027-03-07",
-    "budget": "desde unos 70 €",
+    "budget": "desde unos 45 €, más lo que tomes en el pub",
     "title": "Louvre y Versalles gratis, Chatou y baloncesto",
     "slots": [
      [
@@ -396,9 +407,10 @@
      [
       "2027-03-12",
       "Viernes, 20:30",
-      "Hamilton de Holanda, mandolina brasileña en la Salle Gaveau.",
+      "Hamilton de Holanda, mandolina brasileña en la Salle Gaveau. Más barato y para bailar: La Cumbia del Infinito, en un barco.",
       [
-       "6-51"
+       "6-51",
+       "x-62"
       ]
      ],
      [
@@ -508,6 +520,10 @@
     ],
     "week": [
      [
+      "Emmet Cohen, piano de jazz, el jueves 25",
+      "x-73"
+     ],
+     [
       "L'Elisir d'amore en la Bastilla desde el 23 de marzo",
       "6-06"
      ],
@@ -558,8 +574,9 @@
      [
       "2027-03-27",
       "Sábado, 20:15",
-      "Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €.",
+      "Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €. Si se confirma la segunda fecha de Cumbia Ya!, cámbialo por la cumbia.",
       [
+       "x-60",
        "2-48"
       ]
      ],
@@ -592,6 +609,10 @@
      ]
     ],
     "week": [
+     [
+      "CLaP, cine latinoamericano, desde el martes 30",
+      "x-70"
+     ],
      [
       "30 de marzo, 10:00: venta de Roland-Garros",
       "2-02"
@@ -698,7 +719,7 @@
     "start": "2027-04-09",
     "end": "2027-04-11",
     "budget": "desde unos 200 €, casi todo por Maalouf; kart aparte",
-    "title": "Ludiverse, Maalouf y cerezos",
+    "title": "Ludiverse, Maalouf y baile latino gratis",
     "slots": [
      [
       "2027-04-09",
@@ -718,8 +739,8 @@
      ],
      [
       "2027-04-10",
-      "Sábado, 16:15",
-      "Kart con realidad virtual en EVA, también en Montreuil: media hora de carrera y de vuelta a La Défense.",
+      "Opcional, sábado 16:15",
+      "Kart con realidad virtual en EVA, también en Montreuil. Va justo con el concierto: si llegas cansado, déjalo para otro día.",
       [
        "x-11"
       ]
@@ -742,8 +763,16 @@
      ],
      [
       "2027-04-11",
+      "Domingo, 15:00",
+      "Bal Pop' en el Centquatre: baile gratis con Eddy y Son Picante, que toca salsa, son cubano y vallenato.",
+      [
+       "x-61"
+      ]
+     ],
+     [
+      "2027-04-11",
       "O bien, domingo 14:00",
-      "Carreras en ParisLongchamp. Sceaux queda al otro lado de la ciudad: elige uno de los dos. Es la primera vuelta de las presidenciales: ambiente especial y posibles concentraciones por la noche.",
+      "Carreras en ParisLongchamp. Queda al otro lado de la ciudad: sustituye a los cerezos y al baile, no se suma. Ese día es la primera vuelta de las presidenciales: ambiente especial y posibles concentraciones por la noche.",
       [
        "2-66",
        "7-53"
@@ -834,6 +863,10 @@
     ],
     "week": [
      [
+      "Lucía La Bronce, flamenco en Suresnes, el jueves 22",
+      "x-64"
+     ],
+     [
       "The Broad en la Fondation Louis Vuitton desde el 21",
       "3-x01"
      ],
@@ -907,6 +940,10 @@
     ],
     "week": [
      [
+      "Chucho Valdés en el Châtelet, miércoles 28: el concierto de la semana",
+      "x-58"
+     ],
+     [
       "Joyaux, de Balanchine, martes 27 o jueves 29",
       "6-09"
      ],
@@ -973,6 +1010,10 @@
      ]
     ],
     "week": [
+     [
+      "La Salida, ballet flamenco, el martes 4",
+      "x-63"
+     ],
      [
       "U2 en el Stade de France el miércoles 5",
       "6-45"
@@ -1047,6 +1088,14 @@
      ]
     ],
     "week": [
+     [
+      "Kurt Elling, voz de jazz, el martes 11",
+      "x-76"
+     ],
+     [
+      "Rogê, samba de Río, el jueves 13",
+      "x-66"
+     ],
      [
       "Disneyland: entre semana, mejor que en puente",
       "7-11"
@@ -1361,10 +1410,12 @@
    ],
    [
     "Si te quedas unos días en París",
-    "Le Bourget del 18 al 20, Morat el 16 y los grandes veleros de Rouen el fin de semana del 26 y 27.",
+    "Le Bourget del 18 al 20, Morat el 16, atletismo en Charléty y Don Omar el 25, y los grandes veleros de Rouen el fin de semana del 26 y 27.",
     [
      "7-41",
      "x-33",
+     "x-88",
+     "x-03",
      "7-42"
     ]
    ]
@@ -1381,9 +1432,11 @@
    [
     "Ya: poca oferta",
     "Conciertos que más encajan contigo",
-    "Todos seguían a la venta el 23 de diciembre según la web consultada. Son la primera compra que haría.",
+    "Son la primera compra que haría. Seguían a la venta el 23 de diciembre, salvo Chucho Valdés, cuya taquilla daba señales contradictorias: empieza por él.",
     [
+     "x-58",
      "6-x04",
+     "x-59",
      "6-24",
      "6-50",
      "6-19"

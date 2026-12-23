@@ -27,20 +27,21 @@ W = [
   rain=('Todo es a cubierto salvo el rugby. Tarde alternativa en la Alhambra del Instituto del Mundo Árabe.', '3-42'), free="3-64", study=("Marie Laurencin en el Luxemburgo: abre todos los días","3-20")),
  dict(id="f03", label="26–28 feb", name="PSG–Lens", start="2027-02-26", end="2027-02-28",
   variants=dict(
-   a=dict(budget="desde unos 150 €, más el PSG: 90 € a precio de referencia, y Lens costará más", title="Billie Holiday, circo y PSG–Lens", slots=[
+   a=dict(budget="desde unos 185 €, más el PSG: 90 € a precio de referencia, y Lens costará más", title="Billie Holiday, cumbia y PSG–Lens", slots=[
      ("2027-02-26","Viernes, hasta las 21:00","Vallotton abre ese día en el Jacquemart-André, con nocturna. Deja el Louvre para el viernes gratuito del 5 de marzo.",["3-19"]),
      ("2027-02-27","Sábado, 10:00","Exposición de Billie Holiday en la Philharmonie, con reserva. Los conciertos de ese fin de semana ya no mostraban entradas: mira si hay devoluciones.",["6-17","6-x03"]),
      ("2027-02-27","Sábado, tarde","Cirque d'Hiver Bouglione, pendiente en tu lista. Termina una semana después. Si prefieres caballos, Les Folies Gruss sigue hasta el 28 de marzo.",["6-78","x-43"]),
-     ("2027-02-27","Sábado, noche","Concierto en uno de los clubes de la rue des Lombards. El programa de primavera aún no ha salido. Si prefieres bailar, Salsa Atelier Festival.",["6-x38","x-46"]),
+     ("2027-02-27","Sábado, 21:30","Cumbia Ya!, orquesta colombiana de once músicos, en el Studio de l'Ermitage. Compra pronto: caben unas 250 personas.",["x-59"]),
      ("2027-02-28","Domingo, 11:00","Fondation Louis Vuitton: Fayet termina el 8 de marzo.",["3-11"]),
      ("2027-02-28","Domingo, 20:45","PSG–Lens, con hora ya fijada por el club. A la vuelta evita el tramo central del RER A.",["1-11","7-65"])]),
    b=dict(away="alts", budget="desde unos 90 € a precio de referencia; Lens costará más", title="Vuelta de la nieve y PSG–Lens", slots=[
      ("2027-02-26","Viernes y sábado","Últimos días de esquí.",[]),
      ("2027-02-28","Domingo, 20:45","PSG–Lens solo si llegas a París antes de las 18:00. Compra la entrada después del billete de vuelta.",["1-11","7-65"]),
+     ("2027-02-27","Si vuelves el sábado","Cumbia Ya! toca esa noche a las 21:30. Si no llegas, una agenda anuncia otra fecha el 27 de marzo.",["x-59"]),
      ("2027-02-28","Si llegas pronto y sin fútbol","Fayet en la Fondation Louis Vuitton: le queda una semana.",["3-11"])])),
-  week=[("Filarmónica Joven de Colombia el martes 2","6-x04"),("Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €","2-40"),("Salón de la Agricultura, mejor martes o jueves","5-06")],
+  week=[('Chris Potter, saxo de jazz, el miércoles 3', 'x-71'),("Filarmónica Joven de Colombia el martes 2","6-x04"),("Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €","2-40"),("Salón de la Agricultura, mejor martes o jueves","5-06")],
   rain=('El plan ya es a cubierto. Si te sobra tiempo en La Villette, la muestra de magia está al lado de la Philharmonie.', '3-32'), free="3-64", study=("Órgano gratis en Saint-Eustache, domingo a las 17:00","6-75")),
- dict(id="f04", label="5–7 mar", name="Louvre y Chatou", start="2027-03-05", end="2027-03-07", budget="desde unos 70 €", title="Louvre y Versalles gratis, Chatou y baloncesto",
+ dict(id="f04", label="5–7 mar", name="Louvre y Chatou", start="2027-03-05", end="2027-03-07", budget="desde unos 45 €, más lo que tomes en el pub", title="Louvre y Versalles gratis, Chatou y baloncesto",
   slots=[
    ("2027-03-05","Viernes, 18:00–21:00","Noche gratuita del Louvre.",["3-69"]),
    ("2027-03-06","Sábado, 10:00","Foire de Chatou: antigüedades y jamones en la isla de los impresionistas, directo en RER A desde La Défense.",["5-08"]),
@@ -51,7 +52,7 @@ W = [
   rain=('En lugar de Chatou, último fin de semana de Fayet en la Fondation Louis Vuitton.', '3-11'), free="2-18", study=("Primer domingo gratis en Orsay o la Orangerie, con reserva","3-65")),
  dict(id="f05", label="12–14 mar", name="Eliades Ochoa", start="2027-03-12", end="2027-03-14", budget="desde unos 155 €", title="Barbacoa, vino y Eliades Ochoa",
   slots=[
-   ("2027-03-12","Viernes, 20:30","Hamilton de Holanda, mandolina brasileña en la Salle Gaveau.",["6-51"]),
+   ("2027-03-12","Viernes, 20:30","Hamilton de Holanda, mandolina brasileña en la Salle Gaveau. Más barato y para bailar: La Cumbia del Infinito, en un barco.",["6-51","x-62"]),
    ("2027-03-13","Sábado, mediodía","Barbecue Expo en el Parc Floral. El pase cuesta 10 € hasta el 31 de diciembre y 15 € después.",["5-12"]),
    ("2027-03-13","Sábado, 20:00","Eliades Ochoa, de Buena Vista Social Club, en el Grand Rex. Alternativas: Au Fil des Voix en el Trianon, o Irlanda–Francia en un pub a las 21:10.",["6-50","x-51","1-20"]),
    ("2027-03-14","Domingo","Feria de vinos en Saint-Germain-en-Laye. Ya conoces la ciudad; esta vez vas a catar, en las antiguas caballerizas reales. Si no fuiste a Chatou, queda de camino y es su último día.",["5-14","5-08"])],
@@ -64,17 +65,17 @@ W = [
    ("2027-03-20","Sábado, noche","PSG–Estrasburgo o Stade Français–Pau, según el día que fije la liga. Si no encajan, clausura de Au Fil des Voix en el Cabaret Sauvage.",["1-22","1-24","x-52"]),
    ("2027-03-21","Domingo, mañana","Brocante de diseño, un mercadillo de antigüedades y vintage, junto a Jussieu.",["5-20"]),
    ("2027-03-21","Domingo, tarde","Les Folies Gruss, circo con caballos en el Bois de Boulogne: es su penúltimo domingo. Mira el horario. Por menos dinero, cine a 5 € si se confirma el Printemps du Cinéma.",["x-43","6-65"])],
-  week=[("L'Elisir d'amore en la Bastilla desde el 23 de marzo","6-06"),("Paris Basketball–Olimpia Milano el martes 23","2-25"),("Marcel Duchamp en el Grand Palais","3-04")],
+  week=[('Emmet Cohen, piano de jazz, el jueves 25', 'x-73'),("L'Elisir d'amore en la Bastilla desde el 23 de marzo","6-06"),("Paris Basketball–Olimpia Milano el martes 23","2-25"),("Marcel Duchamp en el Grand Palais","3-04")],
   rain=('En lugar de la brocante, la Alhambra: el Instituto del Mundo Árabe está enfrente.', '3-42'), free="4-08", study=("Mande-Jazz Ensemble, sábado a las 20:00","6-x06")),
  dict(id="f07", label="26–29 mar", name="Pascua", start="2027-03-26", end="2027-03-29", budget="desde unos 210 €; 120 € sin Star Wars", title="Pascua: Versalles y Francia–España",
   slots=[
    ("2027-03-26","Viernes, 19:30","L'Elisir d'amore, la ópera más ligera de la temporada.",["6-06"]),
    ("2027-03-27","Sábado, mañana","Arranca la temporada de fuentes y música en los jardines de Versalles. Esos días cierran a las 17:30.",["4-11"]),
-   ("2027-03-27","Sábado, 20:15","Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €.",["2-48"]),
+   ("2027-03-27","Sábado, 20:15","Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €. Si se confirma la segunda fecha de Cumbia Ya!, cámbialo por la cumbia.",["x-60","2-48"]),
    ("2027-03-28","Domingo, 15:00","Star Wars con orquesta en directo en el Zénith, 50 años después del estreno. Confirma la hora. Ve en metro 1 y 5: ese fin de semana el RER E no cruza París. Esa madrugada se adelanta el reloj.",["6-61","7-56","7-x01"]),
    ("2027-03-28","Domingo, 20:45","Francia–España, en un bar con pantalla. En el estadio solo si aparece una entrada en la reventa oficial.",["1-27"]),
    ("2027-03-29","Lunes festivo","Día suave: Salon Vivre Autrement en el Parc Floral, con registro gratuito.",["5-21","7-55"])],
-  week=[("30 de marzo, 10:00: venta de Roland-Garros","2-02"),("Company, musical de Sondheim en inglés","6-31"),("La Orangerie celebra su centenario desde el 31","3-08")],
+  week=[('CLaP, cine latinoamericano, desde el martes 30', 'x-70'),("30 de marzo, 10:00: venta de Roland-Garros","2-02"),("Company, musical de Sondheim en inglés","6-31"),("La Orangerie celebra su centenario desde el 31","3-08")],
   rain=('En lugar de los jardines, quédate dentro del palacio de Versalles.', '3-49'), free="5-22", study=("Chaplin con orquesta, sábado a las 16:00","6-x07")),
  dict(id="f08", label="2–4 abr", name="Derbi y maratón", start="2027-04-02", end="2027-04-04", budget="desde unos 20 €, más el derbi, con precio sin publicar", title="Derbi de París y maratón",
   slots=[
@@ -85,14 +86,15 @@ W = [
    ("2027-04-04","Domingo, tarde","Museo gratis del primer domingo con reserva previa.",["3-66"])],
   week=[("Paris Basketball–FC Barcelona el jueves 8","2-29"),("Aura, luz y música en los Invalides","x-55"),("Champions: posibles cuartos del PSG","1-31")],
   rain=('Después de ver un rato del maratón, Duchamp en el Grand Palais queda junto a los Campos Elíseos.', '3-04'), free="3-63", study=("Paseo corto bajo los cerezos del Jardin des Plantes","4-14")),
- dict(id="f09", label="9–11 abr", name="Juegos de mesa", start="2027-04-09", end="2027-04-11", budget="desde unos 200 €, casi todo por Maalouf; kart aparte", title="Ludiverse, Maalouf y cerezos",
+ dict(id="f09", label="9–11 abr", name="Juegos de mesa", start="2027-04-09", end="2027-04-11", budget="desde unos 200 €, casi todo por Maalouf; kart aparte", title="Ludiverse, Maalouf y baile latino gratis",
   slots=[
    ("2027-04-09","Viernes, 20:30","«Por un puñado de dólares» con orquesta en el Grand Rex.",["6-62"]),
    ("2027-04-10","Sábado, 9:30–16:00","Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. Confirma la fecha en su web antes de comprar. Sal antes de las 16:00.",["5-32"]),
-   ("2027-04-10","Sábado, 16:15","Kart con realidad virtual en EVA, también en Montreuil: media hora de carrera y de vuelta a La Défense.",["x-11"]),
+   ("2027-04-10","Opcional, sábado 16:15","Kart con realidad virtual en EVA, también en Montreuil. Va justo con el concierto: si llegas cansado, déjalo para otro día.",["x-11"]),
    ("2027-04-10","Sábado, 20:00","Ibrahim Maalouf celebra 20 años de directo en la Plenitude Arena, al lado de casa.",["6-x08"]),
    ("2027-04-11","Domingo, mañana","Hanami en el Parc de Sceaux si los cerezos acompañan. En 2026 hizo falta reserva gratuita.",["4-13"]),
-   ("2027-04-11","O bien, domingo 14:00","Carreras en ParisLongchamp. Sceaux queda al otro lado de la ciudad: elige uno de los dos. Es la primera vuelta de las presidenciales: ambiente especial y posibles concentraciones por la noche.",["2-66","7-53"])],
+   ("2027-04-11","Domingo, 15:00","Bal Pop' en el Centquatre: baile gratis con Eddy y Son Picante, que toca salsa, son cubano y vallenato.",["x-61"]),
+   ("2027-04-11","O bien, domingo 14:00","Carreras en ParisLongchamp. Queda al otro lado de la ciudad: sustituye a los cerezos y al baile, no se suma. Ese día es la primera vuelta de las presidenciales: ambiente especial y posibles concentraciones por la noche.",["2-66","7-53"])],
   week=[("Congreso de Salsa de París, del 6 al 11 de abril","6-56"),("«America!», música de Hollywood, 14 y 15 de abril","6-19"),("Giverny entre semana, a primera hora","7-01"),("Amazonas, en el Louvre desde el 14","3-02")],
   rain=('En lugar de Sceaux o Longchamp, la Orangerie: 1927 y los nenúfares.', '3-08'), free="4-14", study=("Leonor Fini en el Museo de Arte Moderno","3-13")),
  dict(id="f10", label="16–18 abr", name="Tulipanes", start="2027-04-16", end="2027-04-18", budget="unos 600–1.000 €: tren 140–400 €, dos noches 300–400 €, Keukenhof 67 € y comidas", title="Escapada: desfile de flores en Holanda",
@@ -102,7 +104,7 @@ W = [
    ("2027-04-18","Domingo","Autobús 850 a Keukenhof para la apertura de las 8:00, carrozas expuestas en Haarlem hasta las 17:00 y tren de vuelta a última hora.",["7-24","x-21"]),
    ("2027-04-17","Si te quedas en París","PSG–Lille o Stade Français–Clermont, Rhum Fest y castillos de noche.",["1-35","1-36","5-36","4-16"]),
    ("2027-04-18","Domingo en París, 20:00","Snarky Puppy en la Salle Pleyel.",["6-x25"])],
-  week=[("The Broad en la Fondation Louis Vuitton desde el 21","3-x01"),("Salto ecuestre en Fontainebleau, entrada libre","2-54")],
+  week=[('Lucía La Bronce, flamenco en Suresnes, el jueves 22', 'x-64'),("The Broad en la Fondation Louis Vuitton desde el 21","3-x01"),("Salto ecuestre en Fontainebleau, entrada libre","2-54")],
   rain=('El desfile sale aunque llueva: lleva impermeable. En París, Amazonas en el Louvre.', '3-02'), free="x-56", study=("Paris Racket Playground: probar palas y raquetas","5-35")),
  dict(id="f11", label="23–25 abr", name="Derbi de rugby", start="2027-04-23", end="2027-04-25", budget="desde unos 225 €; el rugby supone 160 € a precio de referencia y baja mucho con tarifa de estudiante", title="Cumbia, derbi de rugby y Fontainebleau",
   slots=[
@@ -111,7 +113,7 @@ W = [
    ("2027-04-24","Día por fijar","Stade Français–Racing 92, el derbi parisino. Comparte estadio con Paris FC–Lens: no se jugarán a la vez, así que elige cuando salgan los horarios. Si el derbi cae en domingo, ve a Fontainebleau el sábado.",["1-41","1-39"]),
    ("2027-04-24","O bien, sábado","Finales de la Copa de Francia de baloncesto en Bercy, si el derbi se juega otro día: la femenina a las 15:30 y la masculina a las 18:30.",["2-39"]),
    ("2027-04-25","Domingo","Último día del CSI 5* de salto en Fontainebleau, con entrada libre. Ya conoces la ciudad; esta vez vas por los caballos y el Napoleón de LEGO. Segunda vuelta electoral esa tarde.",["2-54","3-57","7-54"])],
-  week=[("Joyaux, de Balanchine, martes 27 o jueves 29","6-09"),("Notre-Dame: música francesa el martes 27","6-73"),("El Gran Trianón de Luis XIV","3-x09")],
+  week=[('Chucho Valdés en el Châtelet, miércoles 28: el concierto de la semana', 'x-58'),("Joyaux, de Balanchine, martes 27 o jueves 29","6-09"),("Notre-Dame: música francesa el martes 27","6-73"),("El Gran Trianón de Luis XIV","3-x09")],
   rain=('El concurso sigue con lluvia. Dentro del castillo tienes el Napoleón de LEGO.', '3-57'), free="5-38", study=("Elba Ramalho, sábado a las 19:00","6-53")),
  dict(id="f12", label="30 abr–2 may", name="Ricky Gervais", start="2027-04-30", end="2027-05-02", budget="desde unos 170 €", title="Ricky Gervais, Foire de Paris y footgolf",
   slots=[
@@ -119,7 +121,7 @@ W = [
    ("2027-05-01","Sábado festivo","Foire de Paris y Concours Lépine. Casi todos los museos cierran el 1 de mayo; confirma transporte y horarios.",["5-41","7-57"]),
    ("2027-05-02","Domingo, mañana","Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva y mira cómo llegar, porque queda al sur de París, cerca de Orly.",["x-12"]),
    ("2027-05-02","O bien, domingo 14:00","Prix Ganay en ParisLongchamp.",["2-67"])],
-  week=[("U2 en el Stade de France el miércoles 5","6-45"),("John Legend en L'Olympia, 3 y 4 de mayo","6-x32"),("Kinky Boots, hasta el domingo 9","x-53"),("Champions: posibles semifinales del PSG","1-42")],
+  week=[('La Salida, ballet flamenco, el martes 4', 'x-63'),("U2 en el Stade de France el miércoles 5","6-45"),("John Legend en L'Olympia, 3 y 4 de mayo","6-x32"),("Kinky Boots, hasta el domingo 9","x-53"),("Champions: posibles semifinales del PSG","1-42")],
   rain=('En lugar de Longchamp, The Broad en la Fondation Louis Vuitton, en la misma zona.', '3-x01'), free="3-67", study=("Campos Elíseos sin coches el domingo","4-x05")),
  dict(id="f13", label="6–9 may", name="Ascensión", start="2027-05-06", end="2027-05-09", budget="unos 300–450 € el Loira: trenes, una noche, entradas y comidas; U2 aparte, desde 84 € por persona", title="Puente: Loira y U2",
   slots=[
@@ -127,7 +129,7 @@ W = [
    ("2027-05-07","Viernes","Tren desde Austerlitz hasta Onzain y a pie al festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",["7-14","x-22"]),
    ("2027-05-08","Sábado festivo","Castillo Real de Amboise a primera hora y, si quieres más, el Clos Lucé de Leonardo a pie. Vuelta a París por la tarde.",["x-23"]),
    ("2027-05-09","Domingo, noche","U2 en el Stade de France, si aún queda venta normal. Sin entrada, de día coches de preguerra en Montlhéry y a las 20:00 Paris Basketball–Nanterre 92.",["6-45","2-62","2-33"])],
-  week=[("Disneyland: entre semana, mejor que en puente","7-11"),("Vivaldi y hip-hop, 10, 11 o 13 de mayo","6-28"),("Colección Bemberg en el Grand Palais","3-05")],
+  week=[('Kurt Elling, voz de jazz, el martes 11', 'x-76'),('Rogê, samba de Río, el jueves 13', 'x-66'),("Disneyland: entre semana, mejor que en puente","7-11"),("Vivaldi y hip-hop, 10, 11 o 13 de mayo","6-28"),("Colección Bemberg en el Grand Palais","3-05")],
   rain=('En el Loira, refúgiate en el castillo de Amboise. En París, la Foire de Paris sigue abierta.', '5-41'), free="3-71", study=("Solange Pessoa y Kishio Suga en la Fondation Cartier","3-38")),
  dict(id="f14", label="14–17 may", name="Pentecostés", start="2027-05-14", end="2027-05-17", budget="desde unos 145 €, sin Vaux-le-Vicomte", title="Puente: ballet, balonmano, aviones y tenis",
   slots=[
@@ -160,7 +162,7 @@ W = [
 # (when, title, text, [uids])
 BOOK = [
  ("Antes del 31 de diciembre","Pase de Barbecue Expo","Cuesta 10 € hasta ese día; luego sube a 15 €.",["5-12"]),
- ("Ya: poca oferta","Conciertos que más encajan contigo","Todos seguían a la venta el 23 de diciembre según la web consultada. Son la primera compra que haría.",["6-x04","6-24","6-50","6-19"]),
+ ("Ya: poca oferta","Conciertos que más encajan contigo","Son la primera compra que haría. Seguían a la venta el 23 de diciembre, salvo Chucho Valdés, cuya taquilla daba señales contradictorias: empieza por él.",["x-58","6-x04","x-59","6-24","6-50","6-19"]),
  ("Ya: en venta","Deporte con fecha cerrada","Puedes comprar sin riesgo de que la liga cambie el día.",["2-52","2-40","2-34","2-47","2-48"]),
  ("Ya: en venta","Ópera, danza y circo del plan","La web de la Ópera ya no muestra las plazas más baratas de algunas funciones. Zingaro: confirma el pase.",["6-06","6-27","6-11","6-12","6-78","x-43","6-79"]),
  ("Esta semana y cada mes","PSG–Lens","Hora fijada, pero la web del club aún no mostraba el botón de compra. Activa la alerta.",["1-11"]),
@@ -190,7 +192,7 @@ JUNE = [
  ("Suiza, del 19 al 26","Trenes de montaña ya abiertos y menos riesgo de nieve; el Tour de Suisse pasa por Andermatt el 19.",["7-49","7-46"]),
  ("Costa atlántica en coche","Puy du Fou de noche el viernes 18, y Burdeos el sábado 19 con una semifinal de rugby.",["7-45","1-62"]),
  ("Norte de Italia, desde el 12","Aida en la Arena de Verona desde 23 € y el lago de Garda al lado.",["7-50"]),
- ("Si te quedas unos días en París","Le Bourget del 18 al 20, Morat el 16 y los grandes veleros de Rouen el fin de semana del 26 y 27.",["7-41","x-33","7-42"]),
+ ("Si te quedas unos días en París","Le Bourget del 18 al 20, Morat el 16, atletismo en Charléty y Don Omar el 25, y los grandes veleros de Rouen el fin de semana del 26 y 27.",["7-41","x-33","x-88","x-03","7-42"]),
 ]
 WISH = [
  ("Francia en el Stade de France","Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles: solo reventa oficial.",["1-27","1-08"],None,"f07"),

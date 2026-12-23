@@ -85,8 +85,8 @@ def add(ws,vals,fill=None,bold=False,h=None):
         if isinstance(v,tuple): c.hyperlink=v[1]; c.font=Font(color=LINK,underline="single")
         if isinstance(c.value,D.date): c.number_format="dd/mm/yyyy"; c.alignment=Alignment(vertical="top",horizontal="left")
         w=ws.column_dimensions[c.column_letter].width
-        if isinstance(c.value,str): lines=max(lines,-(-len(c.value)//w))
-    ws.row_dimensions[r].height=h or 14.5*lines+4
+        if isinstance(c.value,str): lines=max(lines,-(-len(c.value)//(w*1.08))) if ws.title!='Calendario Semana' or i<7 else lines
+    ws.row_dimensions[r].height=h or 14.5*int(lines)+4
 def short(t):
     if len(t)>38: t=re.sub(r" \([^)]*\)","",t)
     p=t.split(": ")
@@ -96,7 +96,7 @@ def evs3(us,n=4): return [(short(ids[u]["title"])+(" (agotado)" if ids[u].get("s
 def price(us): return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:2] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
 ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,30,26,40,40,40,40])
 def head(t,color=BLUE):
-    ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=11)
+    ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=7)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
 def BUD(w): return ("Solo entradas, para dos: " if w['budget'].startswith('desde') else "Total estimado para dos: ")+w['budget'] if "budget" in w else "gasto según la semana de nieve"
 def line(d,m,t,us,fill): 
@@ -123,7 +123,7 @@ def evrow(e): return [dt(e["start"]),dt(e["end"]),e["title"],e.get("why",""),e.g
 def dump(name,rows):
     ws=sheet(name,H,Wd)
     for e in rows:
-        v=evrow(e); add(ws,v,h=14.5*max(-(-len(str(x))//(Wd[i]*.92)) for i,x in enumerate(v[:13]) if x)+5)
+        v=evrow(e); add(ws,v,h=14.5*max(-(-len(str(x))//(Wd[i]*1.02)) for i,x in enumerate(v[:13]) if x)+5)
     ws.auto_filter.ref=ws.dimensions; ws.freeze_panes="D2"
 span=lambda e:(dt(e["end"])-dt(e["start"])).days
 main=[e for e in evs if not e.get("june") and e["category"]!="practico"]
