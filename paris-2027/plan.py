@@ -35,11 +35,11 @@ W = [
      ("2027-02-28","Domingo, 11:00","Fondation Louis Vuitton: Fayet termina el 8 de marzo.",["3-11"]),
      ("2027-02-28","Domingo, 20:45","PSG–Lens, con hora ya fijada por el club. A la vuelta evita el tramo central del RER A.",["1-11","7-65"])]),
    b=dict(away="alts", budget="desde unos 90 € a precio de referencia; Lens costará más", title="Vuelta de la nieve y PSG–Lens", slots=[
-     ("2027-02-26","Viernes y sábado","Últimos días de esquí.",[]),
-     ("2027-02-28","Domingo, 20:45","PSG–Lens solo si llegas a París antes de las 18:00. Compra la entrada después del billete de vuelta.",["1-11","7-65"]),
+     ("2027-02-26","Viernes","Últimos días de esquí, hasta el sábado.",[]),
      ("2027-02-27","Si vuelves el sábado","Cumbia Ya! toca esa noche a las 21:30. Si no llegas, una agenda anuncia otra fecha el 27 de marzo.",["x-59"]),
-     ("2027-02-28","Si llegas pronto y sin fútbol","Fayet en la Fondation Louis Vuitton: le queda una semana.",["3-11"])])),
-  week=[('Chris Potter, saxo de jazz, el miércoles 3', 'x-71'),("Filarmónica Joven de Colombia el martes 2","6-x04"),("Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €","2-40"),("Salón de la Agricultura, mejor martes o jueves","5-06")],
+     ("2027-02-28","Si llegas pronto y sin fútbol","Fayet en la Fondation Louis Vuitton: le queda una semana.",["3-11"]),
+     ("2027-02-28","Domingo, 20:45","PSG–Lens solo si llegas a París antes de las 18:00. Compra la entrada después del billete de vuelta.",["1-11","7-65"])])),
+  week=[('Chris Potter, saxo de jazz, el miércoles 3', 'x-71'),("Filarmónica Joven de Colombia el martes 2","6-x04"),("Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €. Vuelve en metro 14 y 1, porque esa noche el RER A central cierra a las 23:00","2-40"),("Salón de la Agricultura, mejor martes o jueves","5-06")],
   rain=('El plan ya es a cubierto. Si te sobra tiempo en La Villette, la muestra de magia está al lado de la Philharmonie.', '3-32'), free="3-64", study=("Órgano gratis en Saint-Eustache, domingo a las 17:00","6-75")),
  dict(id="f04", label="5–7 mar", name="Louvre y Chatou", start="2027-03-05", end="2027-03-07", budget="desde unos 45 €, más lo que tomes en el pub", title="Louvre y Versalles gratis, Chatou y baloncesto",
   slots=[
@@ -104,7 +104,7 @@ W = [
    ("2027-04-18","Domingo","Autobús 850 a Keukenhof para la apertura de las 8:00, carrozas expuestas en Haarlem hasta las 17:00 y tren de vuelta a última hora.",["7-24","x-21"]),
    ("2027-04-17","Si te quedas en París","PSG–Lille o Stade Français–Clermont, Rhum Fest y castillos de noche.",["1-35","1-36","5-36","4-16"]),
    ("2027-04-18","Domingo en París, 20:00","Snarky Puppy en la Salle Pleyel.",["6-x25"])],
-  week=[('Lucía La Bronce, flamenco en Suresnes, el jueves 22', 'x-64'),("The Broad en la Fondation Louis Vuitton desde el 21","3-x01"),("Salto ecuestre en Fontainebleau, entrada libre","2-54")],
+  week=[('Realidad virtual en NewImages, del 21 al 25 de abril', 'x-149'),('Lucía La Bronce, flamenco en Suresnes, el jueves 22', 'x-64'),("The Broad en la Fondation Louis Vuitton desde el 21","3-x01"),("Salto ecuestre en Fontainebleau, entrada libre","2-54")],
   rain=('El desfile sale aunque llueva: lleva impermeable. En París, Amazonas en el Louvre.', '3-02'), free="x-56", study=("Paris Racket Playground: probar palas y raquetas","5-35")),
  dict(id="f11", label="23–25 abr", name="Derbi de rugby", start="2027-04-23", end="2027-04-25", budget="desde unos 225 €; el rugby supone 160 € a precio de referencia y baja mucho con tarifa de estudiante", title="Cumbia, derbi de rugby y Fontainebleau",
   slots=[
@@ -147,7 +147,7 @@ W = [
    ("2027-05-22","Sábado, noche","Paris Salsa Festival con Maykel Blanco y su Salsa Mayor. La entrada no se devuelve: confirma el cartel antes de pagar. Si no se celebra, la Noche de los Museos es ese mismo sábado y es gratis. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas: si aparece una, cambia el plan.",["6-55","3-74","6-23"]),
    ("2027-05-23","Domingo, tarde","Grand Steeple-Chase en Auteuil. Si te toca Roland-Garros en el sorteo, el cuadro principal empieza ese mismo día.",["2-69","2-05"]),
    ("2027-05-23","Domingo, 19:00","Flor de Toloache, mariachi de mujeres de Nueva York, en la Philharmonie. Mira la hora de la gran carrera para salir de Auteuil a tiempo.",["6-24"])],
-  week=[("Ana Carla Maza en L'Olympia el martes 25","6-54"),("Circulation(s), fotografía en el CENTQUATRE","x-38"),("The Tokyo Ballet en Garnier, del 26 al 29","6-12"),("JeuXdi, jueves 27","2-x02")],
+  week=[('Semanas de América Latina y el Caribe, con fechas aún por anunciar', 'x-148'),("Ana Carla Maza en L'Olympia el martes 25","6-54"),("Circulation(s), fotografía en el CENTQUATRE","x-38"),("The Tokyo Ballet en Garnier, del 26 al 29","6-12"),("JeuXdi, jueves 27","2-x02")],
   rain=('En lugar de Roland-Garros o Auteuil, William Klein en el Jeu de Paume.', '3-39'), free="3-74", study=("Reyes y reinas de África en el Quai Branly","3-23")),
  dict(id="f16", weekname="También esos días", label="28–31 may", name="Despedida", start="2027-05-28", end="2027-05-31", budget="desde unos 140 €, con el PSG a precio de referencia y sin el baile de Versalles", title="Garnier, último partido y calle",
   slots=[
@@ -156,7 +156,7 @@ W = [
    ("2027-05-29","Sábado, hora por fijar","PSG–Toulouse, última jornada de liga. Si prefieres música, Lang Lang toca ese sábado a las 20:00.",["1-60","6-26"]),
    ("2027-05-30","Domingo","Roland-Garros si tienes entrada. Si no, Festival Jogging en el Carreau du Temple, con entrada libre.",["2-05","4-x11"]),
    ("2027-05-31","Lunes","Cierre y maletas para junio. Capricho aparte: el baile barroco de Versalles, desde 360 € y con traje obligatorio.",["4-28"])],
-  week=[("Paris Beer Festival, finales de mayo","5-47")],
+  week=[('Semanas de América Latina y el Caribe, con fechas aún por anunciar', 'x-148'),("Paris Beer Festival, finales de mayo","5-47")],
   rain=('En lugar del arte de calle, «Tiburón» en la Cinémathèque.', '3-x02'), free="4-x12", study=("Grande Tablée de Pigalle, viernes","4-24")),
 ]
 # (when, title, text, [uids])
@@ -196,6 +196,7 @@ JUNE = [
  ("Si te quedas unos días en París","Le Bourget del 18 al 20, Morat el 16, atletismo en Charléty y Don Omar el 25, y los grandes veleros de Rouen el fin de semana del 26 y 27.",["7-41","x-33","x-88","x-03","7-42"]),
 ]
 WISH = [
+ ("América Latina en París","Las Semanas de América Latina y el Caribe suelen ir de finales de mayo a principios de junio. El programa sale poco antes.",["x-148"],None,"f16"),
  ("Francia en el Stade de France","Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles: solo reventa oficial.",["1-27","1-08"],None,"f07"),
  ("PSG","Lens tiene la hora fijada; Toulouse cierra la liga.",["1-11","1-60"],None,"f03"),
  ("Paris FC","El derbi contra el PSG es el partido del año.",["1-30"],None,"f08"),

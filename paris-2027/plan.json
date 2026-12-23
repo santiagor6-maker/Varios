@@ -258,18 +258,9 @@
       "slots": [
        [
         "2027-02-26",
-        "Viernes y sábado",
-        "Últimos días de esquí.",
+        "Viernes",
+        "Últimos días de esquí, hasta el sábado.",
         []
-       ],
-       [
-        "2027-02-28",
-        "Domingo, 20:45",
-        "PSG–Lens solo si llegas a París antes de las 18:00. Compra la entrada después del billete de vuelta.",
-        [
-         "1-11",
-         "7-65"
-        ]
        ],
        [
         "2027-02-27",
@@ -286,6 +277,15 @@
         [
          "3-11"
         ]
+       ],
+       [
+        "2027-02-28",
+        "Domingo, 20:45",
+        "PSG–Lens solo si llegas a París antes de las 18:00. Compra la entrada después del billete de vuelta.",
+        [
+         "1-11",
+         "7-65"
+        ]
        ]
       ]
      }
@@ -300,7 +300,7 @@
       "6-x04"
      ],
      [
-      "Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €",
+      "Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €. Vuelve en metro 14 y 1, porque esa noche el RER A central cierra a las 23:00",
       "2-40"
      ],
      [
@@ -880,6 +880,10 @@
     ],
     "week": [
      [
+      "Realidad virtual en NewImages, del 21 al 25 de abril",
+      "x-149"
+     ],
+     [
       "Lucía La Bronce, flamenco en Suresnes, el jueves 22",
       "x-64"
      ],
@@ -1273,6 +1277,10 @@
     ],
     "week": [
      [
+      "Semanas de América Latina y el Caribe, con fechas aún por anunciar",
+      "x-148"
+     ],
+     [
       "Ana Carla Maza en L'Olympia el martes 25",
       "6-54"
      ],
@@ -1353,6 +1361,10 @@
      ]
     ],
     "week": [
+     [
+      "Semanas de América Latina y el Caribe, con fechas aún por anunciar",
+      "x-148"
+     ],
      [
       "Paris Beer Festival, finales de mayo",
       "5-47"
@@ -1641,6 +1653,15 @@
    ]
   ],
   "wish": [
+   [
+    "América Latina en París",
+    "Las Semanas de América Latina y el Caribe suelen ir de finales de mayo a principios de junio. El programa sale poco antes.",
+    [
+     "x-148"
+    ],
+    null,
+    "f16"
+   ],
    [
     "Francia en el Stade de France",
     "Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles: solo reventa oficial.",

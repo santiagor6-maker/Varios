@@ -80,7 +80,7 @@ def sheet(name,head,widths,filt=True):
 def add(ws,vals,fill=None,bold=False,h=None):
     ws.append([v[0] if isinstance(v,tuple) else v for v in vals]); r=ws.max_row; lines=1
     for i,v in enumerate(vals):
-        c=ws.cell(r,i+1); c.alignment=Alignment(vertical="top",wrap_text=True); c.border=Border(bottom=thin); c.font=Font(bold=bold)
+        c=ws.cell(r,i+1); c.alignment=Alignment(vertical="top",wrap_text=True,indent=1 if i else 0); c.border=Border(bottom=thin); c.font=Font(bold=bold)
         if fill: c.fill=PatternFill("solid",fgColor=fill)
         if isinstance(v,tuple): c.hyperlink=v[1]; c.font=Font(color=LINK,underline="single")
         if isinstance(c.value,D.date): c.number_format="dd/mm/yyyy"; c.alignment=Alignment(vertical="top",horizontal="left")
