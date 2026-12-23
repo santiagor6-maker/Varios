@@ -122,7 +122,7 @@ W = [
    ("2027-05-02","Domingo, mañana","Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva. Queda al sur de París, cerca de Orly, y sin coche conviene un taxi desde la estación.",["x-12"]),
    ("2027-05-02","O bien, domingo 14:00","Prix Ganay en ParisLongchamp.",["2-67"])],
   week=[('La Salida, ballet flamenco, el martes 4', 'x-63'),("U2 en el Stade de France el miércoles 5","6-45"),("John Legend en L'Olympia, 3 y 4 de mayo","6-x32"),("Kinky Boots, hasta el domingo 9","x-53"),("Champions: posibles semifinales del PSG","1-42")],
-  rain=('En lugar de Longchamp, The Broad en la Fondation Louis Vuitton, en la misma zona.', '3-x01'), free="3-67", study=("Campos Elíseos sin coches el domingo","4-x05")),
+  rain=('En lugar del footgolf o de Longchamp, circo clásico el domingo a las 15:00: Arbre, de los Bormann. Confirma antes la función.', 'x-170'), free="3-67", study=("Campos Elíseos sin coches el domingo","4-x05")),
  dict(id="f13", label="6–9 may", name="Ascensión", start="2027-05-06", end="2027-05-09", budget="unos 300–450 € el Loira: trenes, una noche, entradas y comidas; U2 aparte, desde 84 € por persona", title="Puente: Loira y U2",
   slots=[
    ("2027-05-06","Jueves festivo, tarde","JeuXdi en ParisLongchamp: carreras y DJ al atardecer. Confirma que haya sesión el 6; algunas ofertas empiezan el 13.",["2-x02","7-58"]),
@@ -172,7 +172,7 @@ BOOK = [
  ("Ya: en venta","Junio con acento latino","Morat el 16 de junio, Don Omar el 25 y Karol G el 1 de julio, al lado de casa. Comprueba si quedan entradas.",["x-33","x-03","x-04"]),
  ("Ya: en venta","Grandes conciertos","Compra solo si el fin de semana te sirve.",["6-45","6-43","6-x08"]),
  ("Cuando elijas semana","Nieve y trenes","Los TGV están a la venta hasta el 2 de julio. Cierra primero la semana de esquí y después PSG–Lens. Francia–Escocia es la excepción: la venta es dudosa y manda la entrada.",["7-66","1-08"]),
- ("Enero","Lo que se anuncia","Recorrido del desfile lunar, programa de Banlieues Bleues, decreto de las presidenciales y, según una web especializada, apertura de los Intercités el 27.",["4-01","6-67","7-53"]),
+ ("Enero","Lo que se anuncia","Recorrido del desfile lunar, programa de Banlieues Bleues, decreto de las presidenciales y, según una web especializada, apertura de los Intercités el 27. También se abren las reservas de la exposición de Billie Holiday.",["6-17","4-01","6-67","7-53"]),
  ("Ya","Holanda y Loira","Eurostar y hotel para el desfile de flores; alojamiento para el puente de la Ascensión.",["x-20","7-25","7-24","7-14"]),
  ("Antes de finales de marzo","Sorteo de Roland-Garros","La inscripción cerró el 17 de diciembre y la tuya está hecha. Si te toca, avisan por correo: revisa también el spam.",["2-05"]),
  ("Unas dos semanas antes","Domingos gratis","Versalles, Orsay y la Orangerie piden franja reservada aunque la entrada sea gratis.",["3-68","3-65","3-66"]),
@@ -186,10 +186,10 @@ BOOK = [
 SNOW = [
  dict(name="Les Sept Laux", week="21–28 de febrero", uid="x-31", way="TGV a Grenoble, unas 3 h, y autobús de una hora a Prapoutel (10–12 € por trayecto)", trip="200–400 €", pas="450 €", bed="380–580 € un estudio", total="1.030–1.430 €", miss="Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."),
  dict(name="Sierra Nevada", week="21–28 de febrero", uid="x-32", way="Vuelo a Málaga, unas 2 h 30, y autobús por Granada", trip="250–500 €", pas="620–830 €, a precio de día suelto", bed="600–1.000 €", total="1.470–2.330 €", miss="Lo mismo que con Les Sept Laux."),
- dict(name="Andorra", week="14–21 de febrero", uid="x-30", way="Tren a Toulouse y autobús, unas 9 h puerta a puerta", trip="350–550 €", pas="790 €", bed="600–1.000 €", total="1.740–2.340 €", miss="Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."),
+ dict(name="Andorra", week="14–21 de febrero", uid="x-30", way="Tren a Toulouse y autobús, unas 9 h puerta a puerta", trip="350–550 €", pas="725–800 €, según la fecha", bed="600–1.000 €", total="1.670–2.350 €", miss="Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."),
 ]
 SNOWTIP = "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte."
-SNOWNOTE = "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, 396 € según una agencia. Los precios de alojamiento son estimación mía: comprueba el de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos."
+SNOWNOTE = "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Los precios de alojamiento son estimación mía: comprueba el de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos."
 JUNE = [
  ("Suiza, del 19 al 26","Trenes de montaña ya abiertos y menos riesgo de nieve; el Tour de Suisse pasa por Andermatt el 19.",["7-49","7-46"]),
  ("Costa atlántica en coche","Puy du Fou de noche el viernes 18, y Burdeos el sábado 19 con una semifinal de rugby.",["7-45","1-62"]),
@@ -204,8 +204,8 @@ WISH = [
  ("Rugby","Stade Français–Racing 92 en Jean-Bouin.",["1-41"],None,"f11"),
  ("Baloncesto","Nanterre 92 en la Plenitude Arena y la visita del Barcelona.",["2-34","2-29"],None,"f04"),
  ("Balonmano","Champions en Bercy el 3 de marzo y finales de Copa en mayo.",["2-40","2-47"],None,"f14"),
- ("Cirque d'Hiver Bouglione","Termina el 7 de marzo: es de lo primero que caduca. Les Folies Gruss, circo con caballos, sigue hasta el 28.",["6-78","x-43"],None,"f03"),
- ("Philharmonie","Billie Holiday, la Filarmónica Joven de Colombia y Flor de Toloache siguen a la venta.",["6-17","6-x04","6-24"],None,"f15"),
+ ("Cirque d'Hiver Bouglione","Termina el 7 de marzo: es de lo primero que caduca. Les Folies Gruss, circo con caballos, sigue hasta el 28. Después queda Arbre, de los Bormann, miércoles, sábados y domingos.",["6-78","x-43","x-170"],None,"f03"),
+ ("Philharmonie","La exposición de Billie Holiday abre reservas en enero. La Filarmónica Joven de Colombia y Flor de Toloache seguían a la venta el 23 de diciembre.",["6-17","6-x04","6-24"],None,"f15"),
  ("Louvre","Gratis los primeros viernes de mes, de 18:00 a 21:00.",["3-69","3-70"],None,"f04"),
  ("Jazz en la rue des Lombards","Duc des Lombards programa conciertos de lunes a sábado; las jams de viernes y sábado suelen ser de entrada libre. Confirma la agenda.",["6-x38"],("Ficha de Visit Paris Region","https://www.visitparisregion.com/fr/duc-des-lombards"),None),
  ("Juegos de mesa","Ludiverse en abril y noche semanal los miércoles.",["5-32","5-x04"],None,"f09"),

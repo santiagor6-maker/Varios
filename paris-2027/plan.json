@@ -1053,8 +1053,8 @@
      ]
     ],
     "rain": [
-     "En lugar de Longchamp, The Broad en la Fondation Louis Vuitton, en la misma zona.",
-     "3-x01"
+     "En lugar del footgolf o de Longchamp, circo clásico el domingo a las 15:00: Arbre, de los Bormann. Confirma antes la función.",
+     "x-170"
     ],
     "free": "3-67",
     "study": [
@@ -1418,14 +1418,14 @@
     "uid": "x-30",
     "way": "Tren a Toulouse y autobús, unas 9 h puerta a puerta",
     "trip": "350–550 €",
-    "pas": "790 €",
+    "pas": "725–800 €, según la fecha",
     "bed": "600–1.000 €",
-    "total": "1.740–2.340 €",
+    "total": "1.670–2.350 €",
     "miss": "Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."
    }
   ],
   "tip": "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte.",
-  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, 396 € según una agencia. Los precios de alojamiento son estimación mía: comprueba el de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos.",
+  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Los precios de alojamiento son estimación mía: comprueba el de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos.",
   "june": [
    [
     "Suiza, del 19 al 26",
@@ -1569,8 +1569,9 @@
    [
     "Enero",
     "Lo que se anuncia",
-    "Recorrido del desfile lunar, programa de Banlieues Bleues, decreto de las presidenciales y, según una web especializada, apertura de los Intercités el 27.",
+    "Recorrido del desfile lunar, programa de Banlieues Bleues, decreto de las presidenciales y, según una web especializada, apertura de los Intercités el 27. También se abren las reservas de la exposición de Billie Holiday.",
     [
+     "6-17",
      "4-01",
      "6-67",
      "7-53"
@@ -1730,17 +1731,18 @@
    ],
    [
     "Cirque d'Hiver Bouglione",
-    "Termina el 7 de marzo: es de lo primero que caduca. Les Folies Gruss, circo con caballos, sigue hasta el 28.",
+    "Termina el 7 de marzo: es de lo primero que caduca. Les Folies Gruss, circo con caballos, sigue hasta el 28. Después queda Arbre, de los Bormann, miércoles, sábados y domingos.",
     [
      "6-78",
-     "x-43"
+     "x-43",
+     "x-170"
     ],
     null,
     "f03"
    ],
    [
     "Philharmonie",
-    "Billie Holiday, la Filarmónica Joven de Colombia y Flor de Toloache siguen a la venta.",
+    "La exposición de Billie Holiday abre reservas en enero. La Filarmónica Joven de Colombia y Flor de Toloache seguían a la venta el 23 de diciembre.",
     [
      "6-17",
      "6-x04",
