@@ -177,6 +177,8 @@ EXTRA=[
  ev('x-208',"Bal Pop' con Duved And His Three Musetteers y La Bâronne de Paname",'musica','2027-02-14','2027-02-14','C',['https://75.agendaculturel.fr/concert/duved-and-his-three-musetteers-la-baronne-de-paname-bal-pop.html'],venue='Le Centquatre',area='París 19',time='15:00-18:30',free=True,dates_note='Domingo 14 de febrero, según una agenda.',why='Baile gratuito con swing manouche y melodías de hace un siglo.',priority=2),
  ev('x-209','Johanna Calle: Photo Graphias, 2007-2027','expo','2027-01-15','2027-05-23','B',['https://www.paris.fr/evenements/johanna-calle-photo-graphias-2007-2027-128746'],venue='LE BAL',area='París 18, junto a la Place de Clichy',time='Mié 12:00-20:00; jue a dom 12:00-19:00',price='Sin publicar',dates_note='Con reserva; la taquilla aún no está abierta.',why='Artista colombiana que dibuja, recorta y teje a partir de fotos antiguas y álbumes familiares.',priority=1),
  ev('x-210','Stan Getz, el centenario de «The Sound»: charla musical','musica','2027-02-25','2027-02-25','B',['https://www.paris.fr/evenements/stan-getz-le-centenaire-de-the-sound-jazz-a-l-ecuje-stories-128181'],venue='ECUJE',area='París 10',time='18:30',price='10 a 15 €',why='Una hora de jazz comentado, en francés; con reserva.',priority=3),
+ ev('x-211','Look!: 40 años de moda en el museo','expo','2026-09-30','2027-04-04','B',['https://www.paris.fr/evenements/look-40-ans-de-mode-au-musee-116704'],venue='Musée des Arts décoratifs',area='París 1',time='Mar a dom 11:00-18:00; jue hasta las 21:00',price='Hasta 18 €',dates_note='Con reserva. Cierra el lunes.',why='Cuatro décadas de la colección de moda del museo, junto al Louvre.',priority=3),
+ ev('x-212','Moteur Imaginaire: la colección Renault y artistas de hoy','expo','2026-10-17','2027-03-07','B',['https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/349389-a-sweeping-view-of-ile-seguin-the-imaginary-engine-exhibition-to-discover'],venue='Le Large',area='Boulogne-Billancourt, isla Seguin',time='Mié a dom 11:00-19:00; vie hasta las 21:00',price='15 € / 10 €; gratis para menores de 26',dates_note='Abierta desde el 17 de octubre. En tranvía T2 desde La Défense y a pie.',why='Muestra inaugural de un centro de arte en la antigua fábrica de Renault.',priority=3),
  ev('x-175','La Mano 1.9','musica','2027-05-07','2027-05-07','A',['https://www.accorarena.com/en/events-and-tickets/la-mano-19--1eacb'],venue='Accor Arena (Bercy)',area='París 12',time='20:00',why='Rap francés en gran formato.',priority=3),
  ev('x-162','Urbex & Graffiti: inmersión en una refinería','expo','2027-02-13','2027-04-18','B',['https://www.paris.fr/evenements/urbex-graffiti-immersion-en-raffinerie-128750', 'https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/58381-which-exhibitions-to-see-in-2027-the-most-anticipated-shows-at-paris-museums'],venue='Fluctuart, 2 port du Gros Caillou',area='París 7',time='Mié y dom 12:00-24:00; jue-sáb 12:00-2:00',price='Gratis',free=True,dates_note='Del 14 de enero al 18 de abril.',why='Arte urbano y fábricas abandonadas en un barco del Sena, con bar y abierto hasta tarde.',priority=2),
  ev('x-163','Georges Rousse: Lacis','expo','2027-02-13','2027-02-21','B',['https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/58381-which-exhibitions-to-see-in-2027-the-most-anticipated-shows-at-paris-museums'],venue='Le Bon Marché Rive Gauche',area='París 7',price='Gratis',free=True,dates_note='Del 9 de enero al 21 de febrero.',why='Dibujos gigantes dentro de unos grandes almacenes: solo cuadran si los miras desde el punto exacto.',priority=2),
@@ -213,7 +215,7 @@ PRICE={"2-23":"Sin tarifa oficial; referencia: frente al Barcelona, desde 46 €
  "2-04":"Sin publicar. Opening Week 2026: desde unos 15–29 € según la fuente",
  "3-19":"No encontrado para esta muestra",
 }
-PATCH={"3-74":dict(title="Noche Europea de los Museos"),
+PATCH={"6-86":dict(why="Noche de humor barata y sin francés."),"3-74":dict(title="Noche Europea de los Museos"),
 "x-30":dict(src=["https://www.estiber.com/blog/precios-de-los-forfait-en-grandvalira-2024-2025/","https://www.skiinfo.fr/andorre/grandvalira/forfaits-de-ski.html","https://www.grandvalira.com/en/ski-pass/season-andorra-pass","https://www.grifovacances.com/property/alquiler-estudio-5-18-consuegra-1-estudi-2-pers-150-m-piste-pas-de-la-casa-007582-pas-de-la-casa-13380/","https://pedrous.com/detalle-del-alojamiento/alquiler-estudio-29-residencia-pas-de-la-casa-12058/"]),
 "x-31":dict(src=["https://www.lejma.fr/2026/12/13/les-7-laux-hiver-2026-2027-forfaits-wizluge-offres-malines-et-nouveautes-a-connaitre-avant-de-chausser-les-skis/","https://www.forfait2ski.com/les-7-laux/","https://www.mediavacances.com/locations-vacances-les-sept-laux-prapoutel/000a349000/","https://vacances.ski-express.com/vacances-ski/les-granges-des-7-laux-a-prapoutel/res-24762.html"]),
 "6-61":dict(time="15:00 o 18:00, según la fuente",dates_note="Domingo 28 mar (Pascua). Una agenda da las 15:00 e InfoConcert las 18:00: mira la hora en la entrada antes de pagar."),
@@ -347,6 +349,8 @@ def flag(e):
     if "la hora o el d" in f: return "hora provisional"
     if re.search("hora|domingo",f): return "día y hora por confirmar"
     return "fecha por confirmar"
+XKW={"6-24":" mariachi ranchera mexico","x-56":" pulgas mercado de las pulgas","5-26":" street art arte urbano grafiti graffiti","x-162":" street art arte urbano grafiti","3-x08":" street art arte urbano grafiti graffiti"}
+BADSRC=("kyo-vip-offer","kerry-james-marshall","robert-capa-photographe","les-grands-ages-107533")  # other events at the same venue
 def norm_v(e): return (e["title"]+" "+(e.get("venue") or "")).lower()
 def enrich(e):
     e["src"]=[u for u in e["src"] if u not in DEAD]
@@ -377,7 +381,9 @@ def enrich(e):
     if e["category"]!="escapada" and e["start"]<="2027-03-29" and e["end"]>="2027-03-26" and e["start"]>="2027-03-13": kw+=" semana santa pascua viernes santo"
     if re.search(r"longchamp|hippodrome|hipódromo|auteuil",norm_v(e)): kw+=" longchamp"*("longchamp" in norm_v(e))+" hipodromo hippodrome carreras de caballos"
     if e["id"]=="x-209": kw+=" colombia colombiana colombiano"
+    kw+=XKW.get(e["id"],"")
     if e["category"]=="gastronomia": kw+=" restaurante comer comida cena"
+    if "kerry" not in e["title"].lower() and "capa" not in e["title"].lower() and "kyo" not in e["title"].lower() and "grands âges" not in e["title"].lower(): e["src"]=[u for u in e["src"] if not any(b in u for b in BADSRC)] or e["src"]
     if kw: e["kw"]=kw.strip()
     if e["category"]=="escapada" or re.search(r"Annecy|Auxerre|Bollenstreek|Bourges|Colmar|Dunkerque|Estrasburgo|Le Mans|Londres|Lyon|Menton|Metz|Niza|Reims|Sedan|Sevilla|Valencia|Lille|Ámsterdam",e.get("area") or ""): e["far"]=True
     if e["id"] in OUT: e["sale"]="none"

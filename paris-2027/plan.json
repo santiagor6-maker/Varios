@@ -7,7 +7,7 @@
      0
     ],
     "b": [
-     0,
+     50,
      50
     ]
    },
@@ -60,16 +60,16 @@
     1000
    ],
    "f11": [
-    225,
-    225
+    260,
+    260
    ],
    "f12": [
     170,
     170
    ],
    "f13": [
-    300,
-    620
+    320,
+    640
    ],
    "f14": [
     195,
@@ -83,6 +83,27 @@
     140,
     140
    ]
+  },
+  "mid": {
+   "f01": {
+    "a": 0,
+    "b": 20
+   },
+   "f02": {
+    "a": 0,
+    "b": 170
+   },
+   "f03": {
+    "a": 50,
+    "b": 0
+   },
+   "f05": 100,
+   "f06": 95,
+   "f07": 110,
+   "f09": 65,
+   "f14": 205,
+   "f15": 15,
+   "f16": 120
   },
   "w": [
    {
@@ -1078,7 +1099,7 @@
     "name": "Derbi de rugby",
     "start": "2027-04-23",
     "end": "2027-04-25",
-    "budget": "desde unos 225 €; el rugby supone 160 € a precio de referencia y baja mucho con tarifa de estudiante. Sin contar el Café Festival, con tarifa por publicar",
+    "budget": "desde unos 260 €; el rugby supone 160 € a precio de referencia y baja mucho con tarifa de estudiante. Sin contar el Café Festival, con tarifa por publicar",
     "title": "Cumbia, derbi de rugby y Fontainebleau",
     "slots": [
      [
@@ -1252,7 +1273,7 @@
     "name": "Ascensión",
     "start": "2027-05-06",
     "end": "2027-05-09",
-    "budget": "unos 300–450 € el Loira: trenes, una noche, entradas y comidas; U2 aparte, desde 84 € por persona",
+    "budget": "unos 320–470 €: el Loira con trenes, una noche, entradas y comidas, más JeuXdi; U2 aparte, desde 84 € por persona",
     "title": "Puente: Loira y U2",
     "slots": [
      [
@@ -1614,7 +1635,7 @@
     "way": "TGV a Grenoble, unas 3 h, y autobús de una hora a Prapoutel (10–12 € por trayecto)",
     "trip": "200–400 €",
     "pas": "450 €",
-    "bed": "400–900 € un estudio",
+    "bed": "400–900 € un estudio; una agencia pedía 1.608 €",
     "total": "1.050–1.750 €",
     "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
@@ -1641,8 +1662,8 @@
     "miss": "Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."
    }
   ],
-  "tip": "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte.",
-  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Las dos webs de Les Sept Laux no aclaran la temporada, y la oficial no se pudo abrir. El alojamiento se compara siempre como estudio para dos. En Pas de la Casa vi dos estudios a 826 y 847 € para esas semanas de febrero. En Les Sept Laux los anuncios de particulares piden de 400 a 550 €, sin fecha, y una agencia, 1.608 € para el 20 de febrero: por eso pongo un margen amplio. Sin contar la cama, Les Sept Laux cuesta unos 425 a 500 € menos, así que sale más barato mientras el estudio no pase de unos 1.300 €. En Sierra Nevada el alojamiento es estimación mía. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos.",
+  "tip": "Mi recomendación: Les Sept Laux, del 21 al 28, si encuentras un estudio por menos de unos 1.300 €. Es el viaje más corto y te deja una semana para instalarte. Por encima de ese precio, Andorra sale igual o mejor.",
+  "note": "Los totales son para dos: 7 noches en estudio, 6 días de forfait y transporte. No incluyen material ni comidas.\nAlojamiento en Les Sept Laux: los particulares piden de 400 a 550 €, sin fecha. El único precio que vi para el 20 de febrero, de una agencia, es de 1.608 €: con él, el viaje sube a unos 2.250–2.450 €, como Andorra o más.\nAlojamiento en Andorra: vi dos estudios en Pas de la Casa a 826 y 847 € para esas semanas de febrero. En Sierra Nevada el alojamiento es estimación mía.\nForfaits: 225 € por persona en Les Sept Laux, según dos webs que no aclaran la temporada; de 362 a 396 € en Andorra, según otras dos.\nMuchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo.\nEn las dos semanas hay vacaciones escolares en dos zonas de Francia, y en Málaga suele caer la Semana Blanca: habrá gente en las tres.\nNo elijas semana por Francia–Escocia: en diciembre no había entradas de venta general.\nAntes de pagar, comprueba que tu pareja no tenga exámenes ni clases obligatorias: son cinco días lectivos.",
   "june": [
    [
     "Suiza, del 19 al 26",
