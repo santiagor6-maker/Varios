@@ -25,8 +25,8 @@
    "f13": 320,
    "f14": 195,
    "f15": {
-    "a": 110,
-    "b": 140
+    "a": 220,
+    "b": 250
    },
    "f16": 140
   },
@@ -40,14 +40,15 @@
     "b": 170
    },
    "f03": {
-    "a": 50,
-    "b": 0
+    "a": 110,
+    "b": 60
    },
    "f05": 100,
    "f06": 95,
    "f07": 110,
    "f09": 65,
    "f10": 200,
+   "f12": 50,
    "f13": 75,
    "f14": 205,
    "f15": 15,
@@ -61,8 +62,7 @@
    "f05": 10,
    "f06": 35,
    "f07": 90,
-   "f13": 170,
-   "f15": 110
+   "f13": 170
   },
   "w": [
    {
@@ -456,14 +456,22 @@
      ],
      [
       "2027-03-06",
-      "Sábado, tarde",
-      "Tarde de deporte: Italia–Francia en un pub a las 15:10. PSG–Rennes o Paris FC–Brest si caen en sábado.",
+      "Sábado, 15:10",
+      "Italia–Francia, Seis Naciones, en un pub.",
       [
-       "1-15",
+       "1-15"
+      ],
+      false
+     ],
+     [
+      "2027-03-06",
+      "O bien, si la liga lo pone en sábado",
+      "Cambia el pub por el estadio: PSG–Rennes primero y, si no hay entradas, Paris FC–Brest.",
+      [
        "1-16",
        "1-14"
       ],
-      false
+      true
      ],
      [
       "2027-03-06",
@@ -557,13 +565,21 @@
      [
       "2027-03-12",
       "Viernes, 20:30",
-      "Hamilton de Holanda, mandolina brasileña en la Salle Gaveau. Más barato y para bailar: La Cumbia del Infinito, en un barco. Flamenco esa misma noche: el pianista Chico Pérez en La Scala.",
+      "Hamilton de Holanda, mandolina brasileña en la Salle Gaveau.",
       [
-       "6-51",
+       "6-51"
+      ],
+      false
+     ],
+     [
+      "2027-03-12",
+      "O bien, viernes noche",
+      "Más barato y para bailar: La Cumbia del Infinito, en un barco. Si te apetece flamenco, el pianista Chico Pérez en La Scala.",
+      [
        "x-62",
        "x-224"
       ],
-      false
+      true
      ],
      [
       "2027-03-13",
@@ -577,13 +593,21 @@
      [
       "2027-03-13",
       "Sábado, 20:00",
-      "Eliades Ochoa, de Buena Vista Social Club, en el Grand Rex. Alternativas: Au Fil des Voix en el Trianon, o Irlanda–Francia en un pub a las 21:10.",
+      "Eliades Ochoa, de Buena Vista Social Club, en el Grand Rex.",
       [
-       "6-50",
+       "6-50"
+      ],
+      false
+     ],
+     [
+      "2027-03-13",
+      "O bien, sábado noche",
+      "Si Eliades se agota: Au Fil des Voix en el Trianon, o Irlanda–Francia en un pub a las 21:10.",
+      [
        "x-51",
        "1-20"
       ],
-      false
+      true
      ],
      [
       "2027-03-14",
@@ -650,13 +674,21 @@
      [
       "2027-03-20",
       "Sábado, noche",
-      "PSG–Estrasburgo o Stade Français–Pau, según el día que fije la liga. Si no encajan, clausura de Au Fil des Voix en el Cabaret Sauvage.",
+      "Clausura de Au Fil des Voix, con Kolinga y Edmony Krater, en el Cabaret Sauvage.",
       [
-       "1-22",
-       "1-24",
        "x-52"
       ],
       false
+     ],
+     [
+      "2027-03-20",
+      "O bien, si la liga lo pone en sábado",
+      "PSG–Estrasburgo o, si no, Stade Français–Pau. Espera a que salgan los horarios antes de comprar el concierto.",
+      [
+       "1-22",
+       "1-24"
+      ],
+      true
      ],
      [
       "2027-03-21",
@@ -746,23 +778,31 @@
      [
       "2027-03-27",
       "Sábado, 20:15",
-      "Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €. Si se confirma la segunda fecha de Cumbia Ya!, cámbialo por la cumbia.",
+      "Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €.",
       [
-       "x-60",
        "2-48"
       ],
       false
      ],
      [
+      "2027-03-27",
+      "O bien, si se confirma",
+      "La segunda fecha de Cumbia Ya!: si la sala la publica, cambia el voleibol por la cumbia.",
+      [
+       "x-60"
+      ],
+      true
+     ],
+     [
       "2027-03-28",
-      "Domingo, 15:00 o 18:00",
+      "O bien, domingo 15:00 o 18:00",
       "Star Wars con orquesta en directo en el Zénith, 50 años después del estreno. Las fuentes no coinciden en la hora: si es a las 18:00, acaba hacia las 20:30 y no llegas al partido, así que elige uno de los dos. Ve en metro 1 y 5: ese fin de semana el RER E no cruza París. Esa madrugada se adelanta el reloj.",
       [
        "6-61",
        "7-56",
        "7-x01"
       ],
-      false
+      true
      ],
      [
       "2027-03-28",
@@ -848,12 +888,20 @@
      [
       "2027-04-03",
       "Día por fijar",
-      "Paris FC–PSG en Jean-Bouin, entre el viernes 2 y el domingo 4. Reserva el hueco y mueve lo demás. El RER E no cruza París el 3 ni el 4. Si no cae en sábado, Company en el Châtelet.",
+      "Paris FC–PSG en Jean-Bouin, entre el viernes 2 y el domingo 4. Reserva el hueco y mueve lo demás. El RER E no cruza París el 3 ni el 4.",
       [
-       "1-30",
-       "6-31"
+       "1-30"
       ],
       false
+     ],
+     [
+      "2027-04-03",
+      "O bien, sábado noche",
+      "Si el derbi no cae en sábado, Company, el musical de Sondheim, en el Châtelet.",
+      [
+       "6-31"
+      ],
+      true
      ],
      [
       "2027-04-04",
@@ -1092,12 +1140,20 @@
      [
       "2027-04-23",
       "Viernes, 20:00",
-      "La Yegros, cumbia electrónica, en La Cigale. Si prefieres guitarra flamenca, Dani de Morón toca en La Scala.",
+      "La Yegros, cumbia electrónica, en La Cigale.",
       [
-       "6-52",
-       "x-225"
+       "6-52"
       ],
       false
+     ],
+     [
+      "2027-04-23",
+      "O bien, viernes noche",
+      "Guitarra flamenca: Dani de Morón en La Scala.",
+      [
+       "x-225"
+      ],
+      true
      ],
      [
       "2027-04-24",
@@ -1437,7 +1493,7 @@
     "name": "Flamenco y mariachi",
     "start": "2027-05-21",
     "end": "2027-05-23",
-    "budget": "desde unos 140 € con la Noche de los Museos gratis el sábado, 30 € menos si ya viste Billie Holiday en febrero; 250 € con el ballet. El hipódromo va aparte",
+    "budget": "desde unos 250 € con el ballet; 140 € si lo cambias por la Noche de los Museos, y 30 € menos si ya viste Billie Holiday en febrero. El hipódromo va aparte",
     "title": "Flamenco, ballet, Gran Steeple y mariachi",
     "slots": [
      [
@@ -1470,12 +1526,20 @@
      [
       "2027-05-22",
       "Sábado, 20:00",
-      "London City Ballet con «El pájaro de fuego», en Le 13e Art. Si prefieres gratis, la Noche de los Museos está prevista para ese mismo sábado.",
+      "London City Ballet con «El pájaro de fuego», en Le 13e Art.",
       [
-       "x-183",
-       "3-74"
+       "x-183"
       ],
       false
+     ],
+     [
+      "2027-05-22",
+      "O bien, sábado noche y gratis",
+      "La Noche de los Museos, prevista para ese mismo sábado. Te ahorras los 110 € del ballet.",
+      [
+       "3-74"
+      ],
+      true
      ],
      [
       "2027-05-22",
@@ -1533,7 +1597,7 @@
      "En lugar de Roland-Garros o Auteuil, William Klein en el Jeu de Paume.",
      "3-39"
     ],
-    "free": "3-74",
+    "free": "4-20",
     "study": [
      "Reyes y reinas de África en el Quai Branly",
      "3-23"
@@ -1628,8 +1692,8 @@
     "trip": "200–400 €",
     "pas": "450 €",
     "bed": "400–900 € un estudio; una agencia pedía 1.608 €",
-    "total": "1.050–1.750 €",
-    "seen": "unos 2.250–2.450 € con el único estudio con fecha que vi",
+    "total": "1.050–2.450 €",
+    "seen": "hasta 1.750 € con un estudio de particular, a precios sin fecha; desde 2.250 € con el único estudio con fecha que vi",
     "clases": "5 días lectivos, en principio: París vuelve a clase el lunes 22",
     "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
@@ -1914,6 +1978,16 @@
    ]
   ],
   "wish": [
+   [
+    "A vigilar: Maluma",
+    "Su gira de 2027 anuncia París, todavía sin fecha ni sala. Mira de vez en cuando su web oficial.",
+    [],
+    [
+     "Anuncio de la gira",
+     "https://www.ticketnews.com/2026/11/maluma-announces-60-date-world-tour-for-2027/"
+    ],
+    null
+   ],
    [
     "América Latina en París",
     "Las Semanas de América Latina y el Caribe suelen ir de finales de mayo a principios de junio. El programa sale poco antes.",

@@ -199,6 +199,7 @@ EXTRA=[
  ev('x-230','Juan Carlos Arrechea Quartet: marimba del Pacífico colombiano','musica','2027-03-10','2027-03-10','C',['https://75.agendaculturel.fr/concert/juan-carlos-arrechea.html'],venue='Le 360 Paris Music Factory',area='París 18',time='20:00',dates_note='Miércoles 10 de marzo, dentro de Au Fil des Voix. Coincide con Orchestra Baobab.',why='Marimba de chonta y ritmos afrocolombianos de un músico de Pixvae.',priority=1),
  ev('x-231','SuperEnduro GP de Francia: motos bajo techo','deporte','2027-02-27','2027-02-27','B',['https://superenduro.org/schedule/gp-france/','https://www.cyclenews.com/2026/11/article/2026-27-fim-superenduro-world-championship-calendar/'],venue='Arena Grand Paris',area='Tremblay-en-France',dates_note='Sábado 27 de febrero, en el calendario oficial de noviembre. Las entradas aún no están a la venta.',why='Sexta prueba del Mundial, con saltos y obstáculos en pista cubierta.',priority=2),
  ev('x-232','Paris Perfume Week','salon','2027-04-15','2027-04-17','C',['https://www.abcsalles.com/agenda/paris-perfume-week','https://globy.com/events-calendar/paris-perfume-week-836efd'],venue='Sede por confirmar',area='París',dates_note='En 2026 fue en el Palais Brongniart; un calendario sitúa 2027 en el Carrousel du Louvre.',why='Talleres, charlas y perfumistas independientes.',priority=3),
+ ev('x-233','ElGrandeToto: Salgoat World Tour','musica','2027-03-27','2027-03-27','B',['https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/344640-elgrandetoto-to-perform-in-concert-at-paris-bercy-in-march-2027'],venue='Accor Arena',area='París 12',time='20:00',price='56,50 a 111,50 €',why='El rapero marroquí más conocido, por primera vez en Bercy.',priority=3),
  ev('x-175','La Mano 1.9','musica','2027-05-07','2027-05-07','A',['https://www.accorarena.com/en/events-and-tickets/la-mano-19--1eacb'],venue='Accor Arena (Bercy)',area='París 12',time='20:00',why='Rap francés en gran formato.',priority=3),
  ev('x-162','Urbex & Graffiti: inmersión en una refinería','expo','2027-02-13','2027-04-18','B',['https://www.paris.fr/evenements/urbex-graffiti-immersion-en-raffinerie-128750', 'https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/58381-which-exhibitions-to-see-in-2027-the-most-anticipated-shows-at-paris-museums'],venue='Fluctuart, 2 port du Gros Caillou',area='París 7',time='Mié y dom 12:00-24:00; jue-sáb 12:00-2:00',price='Gratis',free=True,dates_note='Del 14 de enero al 18 de abril.',why='Arte urbano y fábricas abandonadas en un barco del Sena, con bar y abierto hasta tarde.',priority=2),
  ev('x-163','Georges Rousse: Lacis','expo','2027-02-13','2027-02-21','B',['https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/58381-which-exhibitions-to-see-in-2027-the-most-anticipated-shows-at-paris-museums'],venue='Le Bon Marché Rive Gauche',area='París 7',price='Gratis',free=True,dates_note='Del 9 de enero al 21 de febrero.',why='Dibujos gigantes dentro de unos grandes almacenes: solo cuadran si los miras desde el punto exacto.',priority=2),
@@ -376,7 +377,7 @@ XT=[(r"barbecue","barbacoa parrilla asado carne"),(r"keukenhof|bloemencorso|mste
  (r"caf[eé] festival|coffee","cafe barista"),(r"beer|cerveza|bière|san patricio","cerveza cervezas pub"),(r"rhum","ron rones coctel"),(r"agave","tequila mezcal"),(r"fête du pain","pan panaderia baguette"),(r"chocolat","chocolate"),
  (r"agricultur","agricultura animales granja campo"),(r"vélo|niza|roubaix|cyclo","bicicleta bici ciclismo"),(r"jard[ií]n|plantes|floral|giverny","jardin jardines plantas flores"),
  (r"cin[eé]|film|court métrage|coppola|dents de la mer","cine pelicula peliculas"),(r"photo|fotogra|rousse|klein|caron\b|circulation","fotografia fotos foto"),(r"realidad virtual|eclipso|newimages","realidad virtual vr"),
- (r"mode\b|fashion|galliera|couture","moda ropa"),(r"comic|manga|cosplay|japan","comic manga cosplay"),(r"esports|league|gam(?:e|ing)\b","videojuegos esports gaming"),(r"superenduro|supercross|24 heures motos","motos moto motocross"),
+ (r"mode\b|fashion|galliera|couture","moda ropa"),(r"comic|manga|cosplay|japan","comic manga cosplay"),(r"esports|call of duty|league of legends|gam(?:e|ing)\b","videojuegos esports gaming"),(r"superenduro|supercross|24 heures motos","motos moto motocross"),
  (r"montlhéry|tour auto|rétro|car show","coches autos clasicos motor"),(r"hélices|aeronáutico|bourget","avion aviones aviacion"),(r"foire du trône|disneyland|parc astérix","parque de atracciones atracciones"),
  (r"año nuevo lunar|desfile lunar","ano nuevo chino china desfile"),(r"fallas","valencia espana"),(r"patricio","irlanda irlandes"),(r"elecci[oó]n presid","elecciones votar politica"),(r"barco|péniche|crucero","barco sena rio"),
  (r"lafourcade|clap:","mexico mexicano mexicana"),(r"perfume","perfumes fragancias"),(r"gobelin","tapiz tapices"),(r"art paris|art fair|art capital|expo4art","feria de arte arte pintura"),(r"brocante|antig|chatou","antiguedades vintage brocante"),(r"amazon","amazonas mitologia"),(r"épices","especias indico"),
@@ -385,6 +386,9 @@ XT=[(r"barbecue","barbacoa parrilla asado carne"),(r"keukenhof|bloemencorso|mste
 def words(e): 
     t=(e["title"]+" "+(e.get("venue") or "")).lower(); have=set((e.get("kw") or "").split())
     return " ".join(w for r,ws in XT if re.search(r,t) and not set(ws.split())<=have for w in [ws])
+# Real run dates where the source gives them; the stay window must not look like the closing date.
+RUN={"6-17":("2027-01-22","2027-07-11"),"x-166":("2027-01-26",None),"x-101":("2026-12-19",None),"x-163":("2027-01-09",None),"x-143":("2026-11-30",None),"x-165":("2027-01-17",None),"x-43":("2026-10-03",None),"x-162":("2027-01-14",None),
+ "x-53":("2027-02-12",None),"x-170":("2026-09-12","2027-07-04"),"x-164":("2027-02-03","2028-01-02"),"x-55":(None,"2027-12-31"),"6-82":(None,"2027-06-27"),"x-11":("2026-12-03",None)}
 def norm_v(e): return (e["title"]+" "+(e.get("venue") or "")).lower()
 def enrich(e):
     e["src"]=[u for u in e["src"] if u not in DEAD]
@@ -433,6 +437,7 @@ def enrich(e):
     if e.get("kw") and re.match(r"(Ópera|Ballet|Hammer|L.École de danse)",e["title"]): e["kw"]=e["kw"].replace("humor ","").strip()
     if e["category"]=="musica" and e.get("kw"): e["kw"]=e["kw"].replace("humor comedia","").replace("monologo stand up","").strip()
     if e["id"]=="4-11": e["price"]=e["price"].replace("con palacio: 37 €","con palacio: 35 o 37 € según la página oficial")
+    if e["id"] in RUN: e["start"],e["end"]=RUN[e["id"]][0] or e["start"],RUN[e["id"]][1] or e["end"]
     if words(e): e["kw"]=((e.get("kw") or "")+" "+words(e)).strip()
     if e["id"] in CONFIRM: e["check"]=True
     rer_a(e)
