@@ -159,15 +159,15 @@ n=ws.max_row
 add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan. El precio medio usa el punto medio de los precios publicados: es la cifra que conviene reservar. La última suma los extras: barbacoa a precio de enero, PSG–Estrasburgo, Star Wars, U2 y el ballet de mayo. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
 add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*snow3(P.SNOW[0]),None,"De la opción barata a la cara, con el punto medio en el centro. Viaje, forfaits y estudio para dos; sin material ni comidas. Con el estudio a 1.608 €, unos 2.250–2.450 €."],"FFF4D6")
 d=[sum(cost(w,"a")[k]-cost(w,"b")[k] for w in P.W) for k in (0,1,2)]
-add(ws,["Si eliges Andorra","Diferencia en los tres primeros fines de semana",*d,None,"La nieve del 14 al 21 cambia el plan de febrero."],"E3F1FB")
+add(ws,["Si eliges Andorra","Diferencia frente a Les Sept Laux",*d,None,"La nieve del 14 al 21 cambia el plan de febrero y adelanta Billie Holiday, que ya no pagas en mayo."],"E3F1FB")
 add(ws,["Total","16 fines de semana, con Andorra",*[f"={c}{n+1}+{c}{n+3}" for c in "CDE"],None,"Se recalcula si cambias los importes de marzo a mayo."],"E3F1FB",True)
 add(ws,["Nieve aparte","Andorra, 7 noches",*snow3(P.SNOW[2]),None,"De la opción barata a la cara, con el punto medio en el centro. Viaje, forfaits y estudio para dos; sin material ni comidas."],"E3F1FB")
 for row in ws.iter_rows(min_row=2,min_col=3,max_col=6):
     for c in row: c.number_format='#,##0" €"'
-ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Te pierdes","Enlace"],[18,20,18,16,24,22,38,40,34])
-for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"],x["trip"],x["pas"],x["bed"],x["way"],x["miss"],evs3([x["uid"]],1)[0]])
+ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Días de clase","Te pierdes","Enlace"],[18,20,18,16,24,22,36,32,36,32])
+for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"],x["trip"],x["pas"],x["bed"],x["way"],x["clases"],x["miss"],evs3([x["uid"]],1)[0]])
 for t in [P.SNOWTIP]+P.SNOWNOTE.split("\n"):
-    ws.append([t]); ws.merge_cells(start_row=ws.max_row,start_column=1,end_row=ws.max_row,end_column=8); c=ws.cell(ws.max_row,1); c.alignment=Alignment(wrap_text=True,vertical="top"); ws.row_dimensions[ws.max_row].height=15*(-(-len(t)//180))+5
+    ws.append([t]); ws.merge_cells(start_row=ws.max_row,start_column=1,end_row=ws.max_row,end_column=9); c=ws.cell(ws.max_row,1); c.alignment=Alignment(wrap_text=True,vertical="top"); ws.row_dimensions[ws.max_row].height=15*(-(-len(t)//180))+5
 H=["Desde","Hasta","Evento","Descripción","Hora","Lugar","Zona","Precio","Fuente de la fecha","Tipo","Deporte","Entradas","Imprescindible","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[12,12,36,42,18,27,20,27,14,14,13,34,14,40,26,38,38]
 def evrow(e): return [dt(e["start"]),dt(e["end"]),e["title"],e.get("why",""),e.get("time",""),e.get("venue",""),e.get("area",""),e.get("price") or ("Gratis" if e.get("free") else "No encontrado: mira la taquilla" if e["category"]!="practico" else ""),LV[e["level"]],CAT[e["category"]],e.get("sport",""),e.get("booking",""),"Sí" if e.get("priority")==1 else "",e.get("dates_note",""),e.get("way",""),(link(e),link(e)),(e["src"][0],e["src"][0])]
 def dump(name,rows):
@@ -193,7 +193,23 @@ for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT]+[e for e in evs if e["category"]=="practico" and not e.get("june") and e["id"] not in P.PRACT])
 from openpyxl.worksheet.page import PageMargins
 for ws in wb:  # print only the columns that matter on paper: A4 landscape
-    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"H","Presupuesto":"G"}.get(ws.title,"I")
+    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"I","Presupuesto":"G"}.get(ws.title,"I")
     ws.print_area=f"A1:{last}{ws.max_row}"; ws.page_setup.paperSize=9; ws.page_margins=PageMargins(.3,.3,.4,.4,.2,.2); ws.oddFooter.center.text="&A · &P de &N"
 wb["Calendario Semana"].column_dimensions["D"].width=60
 wb.save("agenda-paris-2027.xlsx")
+# openpyxl leaves formulas without a stored result; previews that do not recalculate would show empty totals.
+import shutil,zipfile
+ws=wb["Presupuesto"]
+def val(c):
+    v=ws[c].value
+    if not isinstance(v,str): return v or 0
+    if m:=re.fullmatch(r"=SUM\((\w)(\d+):\w(\d+)\)",v): return sum(val(f"{m[1]}{r}") for r in range(int(m[2]),int(m[3])+1))
+    return sum(val(x) for x in v[1:].split("+"))
+X="agenda-paris-2027.xlsx"; part=f"xl/worksheets/sheet{wb.sheetnames.index(ws.title)+1}.xml"
+with zipfile.ZipFile(X) as a, zipfile.ZipFile(X+".tmp","w",zipfile.ZIP_DEFLATED) as b:
+    for i in a.infolist():
+        d=a.read(i)
+        if i.filename==part:
+            d,k=re.subn(r'(<c r="(\w+)"[^>]*><f>[^<]*</f>)<v ?/>|(<c r="(\w+)"[^>]*><f>[^<]*</f>)<v></v>',lambda m:f"{m[1] or m[3]}<v>{val(m[2] or m[4])}</v>",d.decode()); assert k,"no formula cells patched"; d=d.encode()
+        b.writestr(i,d)
+shutil.move(X+".tmp",X)

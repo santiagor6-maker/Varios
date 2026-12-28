@@ -24,7 +24,10 @@
    "f12": 170,
    "f13": 320,
    "f14": 195,
-   "f15": 140,
+   "f15": {
+    "a": 110,
+    "b": 140
+   },
    "f16": 140
   },
   "mid": {
@@ -550,10 +553,11 @@
      [
       "2027-03-12",
       "Viernes, 20:30",
-      "Hamilton de Holanda, mandolina brasileña en la Salle Gaveau. Más barato y para bailar: La Cumbia del Infinito, en un barco.",
+      "Hamilton de Holanda, mandolina brasileña en la Salle Gaveau. Más barato y para bailar: La Cumbia del Infinito, en un barco. Flamenco esa misma noche: el pianista Chico Pérez en La Scala.",
       [
        "6-51",
-       "x-62"
+       "x-62",
+       "x-224"
       ],
       false
      ],
@@ -996,7 +1000,7 @@
      [
       "2027-04-16",
       "Viernes, tarde",
-      "Eurostar a media tarde desde la Gare du Nord; el viaje dura unas 3 h 20. Si ese viernes tienes clase o trabajo, busca uno de última hora o sal el sábado temprano, que el desfile acaba de noche. Baja en Schiphol y duerme en Haarlem: allí termina el desfile y sale el autobús a Keukenhof.",
+      "Eurostar a media tarde desde la Gare du Nord; el viaje dura unas 3 h 20. Cae en las vacaciones escolares de París, del 3 al 19 de abril: más fácil para librar, pero con trenes más caros. Si aun así tienes clase o trabajo el viernes, busca uno de última hora o sal el sábado temprano, que el desfile acaba de noche. Baja en Schiphol y duerme en Haarlem: allí termina el desfile y sale el autobús a Keukenhof.",
       [
        "x-20"
       ],
@@ -1084,9 +1088,10 @@
      [
       "2027-04-23",
       "Viernes, 20:00",
-      "La Yegros, cumbia electrónica, en La Cigale.",
+      "La Yegros, cumbia electrónica, en La Cigale. Si prefieres guitarra flamenca, Dani de Morón toca en La Scala.",
       [
-       "6-52"
+       "6-52",
+       "x-225"
       ],
       false
      ],
@@ -1269,7 +1274,7 @@
      [
       "2027-05-07",
       "Viernes",
-      "Tren desde Austerlitz hasta Onzain y a pie al festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",
+      "Tren desde Austerlitz hasta Onzain y unos 20 minutos a pie, o en lanzadera si circula, hasta el festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",
       [
        "7-14",
        "x-22"
@@ -1428,7 +1433,7 @@
     "name": "Flamenco y mariachi",
     "start": "2027-05-21",
     "end": "2027-05-23",
-    "budget": "desde unos 140 € con la Noche de los Museos gratis el sábado; 250 € con el ballet. El hipódromo va aparte",
+    "budget": "desde unos 140 € con la Noche de los Museos gratis el sábado, 30 € menos si ya viste Billie Holiday en febrero; 250 € con el ballet. El hipódromo va aparte",
     "title": "Flamenco, ballet, Gran Steeple y mariachi",
     "slots": [
      [
@@ -1620,6 +1625,7 @@
     "pas": "450 €",
     "bed": "400–900 € un estudio; una agencia pedía 1.608 €",
     "total": "1.050–1.750 €",
+    "clases": "5 días lectivos, en principio: París vuelve a clase el lunes 22",
     "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
    {
@@ -1631,6 +1637,7 @@
     "pas": "620–830 €, a precio de día suelto",
     "bed": "600–1.000 € un estudio",
     "total": "1.470–2.330 €",
+    "clases": "5 días lectivos, igual que en Les Sept Laux",
     "miss": "Lo mismo que con Les Sept Laux."
    },
    {
@@ -1642,11 +1649,12 @@
     "pas": "725–800 €, según la fecha",
     "bed": "825–1.000 € un estudio",
     "total": "1.900–2.350 €",
+    "clases": "Ninguno si el centro sigue el calendario escolar de París: vacaciones del 6 al 22 de febrero",
     "miss": "Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."
    }
   ],
-  "tip": "Mi recomendación: Les Sept Laux, del 21 al 28, si encuentras un estudio por menos de unos 1.300 €. Es el viaje más corto y te deja una semana para instalarte. Por encima de ese precio, Andorra sale igual o mejor.",
-  "note": "Los totales son para dos: 7 noches en estudio, 6 días de forfait y transporte. No incluyen material ni comidas.\nAlojamiento en Les Sept Laux: los particulares piden de 400 a 550 €, sin fecha. El único precio que vi para el 20 de febrero, de una agencia, es de 1.608 €: con él, el viaje sube a unos 2.250–2.450 €, como Andorra o más.\nAlojamiento en Andorra: vi dos estudios en Pas de la Casa a 826 y 847 € para esas semanas de febrero. En Sierra Nevada el alojamiento es estimación mía.\nForfaits: 225 € por persona en Les Sept Laux, según dos webs que no aclaran la temporada; de 362 a 396 € en Andorra, según otras dos.\nMuchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo.\nEn las dos semanas hay vacaciones escolares en dos zonas de Francia, y en Málaga suele caer la Semana Blanca: habrá gente en las tres.\nNo elijas semana por Francia–Escocia: en diciembre no había entradas de venta general.\nAntes de pagar, comprueba que tu pareja no tenga exámenes ni clases obligatorias: son cinco días lectivos.",
+  "tip": "Primero, las clases de tu pareja. Si tiene vacaciones del 6 al 22 de febrero y no puede faltar después, elige la semana del 14 al 21. Si puede faltar del 22 al 26, mi recomendación es Les Sept Laux, del 21 al 28, con un estudio por menos de unos 1.300 €: es el viaje más corto y te deja una semana para instalarte. Por encima de ese precio, Andorra sale igual o mejor.",
+  "note": "Los totales son para dos: 7 noches en estudio, 6 días de forfait y transporte. No incluyen material ni comidas.\nAlojamiento en Les Sept Laux: los particulares piden de 400 a 550 €, sin fecha. El único precio que vi para el 20 de febrero, de una agencia, es de 1.608 €: con él, el viaje sube a unos 2.250–2.450 €, como Andorra o más.\nAlojamiento en Andorra: vi dos estudios en Pas de la Casa a 826 y 847 € para esas semanas de febrero. En Sierra Nevada el alojamiento es estimación mía.\nForfaits: 225 € por persona en Les Sept Laux, según dos webs que no aclaran la temporada; de 362 a 396 € en Andorra, según otras dos.\nMuchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo.\n¿Y Les Sept Laux del 14 al 21? También se puede y evita faltar a clase, pero no tengo precios de alojamiento para esa semana: pídelos antes de descartarlo.\nEn las dos semanas hay vacaciones escolares en dos zonas de Francia, y en Málaga suele caer la Semana Blanca: habrá gente en las tres.\nNo elijas semana por Francia–Escocia: en diciembre no había entradas de venta general.\nAntes de pagar, pide el calendario del centro de tu pareja. Las universidades no siempre siguen las vacaciones escolares, y puede haber exámenes.",
   "june": [
    [
     "Suiza, del 19 al 26",
