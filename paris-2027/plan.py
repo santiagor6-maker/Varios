@@ -30,7 +30,7 @@ W = [
   rain=('Todo es a cubierto salvo el rugby. Tarde alternativa en la Alhambra del Instituto del Mundo Árabe.', '3-42'), free="x-163", study=("Marie Laurencin en el Luxemburgo: abre todos los días","3-20")),
  dict(id="f03", label="26–28 feb", name="PSG–Lens", start="2027-02-26", end="2027-02-28",
   variants=dict(
-   a=dict(budget="desde unos 110 €, o 150 € con Cumbia Ya!; Vallotton, con tarifa por publicar; más el PSG: 90 € a precio de referencia, y Lens costará más", title="Billie Holiday, circo y PSG–Lens", slots=[
+   a=dict(budget="desde unos 235 €, o 275 € con Cumbia Ya!; Vallotton y el PSG van a precio de referencia, y Lens costará más", title="Billie Holiday, circo y PSG–Lens", slots=[
      ("2027-02-26","Viernes, hasta las 21:00","Vallotton abre ese día en el Jacquemart-André, con nocturna. Deja el Louvre para el viernes gratuito del 5 de marzo.",["3-19"]),
      ("2027-02-27","Sábado, 10:00","Exposición de Billie Holiday en la Philharmonie, con reserva. Los conciertos de ese fin de semana ya no mostraban entradas: mira si hay devoluciones.",["6-17","6-x03"]),
      ("2027-02-27","Sábado, tarde","Cirque d'Hiver Bouglione, pendiente en tu lista. Termina una semana después. Si prefieres caballos, Les Folies Gruss sigue hasta el 28 de marzo.",["6-78","x-43"]),
@@ -53,7 +53,7 @@ W = [
    ("2027-03-06","O bien, sábado 21:00","Noche cubana por 10 €: Marta Domingo toca son, salsa y rumba en Le Melville, junto a los Campos Elíseos. Más jazz: Jorge Vistel en Le Baiser Salé, a las 19:00 y a las 21:00.",["x-214","x-215"]),
    ("2027-03-07","Domingo, primera hora","Versalles gratis por última vez en la temporada, con franja reservada. Primero el palacio y, desde las 12:00, el Petit Trianon: es el último día de la muestra de Sofia Coppola.",["3-68","3-50"]),
    ("2027-03-07","Domingo, 20:00","Nanterre 92–ASVEL en la Plenitude Arena: baloncesto en una arena gigante y a pie de casa.",["2-34"])],
-  week=[("Circo aéreo sin palabras: La Chute des Anges, hasta el 21","x-201"),('Orchestra Baobab, el miércoles 10 en el Casino de Paris', 'x-100'),("Au Fil des Voix, músicas del mundo del 8 al 20","x-50"),("Paris Basketball–Panathinaikos el jueves 11","2-23"),("El anillo del nibelungo, por jornadas","6-15"),("Champions: posible partido del PSG en casa","1-21")],
+  week=[("Circo aéreo sin palabras: La Chute des Anges, hasta el 21","x-201"),('Orchestra Baobab, el miércoles 10 en el Casino de Paris', 'x-100'),('O esa misma noche, marimba del Pacífico colombiano con Juan Carlos Arrechea','x-230'),("Au Fil des Voix, músicas del mundo del 8 al 20","x-50"),("Paris Basketball–Panathinaikos el jueves 11","2-23"),("El anillo del nibelungo, por jornadas","6-15"),("Champions: posible partido del PSG en casa","1-21")],
   rain=('En lugar de Chatou, último fin de semana de Fayet en la Fondation Louis Vuitton.', '3-11'), free="2-18", study=("Primer domingo gratis en Orsay o la Orangerie, con reserva","3-65")),
  dict(id="f05", notice="Kyo toca en la Plenitude Arena, junto a casa, el sábado 13 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.", label="12–14 mar", name="Eliades Ochoa", start="2027-03-12", end="2027-03-14", budget="desde unos 155 € comprando la barbacoa este año; 165 € desde enero", title="Barbacoa, vino y Eliades Ochoa",
   slots=[
@@ -129,7 +129,7 @@ W = [
    ("2027-05-02","O bien, domingo 14:00","Prix Ganay en ParisLongchamp.",["2-67"])],
   week=[('La Salida, ballet flamenco, el martes 4', 'x-63'),("U2 en el Stade de France el miércoles 5","6-45"),("John Legend en L'Olympia, 3 y 4 de mayo","6-x32"),("Kinky Boots, hasta el domingo 9","x-53"),("Champions: posibles semifinales del PSG","1-42")],
   rain=('En lugar del footgolf o de Longchamp, circo clásico el domingo a las 15:00: Arbre, de los Bormann. Confirma antes la función.', 'x-170'), free="3-67", study=("Campos Elíseos sin coches el domingo","4-x05")),
- dict(id="f13", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el sábado 8, la noche en que vuelves del Loira. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="6–9 may", name="Ascensión", start="2027-05-06", end="2027-05-09", budget="unos 320–470 €: el Loira con trenes, una noche, entradas y comidas, más JeuXdi; U2 aparte, desde 84 € por persona", title="Puente: Loira y U2",
+ dict(id="f13", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el sábado 8, la noche en que vuelves del Loira. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="6–9 may", name="Ascensión", start="2027-05-06", end="2027-05-09", budget="unos 320–470 €: el Loira con trenes, una noche, entradas y comidas, más JeuXdi; U2 aparte, desde 84 € por persona", title="Puente: Loira y carreras; U2 si hay entradas",
   slots=[
    ("2027-05-06","Jueves festivo, tarde","JeuXdi en ParisLongchamp: carreras y DJ al atardecer. Confirma que haya sesión el 6; algunas ofertas empiezan el 13.",["2-x02","7-58"]),
    ("2027-05-07","Viernes","Tren desde Austerlitz hasta Onzain y unos 20 minutos a pie, o en lanzadera si circula, hasta el festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",["7-14","x-22"]),
@@ -193,15 +193,15 @@ BOOK = [
  ("Abril","Jardines y aviones","Giverny y La Ferté-Alais no han publicado su calendario de 2027.",["7-01","7-12"]),
 ]
 SNOW = [
- dict(name="Les Sept Laux", week="21–28 de febrero", uid="x-31", way="TGV a Grenoble, unas 3 h, y autobús de una hora a Prapoutel (10–12 € por trayecto)", trip="200–400 €", pas="450 €", bed="400–900 € un estudio; una agencia pedía 1.608 €", total="1.050–1.750 €", clases="5 días lectivos, en principio: París vuelve a clase el lunes 22", miss="Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."),
+ dict(name="Les Sept Laux", week="21–28 de febrero", uid="x-31", way="TGV a Grenoble, unas 3 h, y autobús de una hora a Prapoutel (10–12 € por trayecto)", trip="200–400 €", pas="450 €", bed="400–900 € un estudio; una agencia pedía 1.608 €", total="1.050–1.750 €", seen="unos 2.250–2.450 € con el único estudio con fecha que vi", clases="5 días lectivos, en principio: París vuelve a clase el lunes 22", miss="Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."),
  dict(name="Sierra Nevada", week="21–28 de febrero", uid="x-32", way="Vuelo a Málaga, unas 2 h 30, y autobús por Granada", trip="250–500 €", pas="620–830 €, a precio de día suelto", bed="600–1.000 € un estudio", total="1.470–2.330 €", clases="5 días lectivos, igual que en Les Sept Laux", miss="Lo mismo que con Les Sept Laux."),
  dict(name="Andorra", week="14–21 de febrero", uid="x-30", way="Tren a Toulouse y autobús, unas 9 h puerta a puerta", trip="350–550 €", pas="725–800 €, según la fecha", bed="825–1.000 € un estudio", total="1.900–2.350 €", clases="Ninguno si el centro sigue el calendario escolar de París: vacaciones del 6 al 22 de febrero", miss="Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."),
 ]
 # Rough cost for two in euros with the cheapest seats, from the weekend budgets; f01-f03 depend on the ski week.
-COST = {"f01":{"a":0,"b":50},"f02":{"a":0,"b":140},"f03":{"a":110,"b":90},"f04":45,"f05":155,"f06":145,"f07":120,"f08":20,"f09":200,
+COST = {"f01":{"a":0,"b":50},"f02":{"a":0,"b":140},"f03":{"a":235,"b":90},"f04":45,"f05":155,"f06":145,"f07":120,"f08":20,"f09":200,
  "f10":600,"f11":260,"f12":170,"f13":320,"f14":195,"f15":{"a":110,"b":140},"f16":140}
 # Optional extras for two, on top of either level.
-EXTRA = {"f03":{"a":130,"b":0},"f05":10,"f06":35,"f07":90,"f13":170,"f15":110}
+EXTRA = {"f03":{"a":40,"b":0},"f05":10,"f06":35,"f07":90,"f13":170,"f15":110}
 # Extra for two if every seat with a published range is mid-price instead of the cheapest.
 MID = {"f01":{"a":0,"b":20},"f02":{"a":0,"b":170},"f03":{"a":50,"b":0},"f05":100,"f06":95,"f07":110,"f09":65,"f10":200,"f13":75,"f14":205,"f15":15,"f16":120}
 SNOWTIP = "Primero, las clases de tu pareja. Si tiene vacaciones del 6 al 22 de febrero y no puede faltar después, elige la semana del 14 al 21. Si puede faltar del 22 al 26, mi recomendación es Les Sept Laux, del 21 al 28, con un estudio por menos de unos 1.300 €: es el viaje más corto y te deja una semana para instalarte. Por encima de ese precio, Andorra sale igual o mejor."

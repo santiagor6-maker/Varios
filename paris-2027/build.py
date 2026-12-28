@@ -165,7 +165,7 @@ add(ws,["Nieve aparte","Andorra, 7 noches",*snow3(P.SNOW[2]),None,"De la opción
 for row in ws.iter_rows(min_row=2,min_col=3,max_col=6):
     for c in row: c.number_format='#,##0" €"'
 ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Días de clase","Te pierdes","Enlace"],[18,20,18,16,24,22,36,32,36,32])
-for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"],x["trip"],x["pas"],x["bed"],x["way"],x["clases"],x["miss"],evs3([x["uid"]],1)[0]])
+for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"]+(f'; {x["seen"]}' if x.get("seen") else ""),x["trip"],x["pas"],x["bed"],x["way"],x["clases"],x["miss"],evs3([x["uid"]],1)[0]])
 for t in [P.SNOWTIP]+P.SNOWNOTE.split("\n"):
     ws.append([t]); ws.merge_cells(start_row=ws.max_row,start_column=1,end_row=ws.max_row,end_column=9); c=ws.cell(ws.max_row,1); c.alignment=Alignment(wrap_text=True,vertical="top"); ws.row_dimensions[ws.max_row].height=15*(-(-len(t)//180))+5
 H=["Desde","Hasta","Evento","Descripción","Hora","Lugar","Zona","Precio","Fuente de la fecha","Tipo","Deporte","Entradas","Imprescindible","Nota sobre fechas","Desde La Défense (aprox.)","Enlace","Fuente"]; Wd=[12,12,36,42,18,27,20,27,14,14,13,34,14,40,26,38,38]

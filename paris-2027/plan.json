@@ -10,7 +10,7 @@
     "b": 140
    },
    "f03": {
-    "a": 110,
+    "a": 235,
     "b": 90
    },
    "f04": 45,
@@ -55,7 +55,7 @@
   },
   "extra": {
    "f03": {
-    "a": 130,
+    "a": 40,
     "b": 0
    },
    "f05": 10,
@@ -294,7 +294,7 @@
     "end": "2027-02-28",
     "variants": {
      "a": {
-      "budget": "desde unos 110 €, o 150 € con Cumbia Ya!; Vallotton, con tarifa por publicar; más el PSG: 90 € a precio de referencia, y Lens costará más",
+      "budget": "desde unos 235 €, o 275 € con Cumbia Ya!; Vallotton y el PSG van a precio de referencia, y Lens costará más",
       "title": "Billie Holiday, circo y PSG–Lens",
       "slots": [
        [
@@ -524,6 +524,10 @@
      [
       "Orchestra Baobab, el miércoles 10 en el Casino de Paris",
       "x-100"
+     ],
+     [
+      "O esa misma noche, marimba del Pacífico colombiano con Juan Carlos Arrechea",
+      "x-230"
      ],
      [
       "Paris Basketball–Panathinaikos el jueves 11",
@@ -1259,7 +1263,7 @@
     "start": "2027-05-06",
     "end": "2027-05-09",
     "budget": "unos 320–470 €: el Loira con trenes, una noche, entradas y comidas, más JeuXdi; U2 aparte, desde 84 € por persona",
-    "title": "Puente: Loira y U2",
+    "title": "Puente: Loira y carreras; U2 si hay entradas",
     "slots": [
      [
       "2027-05-06",
@@ -1625,6 +1629,7 @@
     "pas": "450 €",
     "bed": "400–900 € un estudio; una agencia pedía 1.608 €",
     "total": "1.050–1.750 €",
+    "seen": "unos 2.250–2.450 € con el único estudio con fecha que vi",
     "clases": "5 días lectivos, en principio: París vuelve a clase el lunes 22",
     "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
