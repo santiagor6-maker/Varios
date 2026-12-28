@@ -133,6 +133,7 @@ for n,w in enumerate(P.W):
     for key,v in (vs or {"":w}).items():
         f={"a":"E3F1FB","b":"FFF4D6","":base}[key]
         if vs: head({"a":"Si la nieve es del 14 al 21 de febrero: ","b":"Si la nieve es del 21 al 28 de febrero: "}[key]+v["title"]+" · "+v["budget"],"5B7FC7" if key=="a" else "8A6A10")
+        if v.get("notice"): line(None,"Aviso",v["notice"],[],"FFF4D6")
         for d,m,t,us,alt in v["slots"]:
             line(d,("Alternativa · " if alt else "")+m,t,us,f)
             if alt:
@@ -156,7 +157,7 @@ eur=lambda t:[int(x.replace(".","")) for x in re.findall(r"[\d.]+",t)]
 for w in P.W:
     v=(w.get("variants") or {}).get("b",w); add(ws,[w["label"],v["title"],*cost(w,"b"),None,v.get("budget") or w.get("budget","")])
 n=ws.max_row
-add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan. El precio medio usa el punto medio de los precios publicados: es la cifra que conviene reservar. La última suma los extras: barbacoa a precio de enero, PSG–Estrasburgo, Star Wars, U2 y el ballet de mayo. Al PSG–Lens le sumo 60 € de margen, estimación mía. Del 5 al 7 de marzo, del 2 al 4 y del 23 al 25 de abril y del 28 al 31 de mayo no hay rango publicado: el medio es igual al mínimo. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
+add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan. El precio medio usa el punto medio de los precios publicados: es la cifra que conviene reservar. La última suma los extras: barbacoa a precio de enero, PSG–Estrasburgo, Star Wars, U2 y el ballet de mayo. Al PSG–Lens le sumo 60 € de margen, estimación mía. Del 5 al 7 de marzo, del 23 al 25 de abril y del 28 al 31 de mayo solo hay precios «desde» o de referencia: el medio es igual al mínimo y puede subir. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
 add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*snow3(P.SNOW[0]),None,"De la opción barata a la cara, con el punto medio en el centro. Viaje, forfaits y estudio para dos; sin material ni comidas. Con el estudio a 1.608 €, unos 2.250–2.450 €."],"FFF4D6")
 d=[sum(cost(w,"a")[k]-cost(w,"b")[k] for w in P.W) for k in (0,1,2)]
 add(ws,["Si eliges Andorra","Diferencia frente a Les Sept Laux",*d,None,"La nieve del 14 al 21 cambia el plan de febrero y adelanta Billie Holiday, que ya no pagas en mayo."],"E3F1FB")
@@ -164,6 +165,14 @@ add(ws,["Total","16 fines de semana, con Andorra",*[f"={c}{n+1}+{c}{n+3}" for c 
 add(ws,["Nieve aparte","Andorra, 7 noches",*snow3(P.SNOW[2]),None,"De la opción barata a la cara, con el punto medio en el centro. Viaje, forfaits y estudio para dos; sin material ni comidas."],"E3F1FB")
 for row in ws.iter_rows(min_row=2,min_col=3,max_col=6):
     for c in row: c.number_format='#,##0" €"'
+ws=sheet("Resumen",["Fechas","Plan","Mínimo, para dos","Precio medio","Qué reservar y cuándo"],[26,56,16,16,82])
+for w in P.W:
+    for key,v in (w.get("variants") or {"":w}).items():
+        c=cost(w,key or "b"); b=P.BUY[w["id"]]
+        add(ws,[w["label"]+{"a":", nieve del 14 al 21","b":", nieve del 21 al 28","":""}[key],v["title"],c[0],c[1],b[key] if key else b],{"a":"E3F1FB","b":"FFF4D6","":None}[key])
+for row in ws.iter_rows(min_row=2,min_col=3,max_col=4):
+    for c in row: c.number_format='#,##0" €"'
+ws.page_setup.fitToHeight=1; wb.move_sheet(ws,-(len(wb.sheetnames)-1)); wb.active=0
 ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Días de clase","Te pierdes","Enlace"],[18,20,18,16,24,22,36,32,36,32])
 for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"]+(f'; {x["seen"]}' if x.get("seen") else ""),x["trip"],x["pas"],x["bed"],x["way"],x["clases"],x["miss"],evs3([x["uid"]],1)[0]])
 for t in [P.SNOWTIP]+P.SNOWNOTE.split("\n"):
@@ -193,7 +202,7 @@ for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT]+[e for e in evs if e["category"]=="practico" and not e.get("june") and e["id"] not in P.PRACT])
 from openpyxl.worksheet.page import PageMargins
 for ws in wb:  # print only the columns that matter on paper: A4 landscape
-    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"I","Presupuesto":"G"}.get(ws.title,"I")
+    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"I","Presupuesto":"G","Resumen":"E"}.get(ws.title,"I")
     ws.print_area=f"A1:{last}{ws.max_row}"; ws.page_setup.paperSize=9; ws.page_margins=PageMargins(.3,.3,.4,.4,.2,.2); ws.oddFooter.center.text="&A · &P de &N"
 wb["Calendario Semana"].column_dimensions["D"].width=60
 wb.save("agenda-paris-2027.xlsx")

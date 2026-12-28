@@ -46,6 +46,7 @@
    "f05": 100,
    "f06": 105,
    "f07": 110,
+   "f08": 5,
    "f09": 65,
    "f10": 200,
    "f12": 50,
@@ -197,6 +198,7 @@
      },
      "b": {
       "away": "week",
+      "notice": "Rush toca en la Plenitude Arena, junto a casa, el viernes 19 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.",
       "budget": "desde unos 140 €",
       "title": "Palais Garnier y Cirque d'Hiver",
       "slots": [
@@ -288,6 +290,7 @@
    },
    {
     "id": "f03",
+    "notice": "ENHYPEN llena la Plenitude Arena, junto a casa, el sábado 27 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.",
     "label": "26–28 feb",
     "name": "PSG–Lens",
     "start": "2027-02-26",
@@ -993,6 +996,15 @@
       false
      ],
      [
+      "2027-04-10",
+      "O bien, si la liga lo fija el viernes o el domingo",
+      "PSG–Le Havre en el Parc des Princes. Si cae el sábado por la noche, coincide con Maalouf.",
+      [
+       "1-33"
+      ],
+      true
+     ],
+     [
       "2027-04-11",
       "Domingo, mañana",
       "Hanami en el Parc de Sceaux si los cerezos acompañan. En 2026 hizo falta reserva gratuita.",
@@ -1270,6 +1282,15 @@
       false
      ],
      [
+      "2027-05-01",
+      "O bien, si la liga lo fija el sábado o el domingo",
+      "PSG–Angers en el Parc des Princes. Si cae el viernes, coincide con Ricky Gervais.",
+      [
+       "1-43"
+      ],
+      true
+     ],
+     [
       "2027-05-02",
       "Domingo, mañana",
       "Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva. Queda al sur de París, cerca de Orly, y sin coche conviene un taxi desde la estación.",
@@ -1475,6 +1496,15 @@
       true
      ],
      [
+      "2027-05-16",
+      "O bien, día por fijar",
+      "PSG–Nice, penúltimo partido en casa. Encaja el domingo; si cae el viernes, coincide con el ballet.",
+      [
+       "1-55"
+      ],
+      true
+     ],
+     [
       "2027-05-17",
       "Lunes festivo",
       "Primer día de la Opening Week de Roland-Garros: clasificación, pistas anexas y precios contenidos. Del 15 al 17 el RER E no cruza París.",
@@ -1662,7 +1692,7 @@
      [
       "2027-05-28",
       "O bien, escapada de rugby",
-      "Gran final mundial de rugby 7 en Burdeos, tres días, con pases de dos desde 39 €. Está a unas dos horas en TGV y sustituye a todo el fin de semana.",
+      "Gran final mundial de rugby 7 en Burdeos, tres días. La federación anunciaba pases de dos días desde 39 €, pero el estadio aún no abre su venta. Está a unas dos horas en TGV y sustituye a todo el fin de semana.",
       [
        "1-59"
       ],
@@ -1755,7 +1785,7 @@
     "pas": "450 €",
     "bed": "400–900 € un estudio; una agencia pedía 1.608 €",
     "total": "1.050–2.450 €",
-    "seen": "hasta 1.750 € con un estudio de particular, a precios sin fecha; desde 2.250 € con el único estudio con fecha que vi",
+    "seen": "hasta 1.750 € si alquilas a un particular",
     "clases": "5 días lectivos, en principio: París vuelve a clase el lunes 22",
     "miss": "Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."
    },
@@ -1785,7 +1815,7 @@
    }
   ],
   "tip": "Primero, las clases de tu pareja. Si tiene vacaciones del 6 al 22 de febrero y no puede faltar después, elige la semana del 14 al 21. Si puede faltar del 22 al 26, mi recomendación es Les Sept Laux, del 21 al 28, con un estudio por menos de unos 1.300 €: es el viaje más corto y te deja una semana para instalarte. Por encima de ese precio, Andorra sale igual o mejor.",
-  "note": "Los totales son para dos: 7 noches en estudio, 6 días de forfait y transporte. No incluyen material ni comidas.\nAlojamiento en Les Sept Laux: los particulares piden de 400 a 550 €, sin fecha. El único precio que vi para el 20 de febrero, de una agencia, es de 1.608 €: con él, el viaje sube a unos 2.250–2.450 €, como Andorra o más.\nAlojamiento en Andorra: vi dos estudios en Pas de la Casa a 826 y 847 € para esas semanas de febrero. En Sierra Nevada el alojamiento es estimación mía.\nForfaits: 225 € por persona en Les Sept Laux, según dos webs que no aclaran la temporada; de 362 a 396 € en Andorra, según otras dos.\nMuchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo.\n¿Y Les Sept Laux del 14 al 21? También se puede y evita faltar a clase, pero no tengo precios de alojamiento para esa semana: pídelos antes de descartarlo.\nEn las dos semanas hay vacaciones escolares en dos zonas de Francia, y en Málaga suele caer la Semana Blanca: habrá gente en las tres.\nNo elijas semana por Francia–Escocia: en diciembre no había entradas de venta general.\nAntes de pagar, pide el calendario del centro de tu pareja. Las universidades no siempre siguen las vacaciones escolares, y puede haber exámenes.",
+  "note": "Los totales son para dos: 7 noches en estudio, 6 días de forfait y transporte. No incluyen material ni comidas.\nAntes de pagar, pide el calendario del centro de tu pareja. Las universidades no siempre siguen las vacaciones escolares, y puede haber exámenes.\nMuchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo.\n¿Y Les Sept Laux del 14 al 21? También se puede y evita faltar a clase, pero no tengo precios de alojamiento para esa semana: pídelos antes de descartarlo.\nAlojamiento en Les Sept Laux: los particulares piden de 400 a 550 €, sin fecha. El único precio que vi para el 20 de febrero, de una agencia, es de 1.608 €: con él, el viaje sube a unos 2.250–2.450 €, como Andorra o más.\nAlojamiento en Andorra: vi dos estudios en Pas de la Casa a 826 y 847 € para esas semanas de febrero. En Sierra Nevada el alojamiento es estimación mía.\nForfaits: 225 € por persona en Les Sept Laux, según dos webs que no aclaran la temporada; de 362 a 396 € en Andorra, según otras dos.\nEn las dos semanas hay vacaciones escolares en dos zonas de Francia, y en Málaga suele caer la Semana Blanca: habrá gente en las tres.\nNo elijas semana por Francia–Escocia: en diciembre no había entradas de venta general.",
   "june": [
    [
     "Suiza, del 19 al 26",
