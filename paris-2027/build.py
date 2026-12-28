@@ -133,7 +133,7 @@ for n,w in enumerate(P.W):
     for key,v in (vs or {"":w}).items():
         f={"a":"E3F1FB","b":"FFF4D6","":base}[key]
         if vs: head({"a":"Si la nieve es del 14 al 21 de febrero: ","b":"Si la nieve es del 21 al 28 de febrero: "}[key]+v["title"]+" · "+v["budget"],"5B7FC7" if key=="a" else "8A6A10")
-        if v.get("notice"): line(None,"Aviso",v["notice"],[],"FFF4D6")
+        if vs and v.get("notice"): line(None,"Aviso",v["notice"],[],"FFF4D6")
         for d,m,t,us,alt in v["slots"]:
             line(d,("Alternativa · " if alt else "")+m,t,us,f)
             if alt:
@@ -205,6 +205,8 @@ for ws in wb:  # print only the columns that matter on paper: A4 landscape
     last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"I","Presupuesto":"G","Resumen":"E"}.get(ws.title,"I")
     ws.print_area=f"A1:{last}{ws.max_row}"; ws.page_setup.paperSize=9; ws.page_margins=PageMargins(.3,.3,.4,.4,.2,.2); ws.oddFooter.center.text="&A · &P de &N"
 wb["Calendario Semana"].column_dimensions["D"].width=60
+_rows=[tuple(c.value for c in r) for r in wb["Calendario Semana"].iter_rows()]
+assert not any(a==b for a,b in zip(_rows,_rows[1:])),"duplicate consecutive calendar rows"
 wb.save("agenda-paris-2027.xlsx")
 # openpyxl leaves formulas without a stored result; previews that do not recalculate would show empty totals.
 import shutil,zipfile

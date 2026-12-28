@@ -76,7 +76,7 @@ W = [
    ("2027-03-21","Domingo, mañana","Brocante de diseño, un mercadillo de antigüedades y vintage, junto a Jussieu.",["5-20"]),
    ("2027-03-21","Domingo, tarde","Karts, por fin: carreras con karts de verdad y gafas de realidad virtual en EVA, en Montreuil, en metro 9. Reserva la sesión.",["x-11"]),
    ("2027-03-21","O bien, domingo tarde","Les Folies Gruss, circo con caballos en el Bois de Boulogne: es su penúltimo domingo. Mira el horario. Por menos dinero, cine a 5 € si se confirma el Printemps du Cinéma.",["x-43","6-65"])],
-  week=[('Emmet Cohen, piano de jazz, el jueves 25', 'x-73'),("L'Elisir d'amore en la Bastilla desde el 23 de marzo","6-06"),("Paris Basketball–Olimpia Milano el martes 23","2-25"),("Marcel Duchamp en el Grand Palais","3-04")],
+  week=[("Rodrigo y Gabriela, guitarras mexicanas, el martes 23","x-236"),('Emmet Cohen, piano de jazz, el jueves 25', 'x-73'),("L'Elisir d'amore en la Bastilla desde el 23 de marzo","6-06"),("Paris Basketball–Olimpia Milano el martes 23","2-25"),("Marcel Duchamp en el Grand Palais","3-04")],
   rain=('En lugar de la brocante, la Alhambra: el Instituto del Mundo Árabe está enfrente.', '3-42'), free="4-08", study=("Johanna Calle, artista colombiana, en LE BAL","x-209")),
  dict(id="f07", notice="Ferré Gola canta en la Plenitude Arena, junto a casa, el sábado 27 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.", label="26–29 mar", name="Pascua", start="2027-03-26", end="2027-03-29", budget="desde unos 120 €; 210 € con Star Wars", title="Pascua: Versalles y Francia–España",
   slots=[
@@ -137,7 +137,7 @@ W = [
    ("2027-05-01","O bien, si la liga lo fija el sábado o el domingo","PSG–Angers en el Parc des Princes. Si cae el viernes, coincide con Ricky Gervais.",["1-43"]),
    ("2027-05-02","Domingo, mañana","Footgolf en Morangis, por fin: golf con balón de fútbol. Reserva. Queda al sur de París, cerca de Orly, y sin coche conviene un taxi desde la estación.",["x-12"]),
    ("2027-05-02","O bien, domingo 14:00","Prix Ganay en ParisLongchamp.",["2-67"])],
-  week=[('La Salida, ballet flamenco, el martes 4', 'x-63'),("U2 en el Stade de France el miércoles 5","6-45"),("John Legend en L'Olympia, 3 y 4 de mayo","6-x32"),("Kinky Boots, hasta el domingo 9","x-53"),("Champions: posibles semifinales del PSG","1-42")],
+  week=[('La Salida, ballet flamenco, el martes 4', 'x-63'),("U2 en el Stade de France el miércoles 5","6-45"),("John Legend en L'Olympia, 3 y 4 de mayo","6-x32"),("Kinky Boots, hasta el domingo 9","x-53"),("Champions: posibles semifinales del PSG","1-42"),("Euroliga: posible partido de Paris Basketball en casa, si se clasifica","x-237")],
   rain=('En lugar del footgolf o de Longchamp, circo clásico el domingo a las 15:00: Arbre, de los Bormann. Confirma antes la función.', 'x-170'), free="3-67", study=("Campos Elíseos sin coches el domingo","4-x05")),
  dict(id="f13", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el sábado 8, la noche en que vuelves del Loira. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="6–9 may", name="Ascensión", start="2027-05-06", end="2027-05-09", budget="unos 320–470 €: el Loira con trenes, una noche, entradas y comidas, más JeuXdi; U2 aparte, desde 84 € por persona", title="Puente: Loira y carreras; U2 si hay entradas",
   slots=[
