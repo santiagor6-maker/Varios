@@ -128,6 +128,7 @@ def line(d,m,t,us,fill):
     add(ws,[dt(d) if d else "",DAY[dt(d).weekday()] if d else "",m,t,"",price(us),ways(us),*evs3(us)],fill)
 for n,w in enumerate(P.W):
     head(f'{w["label"]} · {w.get("title") or w["name"]} · {BUD(w)}')
+    if w.get("notice"): line(None,"Aviso",w["notice"],[],"FFF4D6")
     vs=w.get("variants"); base="FFFFFF"
     for key,v in (vs or {"":w}).items():
         f={"a":"E3F1FB","b":"FFF4D6","":base}[key]
@@ -146,14 +147,14 @@ for n,w in enumerate(P.W):
         if a!=z: ws.cell(ws.max_row,1).value=f"{a.day} o {z.day} {MON[z.month-1]}" if re.search(r"(?<!, )\b\d{1,2} o (?:el |jueves )?\d",t) else (f"{a.day} {MON[a.month-1]} a " if a>=D.date.fromisoformat(w["start"]) else "hasta ")+f"{z.day} {MON[z.month-1]}"
 def cost(w,k):
     c=P.COST[w["id"]]; return c[k] if isinstance(c,dict) else c
-cal=ws; ws=sheet("Presupuesto",["Fin de semana","Plan","Mínimo, para dos","Mínimo con extras","Con butacas intermedias","Gasto real","Qué cubre"],[18,48,18,18,20,16,80])
+cal=ws; ws=sheet("Presupuesto",["Fin de semana","Plan","Mínimo, para dos","Con extras o tarifas altas","Precio medio probable","Gasto real","Qué cubre"],[18,48,18,18,20,16,80])
 def mid(w,k):
     c=P.MID.get(w["id"],0); return c[k] if isinstance(c,dict) else c
 eur=lambda t:[int(x.replace(".","")) for x in re.findall(r"[\d.]+",t)]
 for w in P.W:
     v=(w.get("variants") or {}).get("b",w); a,z=cost(w,"b"); add(ws,[w["label"],v["title"],a,z,a+mid(w,"b"),None,v.get("budget") or w.get("budget","")])
 n=ws.max_row
-add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan; la columna de butacas intermedias, el punto medio de los precios publicados. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
+add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan. La segunda cifra suma los extras y, en Holanda y el Loira, el tren y el hotel más caros. El precio medio usa el punto medio de los precios publicados, sin extras. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
 add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*eur(P.SNOW[0]["total"]),None,None,"Viaje, forfaits y estudio para dos; sin material ni comidas. Con el estudio a 1.608 €, unos 2.250–2.450 €."],"FFF4D6")
 d=[sum(cost(w,"a")[k]-cost(w,"b")[k] for w in P.W) for k in (0,1)]; d.append(d[0]+sum(mid(w,"a")-mid(w,"b") for w in P.W))
 add(ws,["Si eliges Andorra","Diferencia en los tres primeros fines de semana",*d,None,"La nieve del 14 al 21 cambia el plan de febrero."],"E3F1FB")
