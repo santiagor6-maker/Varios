@@ -118,7 +118,7 @@ def price(us):
 ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[17,7,24,56,20,42,32,40,40,40,40])
 def head(t,color=BLUE):
     ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=7)
-    c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
+    c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center",wrap_text=True); ws.row_dimensions[r].height=(24 if color==BLUE else 19)*(1+(len(t)>(140 if color==BLUE else 170)))
 def BUD(w): return ("Solo entradas, para dos: " if w['budget'].startswith('desde') else "Total estimado para dos: ")+w['budget'] if "budget" in w else "gasto según la semana de nieve"
 def ways(us):  # name the event when a slot offers more than one
     us=[u for u in us if ids[u]["category"]!="practico"]
@@ -155,7 +155,10 @@ for w in P.W:
 n=ws.max_row
 add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan; la columna de butacas intermedias, el punto medio de los precios publicados. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
 add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*eur(P.SNOW[0]["total"]),None,None,"Viaje, forfaits y estudio para dos; sin material ni comidas. Con el estudio a 1.608 €, unos 2.250–2.450 €."],"FFF4D6")
-add(ws,["Si eliges Andorra","Los fines de semana suman "+str(sum(cost(w,"a")[0] for w in P.W))+" a "+str(sum(cost(w,"a")[1] for w in P.W))+" €",*eur(P.SNOW[2]["total"]),None,None,"Coste de la semana de nieve en Andorra."],"E3F1FB")
+d=[sum(cost(w,"a")[k]-cost(w,"b")[k] for w in P.W) for k in (0,1)]; d.append(d[0]+sum(mid(w,"a")-mid(w,"b") for w in P.W))
+add(ws,["Si eliges Andorra","Diferencia en los tres primeros fines de semana",*d,None,"La nieve del 14 al 21 cambia el plan de febrero."],"E3F1FB")
+add(ws,["Total","16 fines de semana, con Andorra",*[f"={c}{n+1}+{c}{n+3}" for c in "CDE"],None,"Se recalcula si cambias los importes de marzo a mayo."],"E3F1FB",True)
+add(ws,["Nieve aparte","Andorra, 7 noches",*eur(P.SNOW[2]["total"]),None,None,"Viaje, forfaits y estudio para dos; sin material ni comidas."],"E3F1FB")
 for row in ws.iter_rows(min_row=2,min_col=3,max_col=6):
     for c in row: c.number_format='#,##0" €"'
 ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Te pierdes","Enlace"],[18,20,18,16,24,22,38,40,34])
