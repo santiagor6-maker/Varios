@@ -1,0 +1,652 @@
+{
+ "6-x02": {
+  "price": "40 a 73 €",
+  "price_url": "https://www.offi.fr/concerts/grande-salle-6005/avishai-cohen-3229973.html"
+ },
+ "x-101": {
+  "price": "19 a 25 €",
+  "price_url": "https://www.timeout.fr/paris/actualites/ouverture-premier-auditorium-francais-son-spatialise-villette-120926"
+ },
+ "6-x14": {
+  "price": "40 a 95 €",
+  "price_url": "https://75.agendaculturel.fr/concert/christophe-mae-tournee-1.html"
+ },
+ "x-134": {
+  "time": "20:00",
+  "why": "El cofundador de The Moldy Peaches, con Turner Cody & The Soldiers of Love de teloneros."
+ },
+ "x-132": {
+  "price": "30 a 75 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356890-rfm-party-80-celebrates-20-years-at-the-dome-de-paris-in-february-2027",
+  "time": "20:00"
+ },
+ "6-x36": {
+  "price": "62 a 95 €",
+  "price_url": "https://www.offi.fr/concerts/lolympia-2874/outlander-echoes-through-the-highlands-3214571.html",
+  "time": "20:00"
+ },
+ "x-131": {
+  "price": "39 a 59 €",
+  "price_url": "https://75.agendaculturel.fr/jeune-public/aldebert.html",
+  "time": "18:00",
+  "why": "Concierto familiar por los 18 años de «Enfantillages», su disco de canciones para niños."
+ },
+ "6-76": {
+  "price": "19 a 50 € (Queen vs ABBA); desde 19 € (Pink Floyd)",
+  "price_url": "https://www.jds.fr/paris/concerts/candlelight-queen-vs-abba-1129382_A",
+  "time": "19:00 (Pink Floyd, 20 feb); 21:00 (Queen vs ABBA, 26 feb)"
+ },
+ "6-x30": {
+  "price": "63 a 162 €",
+  "price_url": "https://75.agendaculturel.fr/concert/james-blunt.html",
+  "time": "19:00"
+ },
+ "x-130": {
+  "price": "42,20 a 60,90 €",
+  "price_url": "https://www.jds.fr/artistes/john-summit-30398_N",
+  "time": "20:00",
+  "why": "Un contable de Chicago convertido en estrella del house, con su mayor gira europea."
+ },
+ "6-70": {
+  "price": "25 € (reducida 15 €)",
+  "price_url": "https://www.offi.fr/concerts/cathedrale-notre-dame-2852/thibault-fajoles-3316452.html"
+ },
+ "x-128": {
+  "price": "Desde 51 €",
+  "price_url": "https://75.agendaculturel.fr/concert/kenshi-yonezu-2026-2027-world-tour-ghost.html",
+  "why": "Gran figura del pop japonés, en la única fecha francesa de su gira mundial GHOST."
+ },
+ "6-34": {
+  "price": "78,50 a 209,40 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/344281-enhypen-at-paris-la-defense-arena-ticket-prices-and-when-ticket-sales-open",
+  "sold": true
+ },
+ "x-133": {
+  "price": "Desde 28 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357352-julia-jacklin-to-perform-at-cabaret-sauvage-in-paris-in-february-2027",
+  "time": "19:30",
+  "why": "Indie folk australiano: presenta «The Gem», su cuarto disco, en una carpa de La Villette."
+ },
+ "x-129": {
+  "why": "Dúo británico de rock a bajo y batería que presenta su quinto disco, «Dead Company»."
+ },
+ "6-71": {
+  "price": "15 a 40 €",
+  "price_url": "https://www.offi.fr/concerts/cathedrale-notre-dame-2852/bach-et-mendelssohn-le-romantisme-a-lecole-du-baroque-3316453.html"
+ },
+ "x-153": {
+  "price": "29 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/362158-haiden-henderson-in-concert-at-trabendo-in-paris-in-march-2027",
+  "time": "20:00",
+  "why": "Pop californiano de guitarras distorsionadas, con su primer álbum de estudio, «bleach»."
+ },
+ "x-112": {
+  "price": "38,50 a 66 €",
+  "price_url": "https://stephanelarue.com/pomme-annonce-sa-tournee-2027-la-billetterie-ouvre-ce-vendredi-a-10-h/",
+  "time": "20:00",
+  "sold": true
+ },
+ "x-72": {
+  "time": "19:30"
+ },
+ "x-155": {
+  "price": "25,30 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356966-bodega-in-concert-at-la-maroquinerie-in-paris-with-all-inside-aquarium",
+  "time": "19:30",
+  "why": "Art rock y post-punk de Nueva York en una sala de unas 500 personas."
+ },
+ "x-117": {
+  "price": "45 a 88 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/338785-abbat-gold-tribute-concert-at-salle-pleyel-paris-2027",
+  "time": "20:00",
+  "why": "Espectáculo de homenaje que repasa en directo los grandes éxitos de ABBA."
+ },
+ "x-116": {
+  "price": "39 a 43 €",
+  "price_url": "https://songkick.com/concerts/43113997-assassin-at-la-cigale",
+  "time": "19:00",
+  "why": "Vuelve a los escenarios un grupo pionero del rap francés, fundado en 1985."
+ },
+ "x-105": {
+  "price": "44 a 65 €",
+  "price_url": "https://75.agendaculturel.fr/concert/carpenter-brut-the-end-complete-tour-2026.html",
+  "time": "20:00",
+  "why": "Electrónica, metal y estética ochentera; esta fecha se añadió tras agotar el Olympia en 2026."
+ },
+ "x-67": {
+  "price": "Desde 48 €",
+  "price_url": "https://75.agendaculturel.fr/concert/jorge-vercillo.html"
+ },
+ "x-113": {
+  "price": "57,50 a 68,50 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/359198-mastodon-to-perform-at-the-olympia-in-paris-in-march-2027",
+  "why": "El grupo de sludge metal de Atlanta arranca en París su gira europea, con Monolord."
+ },
+ "x-154": {
+  "price": "34,50 a 44 € (sin gastos de gestión)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356896-lea-doffey-in-concert-at-the-trianon-in-paris-in-march-2027",
+  "time": "20:00",
+  "why": "Finalista de Star Academy, presenta en directo su primer disco, «Carriça»."
+ },
+ "x-114": {
+  "price": "Desde 79,50 €",
+  "price_url": "https://75.agendaculturel.fr/concert/anthrax-kerry-king-cursum-perficio-tour-2027.html",
+  "why": "Tres nombres del thrash metal en una noche, con Kerry King, guitarrista de Slayer."
+ },
+ "x-107": {
+  "price": "44,90 €",
+  "price_url": "https://www.spectable.com/zenith-de-paris-la-villette/programmation-193249.html",
+  "time": "20:00",
+  "why": "Hyperpop francés entre rock, emo y techno, en su primer Zénith tras llenar el Olympia."
+ },
+ "6-x05": {
+  "price": "13 a 178 €",
+  "price_url": "https://www.offi.fr/concerts/grande-salle-6005/boston-symphony-orchestra-andris-nelsons-et-lang-lang-1-3230052.html"
+ },
+ "x-108": {
+  "price": "39,60 a 55 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356886-rise-of-the-northstar-at-the-zenith-de-paris-in-2027-with-malevolence-and-ten56",
+  "time": "20:00",
+  "why": "Metal y hardcore francés, con Malevolence y ten56. como teloneros."
+ },
+ "x-110": {
+  "price": "50 a 80 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/341140-yuston-xiii-to-perform-live-at-the-accor-arena-in-paris-this-march-2027",
+  "time": "19:30",
+  "sold": true,
+  "why": "Primer Accor Arena de este rapero francés, que aprendió a producir solo en su cuarto."
+ },
+ "6-x33": {
+  "price": "51 a 60 €",
+  "price_url": "https://75.agendaculturel.fr/concert/the-warning.html",
+  "time": "20:00"
+ },
+ "6-x28": {
+  "price": "34,50 a 51 €",
+  "price_url": "https://www.parisbouge.com/events/102210",
+  "time": "20:00"
+ },
+ "x-109": {
+  "price": "45 a 70 €",
+  "price_url": "https://75.agendaculturel.fr/concert/keblack.html",
+  "time": "20:00",
+  "why": "Primer Bercy en solitario del rapero francocongoleño de «Laisse-moi» y «Melrose Place»."
+ },
+ "x-111": {
+  "price": "56,50 a 111,50 €",
+  "price_url": "https://75.agendaculturel.fr/concert/elgrandetoto-salgoat-world-tour.html",
+  "time": "20:00",
+  "why": "Primer artista marroquí en encabezar Bercy, con más de mil millones de escuchas."
+ },
+ "x-106": {
+  "price": "46 a 62 €",
+  "price_url": "https://75.agendaculturel.fr/concert/french-79.html",
+  "time": "20:00",
+  "why": "Electrónica melódica de Marsella, heredera del French touch, en su salto al Zénith."
+ },
+ "x-74": {
+  "price": "31,90 €",
+  "price_url": "https://75.agendaculturel.fr/concert/raul-midon-solo.html"
+ },
+ "x-152": {
+  "price": "51 a 75,20 €",
+  "price_url": "https://www.offi.fr/concerts/adidas-arena-7416/tash-sultana-3189752.html"
+ },
+ "6-18": {
+  "price": "13 a 118 €",
+  "price_url": "https://www.offi.fr/concerts/grande-salle-6005/orchestre-de-paris-et-klaus-makela-3230067.html",
+  "sold": true
+ },
+ "x-157": {
+  "price": "Desde 25 €",
+  "price_url": "https://www.songkick.com/concerts/43231377-il-est-vilaine-at-la-machine-du-moulin-rouge",
+  "time": "20:00",
+  "why": "Dúo parisino que mezcla techno, rock y synth-pop con guitarra, voz y máquinas en directo."
+ },
+ "6-x11": {
+  "price": "50 a 110 €",
+  "price_url": "https://stephanelarue.com/star-academy-la-tournee-2027-demarre-a-douai-le-6-mars-les-dates-et-les-billets/"
+ },
+ "x-119": {
+  "price": "62 a 78,50 €",
+  "price_url": "https://www.infoconcert.com/concerts/concert-trivium-in-flames-paris-1950575",
+  "why": "Doble cartel de metal, con Paleface Swiss y VOLA como teloneros."
+ },
+ "x-118": {
+  "price": "45 a 85 €",
+  "price_url": "https://75.agendaculturel.fr/concert/vianney.html",
+  "time": "20:00"
+ },
+ "6-x23": {
+  "price": "60 a 150 €",
+  "price_url": "https://www.stadefrance.com/fr/billetterie/niska",
+  "sold": true
+ },
+ "x-156": {
+  "price": "29,70 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356996-charlotte-sands-in-concert-at-la-maroquinerie-in-paris-as-part-of-her-satellite-tour",
+  "time": "19:00",
+  "why": "Pop-rock estadounidense: presenta «Satellite», su segundo disco, en una sala pequeña."
+ },
+ "x-120": {
+  "price": "Desde 45 €",
+  "price_url": "https://75.agendaculturel.fr/concert/damien-rice-o-25th-anniversary-tour.html"
+ },
+ "x-150": {
+  "price": "Desde 47 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/349643-ministry-to-perform-at-the-bataclan-in-paris-in-april-2027-for-its-farewell-tour",
+  "time": "19:00",
+  "why": "Adiós a Europa de los pioneros del metal industrial, con Die Krupps como invitados."
+ },
+ "6-72": {
+  "price": "25 € (reducida 15 €)",
+  "price_url": "https://www.offi.fr/concerts/cathedrale-notre-dame-2852/samuel-liegeon-3316456.html"
+ },
+ "x-123": {
+  "price": "63 a 107 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357018-thomas-bergersen-at-la-seine-musicale-in-april-2027-for-his-first-solo-tour",
+  "time": "20:00"
+ },
+ "x-121": {
+  "why": "Primer Bercy en solitario del rapero de la Goutte d'Or, tras llenar el Zénith en 2024."
+ },
+ "x-124": {
+  "price": "33 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/356859-duo-jatekok-at-la-cigale-rammstein-on-the-beach-in-april-2027",
+  "time": "20:00",
+  "why": "Dos pianos cruzan el metal de Rammstein con la música minimalista."
+ },
+ "x-151": {
+  "price": "43,80 €",
+  "price_url": "https://75.agendaculturel.fr/concert/deryck-whibley.html",
+  "why": "Primera gira en solitario del cantante de Sum 41, con sus grandes éxitos reinventados."
+ },
+ "6-21": {
+  "price": "47 a 93 €",
+  "price_url": "https://www.offi.fr/concerts/grande-salle-6005/cine-concert-interstellar-3234909.html",
+  "sold": true
+ },
+ "6-36": {
+  "price": "73 a 161 €",
+  "price_url": "https://www.letribunaldunet.fr/musique/olivia-rodrigo-concert-paris-prix-billets-fans-colere.html"
+ },
+ "x-122": {
+  "time": "20:00",
+  "why": "El rapero argelino TIF llega a Bercy por primera vez y añadió otra noche por la demanda."
+ },
+ "6-x27": {
+  "price": "Desde 44,30 €",
+  "price_url": "https://75.agendaculturel.fr/concert/the-cat-empire.html"
+ },
+ "x-75": {
+  "price": "37,40 €",
+  "price_url": "https://75.agendaculturel.fr/concert/victor-wooten-the-wooten-brothers.html"
+ },
+ "x-78": {
+  "price": "59 a 129 €",
+  "price_url": "https://75.agendaculturel.fr/concert/craig-david-born-to-do-it-25th-anniversary-tour.html",
+  "time": "20:00",
+  "why": "Celebra los 25 años de «Born to Do It», en su única fecha francesa de la gira."
+ },
+ "x-09": {
+  "time": "19:00"
+ },
+ "x-126": {
+  "price": "52 a 82 €",
+  "price_url": "https://www.songkick.com/concerts/43131727-hubertfelix-thiefaine-at-zenith-paris-la-villette",
+  "time": "20:00",
+  "why": "Gira de despedida de un poeta del rock francés con medio siglo de carrera."
+ },
+ "6-49": {
+  "price": "54,30 a 73 €",
+  "price_url": "https://www.jds.fr/artistes/weezer-19133_N"
+ },
+ "x-125": {
+  "price": "56,50 a 95 €",
+  "price_url": "https://www.jds.fr/artistes/greta-van-fleet-5213_N"
+ },
+ "x-79": {
+  "price": "59,20 a 79 €",
+  "price_url": "https://www.jds.fr/artistes/steel-pulse-18433_N"
+ },
+ "x-127": {
+  "price": "49,90 a 74,90 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/340561-suzane-in-concert-at-paris-bercy-in-may-2027-and-march-2028",
+  "time": "20:00",
+  "sold": true,
+  "why": "Primer Bercy de la cantante de electropop y chanson, con letras muy comprometidas."
+ },
+ "3-43": {
+  "price": "19,50 € en 2026 (reducida 17,50 €)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/352966-jules-verne-the-writer-s-fantastical-worlds-come-to-life-at-the-atelier-des-lumieres"
+ },
+ "7-16": {
+  "price": "Corsos: tribuna 30 €, de pie 16 €",
+  "price_url": "https://pixidia.com/fete-du-citron-menton-2027/"
+ },
+ "x-143": {
+  "price": "40 a 62 €",
+  "price_url": "https://www.offi.fr/theatre/comedie-francaise-salle-richelieu-1912/lavare-90707.html"
+ },
+ "x-146": {
+  "price": "8 a 30 €",
+  "price_url": "https://75.agendaculturel.fr/theatre/la-fournaise.html",
+  "why": "Tragedia inspirada en Otelo sobre el racismo y los prejuicios, en una sala de 130 butacas; en francés."
+ },
+ "x-165": {
+  "price": "Gratis",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/361441-seeing-the-unpredictable-glass-sculptor-stine-bidstrup-exhibits-her-creations-at-the-maison-du-danemark",
+  "time": "Mar a dom 12:00-18:00"
+ },
+ "x-144": {
+  "price": "40 a 62 €",
+  "price_url": "https://www.offi.fr/theatre/comedie-francaise-salle-richelieu-1912/lecole-de-danse-101769.html",
+  "time": "14:00 o 20:30, según el día"
+ },
+ "x-54": {
+  "price": "Desde 20 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/343915-singin-in-the-rain-extended-at-the-lido-through-march-28-2027",
+  "time": "15:00 o 20:00, según el día"
+ },
+ "x-164": {
+  "price": "15 € (reducida 12 €), tarifa del museo en 2026",
+  "price_url": "https://www.paris.fr/evenements/les-grands-ages-107533",
+  "time": "11:00-19:00; martes cerrado"
+ },
+ "x-11": {
+  "price": "25 €",
+  "price_url": "https://shotgun.live/fr/events/abu-dhabi-watch-party-paddock-birthday-karting-gp"
+ },
+ "x-16": {
+  "price": "80 € por equipo de 2 a 6 personas",
+  "price_url": "https://www.familinparis.fr/escape-game-exterieur-butte-aux-cailles"
+ },
+ "6-82": {
+  "price": "20 a 160 €",
+  "price_url": "https://75.agendaculturel.fr/theatre/le-roi-lion-saison-6.html",
+  "time": "15:00 o 20:00, según el día"
+ },
+ "2-70": {
+  "price": "5 € (domingos y festivos, 8 €)",
+  "price_url": "https://www.france-galop.com/en/hippodromeauteuil"
+ },
+ "6-29": {
+  "price": "33 a 209 €",
+  "price_url": "https://75.agendaculturel.fr/concert/rinaldo.html",
+  "time": "19:30; domingo 28, 17:00"
+ },
+ "x-145": {
+  "price": "8 a 39 €",
+  "price_url": "https://75.agendaculturel.fr/theatre/berlin-mon-garcon.html",
+  "time": "15:00, 19:00 o 20:30, según el día",
+  "why": "Texto de Marie NDiaye en el Vieux-Colombier, una sala de 300 butacas; en francés."
+ },
+ "3-30": {
+  "price": "11 € en 2026 (exposición anterior)",
+  "price_url": "https://www.paris.fr/evenements/robert-capa-photographe-de-guerre-106878",
+  "time": "Mar a dom 10:00-18:00"
+ },
+ "x-46": {
+  "price": "120 € el pase completo anticipado; dúo 220 €",
+  "price_url": "https://www.helloasso.com/associations/salsa4every1-france/evenements/paris-salsa-atelier-festival"
+ },
+ "x-57": {
+  "price": "15 a 35 € en 2026",
+  "price_url": "https://www.festivalenfrance.com/festival/jazz-a-toute-heure"
+ },
+ "x-103": {
+  "time": "20:30"
+ },
+ "2-17": {
+  "price": "Gratis",
+  "price_url": "https://www.infosyvelines.fr/articles/verneuil-sur-seine-paris-nice-2027-yvelines-village"
+ },
+ "3-26": {
+  "price": "15 €",
+  "price_url": "https://www.paris.fr/evenements/plier-deplier-cacher-celebrer-l-art-du-paravent-japonais-128742",
+  "time": "10:00-18:00; martes cerrado"
+ },
+ "2-10": {
+  "price": "5 km 9-11 €, 10 km 29-42 €, 21 km 44-57 € en 2026",
+  "price_url": "https://lagrandecourse.fr/wp-content/files/2026/01/la-grande-course-du-grand-paris-uncategorized-CGV_LGC26.docx.pdf"
+ },
+ "x-69": {
+  "price": "Pase completo desde 80 €",
+  "price_url": "https://www.salsavida.com/event/france/paris/paris-afro-latin-congress/"
+ },
+ "6-66": {
+  "price": "8 € por sesión (reducida 6 €)",
+  "price_url": "https://parisjetaime.com/evenement/cinema-du-reel-e119"
+ },
+ "x-84": {
+  "price": "16 € en 2026",
+  "price_url": "https://www.offi.fr/expositions-musees/musee-de-montmartre-2822.html",
+  "time": "Todos los días 10:00-19:00"
+ },
+ "x-147": {
+  "price": "42 €",
+  "price_url": "https://www.offi.fr/theatre/odeon-theatre-de-leurope-2866/vampires-mountain-106702.html",
+  "time": "20:00; domingos 15:00",
+  "why": "Siete vampiros salen de un ataúd en un mundo sin humanos; multilingüe, con subtítulos en francés."
+ },
+ "x-135": {
+  "price": "29 € (reducida 21 €)",
+  "price_url": "https://www.paris.fr/evenements/mentalisme-esprit-critique-126199",
+  "time": "19:00",
+  "why": "Benoît Loizeau juega con telepatía y videncia para poner a prueba lo que creemos."
+ },
+ "2-14": {
+  "price": "8,50 a 33 €",
+  "price_url": "https://parisjetaime.com/evenement/soli-run-paris-e805"
+ },
+ "2-x09": {
+  "price": "36 €",
+  "price_url": "https://fr.milesrepublic.com/event/semi-marathon-boucle-de-seine-18245",
+  "time": "9:00"
+ },
+ "x-160": {
+  "price": "20 a 59 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/325382-samuel-bambi-s-machine-at-the-folies-bergere-in-march-2027",
+  "why": "Monólogo de humor que llega al Folies Bergère tras agotar La Cigale en noviembre."
+ },
+ "3-15": {
+  "price": "18 € (reducida 14 €)",
+  "price_url": "https://madparis.fr/Opening-hours",
+  "time": "Mar a dom 11:00-18:00"
+ },
+ "5-x02": {
+  "price": "Gratis",
+  "price_url": "https://www.paris.fr/evenements/solid-art-6e-edition-parisienne-du-salon-d-art-solidaire-au-carreau-du-temple-116353"
+ },
+ "3-14": {
+  "price": "17 € en 2026 (exposición anterior)",
+  "price_url": "https://www.paris.fr/evenements/kerry-james-marshall-the-histories-117747",
+  "time": "Mar a dom 10:00-18:00; jueves hasta 21:30"
+ },
+ "3-13": {
+  "price": "17 € en 2026 (exposición anterior)",
+  "price_url": "https://www.paris.fr/evenements/kerry-james-marshall-the-histories-117747",
+  "time": "Mar a dom 10:00-18:00; jueves hasta 21:30"
+ },
+ "5-23": {
+  "price": "3 €; gratis para menores de 12 años",
+  "price_url": "https://vide-greniers.org/evenement/1038266"
+ },
+ "7-10": {
+  "price": "71 € adulto con un niño gratis (lunes a viernes, del 5 de abril al 5 de mayo)",
+  "price_url": "https://www.fnacspectacles.com/artist/parc-asterix/parc-asterix-offre-enfant-gratuit-4316662/"
+ },
+ "7-44": {
+  "price": "48 € con 72 h de antelación; 60 € en taquilla",
+  "price_url": "https://www.puydufou.com/france/fr/combien-coute-une-entree-au-puy-du-fou"
+ },
+ "x-70": {
+  "price": "7 a 12 € en 2026",
+  "price_url": "https://www.festivalenfrance.com/festival/festival-clap-cinema-latino-americain-de-paris"
+ },
+ "x-82": {
+  "price": "17 a 35 €",
+  "price_url": "https://www.parisbouge.com/events/323755",
+  "time": "Mié y vie 20:00; jue 19:00; sáb 18:00"
+ },
+ "3-x02": {
+  "price": "14 € (tarifa de la exposición actual)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/345864-belmondo-the-magnificent-the-cinematheque-honors-the-icon-of-french-cinema"
+ },
+ "3-51": {
+  "price": "12 € (tarifa de la exposición actual)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/348559-the-artist-s-fabric-at-the-bourdelle-museum-what-hides-in-the-wardrobes-of-the-world-s-leading-designers",
+  "time": "Mar-dom 10:00-18:00"
+ },
+ "7-23": {
+  "price": "Gratis; algunos eventos especiales son de pago",
+  "price_url": "https://www.visiterlyon.com/sortir/les-grands-evenements/quais-du-polar"
+ },
+ "3-x03": {
+  "price": "12 € (tarifa actual del museo)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/219453-la-monnaie-de-paris-an-unusual-cultural-and-historical-institution-in-paris",
+  "time": "Mar-dom 11:00-18:00; mié hasta las 21:00"
+ },
+ "2-x08": {
+  "price": "3 € anticipada, 5 € en taquilla (tarifa web, sin confirmar para 2027)",
+  "price_url": "https://www.france-galop.com/en/hippodromesaintcloud"
+ },
+ "6-56": {
+  "price": "20 a 30 € por fiesta; pase completo 170 €",
+  "price_url": "https://www.salsavida.com/event/france/paris/paris-international-salsa-congress-pisc/"
+ },
+ "5-31": {
+  "price": "16 €",
+  "price_url": "https://parisjetaime.com/evenement/salon-du-dessin-e112"
+ },
+ "5-x03": {
+  "price": "10 €",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/322706-paris-print-fair-2027-the-art-fair-devoted-to-prints-at-the-refectory-of-the-couvent-des-cordeliers",
+  "time": "Jue-sáb 11:00-20:00; dom 11:00-18:00 (horario de 2026)"
+ },
+ "x-86": {
+  "price": "10 € en 2026",
+  "price_url": "https://www.festistanbul.com/categorie-produit/paris-q126/adulte/",
+  "time": "Vie-sáb 10:00-21:00; dom 10:00-20:00"
+ },
+ "2-66": {
+  "price": "4 € anticipada, 8 € en taquilla (tarifa web, sin confirmar para 2027)",
+  "price_url": "https://www.france-galop.com/en/hippodromelongchamp"
+ },
+ "2-67": {
+  "price": "4 € anticipada, 8 € en taquilla (tarifa web, sin confirmar para 2027)",
+  "price_url": "https://www.france-galop.com/en/hippodromelongchamp"
+ },
+ "2-68": {
+  "price": "Gratis con invitación descargable (por confirmar para 2027)",
+  "price_url": "https://billetterie.france-galop.com/evenement/emirates-poules-dessai/"
+ },
+ "2-69": {
+  "price": "Desde 5 € en 2026",
+  "price_url": "https://www.jds.fr/paris/sports/matchs/grand-steeple-chase-de-paris-1431794_A"
+ },
+ "5-34": {
+  "price": "6 € anticipada y 10 € en taquilla en 2026",
+  "price_url": "https://pixidia.com/festival-du-livre-de-paris-2026-grand-palais/"
+ },
+ "x-35": {
+  "price": "Pase completo: 150 € en 2026",
+  "price_url": "https://goandance.com/en/event/9078/paris-sm-dance-life-festival-2026"
+ },
+ "4-17": {
+  "price": "15 €",
+  "price_url": "https://www.chateaudesaintjeandebeauregard.com/2023/01/30/artisania-2-2/",
+  "time": "10:00-18:00"
+ },
+ "3-18": {
+  "price": "14 € (tarifa de la exposición actual)",
+  "price_url": "https://parisjetaime.com/evenement/exposition-un-vestiaire-a-soi-feminites-dissidentes-au-19e-siecle-e2471",
+  "time": "Mar-dom 10:00-18:00; vie hasta las 21:00"
+ },
+ "4-x07": {
+  "price": "Desde 25 €",
+  "price_url": "https://www.sortiraparis.com/en/where-to-eat-in-paris/food-events/articles/185313-viva-agave-2027-the-mexican-spirits-festival-in-paris"
+ },
+ "7-48": {
+  "price": "66 CHF ida y vuelta a Planalp; 98 CHF hasta la cima",
+  "price_url": "https://brienz-rothorn-bahn.ch/en/fahrplan-preise/"
+ },
+ "7-33": {
+  "price": "Desde 160 € los tres días (entrada general)",
+  "price_url": "https://tickets.motogp.com/en/21051-france/"
+ },
+ "5-44": {
+  "price": "15 a 20 € en 2026",
+  "price_url": "https://www.sortiraparis.com/en/what-to-do-in-paris/shows-and-fairs/articles/61279-fantasy-fair-and-japan-party-2026-a-3-day-celebration-of-japanese-fantasy-and-pop-culture-at-the-floral-park",
+  "time": "10:00-18:00 (horario habitual)"
+ },
+ "7-32": {
+  "price": "Desde 18 € en 2025",
+  "price_url": "https://internationaux-strasbourg.fr/wp-content/uploads/2025/02/Grilles-tarifaires-2025_compressed.pdf",
+  "time": "Desde las 11:00; vie y sáb final 12:30 (horario habitual)"
+ },
+ "x-36": {
+  "price": "Pase completo anticipado: 75 €",
+  "price_url": "https://www.goandance.com/en/event/9697/paris-sensual-festival-2027-7th-edition-your-ultimate-bachata-experience"
+ },
+ "7-03": {
+  "price": "23 € en 2026",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/51952-grand-siecle-rendezvous-2026-a-day-in-costume-with-fireworks-at-the-chateau-de-vaux-le-vicomte"
+ },
+ "7-07": {
+  "price": "14 € el día en taquilla, 11 € anticipada, en 2026",
+  "price_url": "https://www.chateau-fort-sedan.fr/evenements/festival-medieval-mai-2026/",
+  "time": "Sáb 10:00-0:00; dom 10:00-19:00 (horario de 2026)"
+ },
+ "x-92": {
+  "price": "40 a 80 € en 2026",
+  "price_url": "https://www.festivalenfrance.com/festival/jacques-fromage-festival/2026"
+ },
+ "x-38": {
+  "price": "6 € en 2026",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/49957-circulation-2026-date-and-program-of-the-european-young-photography-festival-at-le-centquatre"
+ },
+ "4-x13": {
+  "price": "540 a 870 €",
+  "price_url": "https://www.chateauversailles-spectacles.fr/en/evenement/marie-antoinette-at-trianon-2027/",
+  "time": "19:00-0:00"
+ },
+ "3-41": {
+  "price": "15 € (tarifa de la exposición actual)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/349031-louise-bourgeois-exhibition-at-the-bnf-drawings-etchings-and-nerves-laid-bare"
+ },
+ "2-71": {
+  "price": "3 € (tarifa habitual, salvo eventos)",
+  "price_url": "https://www.vincennes-hippodrome.com/fr/infos-pratiques/"
+ },
+ "7-11": {
+  "price": "Unos 79 a 99 € o más, según el día (precio orientativo)",
+  "price_url": "https://www.sortiraparis.com/en/what-to-do-in-paris/disneyland-paris/articles/362031-disneyland-paris-when-to-visit-in-may-2027-to-avoid-the-crowds-and-make-the-most-of-the-long-weekends"
+ },
+ "x-81": {
+  "price": "5 a 17 €",
+  "price_url": "https://www.theatredelaville-paris.com/en/spectacles/saison-26-27/danse/fouad-boussouf-degup",
+  "time": "19:00 entre semana; sáb 24 a las 17:00; mié 28 a las 15:00"
+ },
+ "x-149": {
+  "price": "4 € en 2025",
+  "price_url": "https://newimages-hub.com/en/newimages-festival/programmation-artistique-2025/"
+ },
+ "x-68": {
+  "price": "16 €",
+  "price_url": "https://salsaparisnight.com/agenda"
+ },
+ "x-91": {
+  "price": "32 € el día, en preventa",
+  "price_url": "https://www.paris.fr/evenements/jour-1-supersonic-block-party-129616",
+  "time": "Pulseras desde las 14:00; puertas a las 16:00"
+ },
+ "x-80": {
+  "price": "28 €; 10 € para menores de 28 años",
+  "price_url": "https://www.lavillette.com/manifestations/cie-1420-26-27/"
+ },
+ "5-49": {
+  "price": "5 € el día, 8 € el fin de semana, en 2026",
+  "price_url": "https://geekupfestival.fr/billetterie/"
+ }
+}

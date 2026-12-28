@@ -158,6 +158,8 @@ EXTRA=[
  ev("x-22","Tren a Chaumont-sur-Loire","practico",*ALL,"B",["https://www.sncf-connect.com/en-en/train/timetables/paris/onzain","https://www.ter.sncf.com/centre-val-de-loire/decouvrir/pack-remi-3-en-1/domaine-chaumont"],venue="Paris-Austerlitz – Onzain",area="Valle del Loira",dates_note="Entre 1 h 33 y 2 h 10 según el tren (horarios de 2026). La estación está a unos 20 minutos a pie del castillo.",price="Entrada al dominio: 21 € en 2026, 17 € con el pack de tren",why="Llegas sin coche a jardines y castillo.",priority=2),
  ev("x-23","Castillo Real de Amboise","escapada",*ALL,"B",["https://www.chateau-amboise.com/en/","https://chateau-amboise.com/en/tarifs"],venue="Château royal d'Amboise",area="Amboise, valle del Loira",dates_note="Abre todos los días salvo el 1 de enero y el 25 de diciembre.",price="17,30 € (tarifa de 2026)",why="Terraza sobre el Loira y la tumba de Leonardo da Vinci.",priority=2),
 ]
+import json,pathlib
+RESEARCH=json.loads((pathlib.Path(__file__).parent/"prices.json").read_text())  # prices, times and descriptions with their own source
 PRICE={
  "1-08":"No encontrado; los 35 € que muestra la web del estadio son del aparcamiento",
  "6-78":"22 a 72 €, según la agenda consultada",
@@ -175,7 +177,25 @@ PRICE={
  "2-04":"Sin publicar. Opening Week 2026: desde unos 15–29 € según la fuente",
  "3-19":"No encontrado para esta muestra",
 }
-PATCH={"6-x13":dict(why="Metal y techno en clave de fiesta: directo muy teatral."),
+PATCH={"x-80":dict(time="Vie 20:00; sáb 15:00 y 19:00; dom 16:00"),
+"x-91":dict(end="2027-05-08",dates_note="Del jueves 6 al sábado 8 de mayo; se compra pulsera por día."),
+"x-81":dict(venue="Théâtre de la Ville - Sarah Bernhardt, La Coupole",dates_note="No hay función todos los días, y el 22, 23, 27 y 29 de abril figuran pases escolares: mira el calendario."),
+"5-31":dict(time="Mié 12:00-20:00; jue 12:00-22:00; vie-dom 11:00-20:00; lun 12:00-18:00",dates_note="Miércoles 7 a lunes 12 de abril."),
+"3-18":dict(dates_note="Paris Musées confirma la apertura el 24 de abril."),
+"x-144":dict(dates_note="En alternancia con otras obras. La temporada la anuncia hasta el 22 de marzo, pero dos agendas solo muestran funciones hasta el 28 de febrero: ve en febrero."),
+"x-143":dict(dates_note="En cartel desde el 30 de noviembre, en alternancia con otras obras. El final varía: 27 de febrero o 9 de marzo, según la fuente."),
+"6-82":dict(dates_note="En cartel toda la primavera según dos fuentes, al menos hasta el 27 de junio; una web turística aún indica el 31 de enero. Mira la fecha concreta al comprar."),
+"6-66":dict(dates_note="Del vie 19 al sáb 27 mar según el reglamento del festival; la oficina de turismo indica del 21 al 28. La selección se anuncia a mediados de febrero."),
+"x-69":dict(venue="Paris Marriott Charles de Gaulle Airport",area="Roissy-en-France (95)",dates_note="En un hotel junto al aeropuerto, no en París centro."),
+"x-169":dict(venue="Cabaret Sauvage",area="París 19",why="Música electrónica bajo carpa y al aire libre en La Villette; quinta edición.",dates_note="Prevista para mayo, sin días anunciados; la de 2026 fue del 29 al 31 de mayo."),
+"x-136":dict(why="Revista masculina australiana nacida en Las Vegas; solo para mayores de 18 años.",src=["https://www.sortiraparis.com/en/what-to-see-in-paris/shows/guides/135376-shows-and-plays-to-see-in-february-2026-in-paris","https://75.agendaculturel.fr/theatre/thunder-from-down-under.html","https://www.jds.fr/artistes/thunder-from-down-under-33089_N"]),
+"x-115":dict(price="45 a 70 €",why="Pop francés: presenta «De justesse», su sexto disco, autoproducido.",src=["https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/guides/204163-paris-concerts-in-march-2027-the-ones-you-can-t-miss","https://75.agendaculturel.fr/concert/joyce-jonathan-1.html","https://www.offi.fr/artiste/joyce-jonathan-81138.html"]),
+"x-152":dict(venue="Adidas Arena",dates_note="Lunes 29 de marzo; fecha aplazada desde 2026."),
+"x-51":dict(dates_note="Cartel y fecha en una sola agenda; el festival va del 8 al 20 de marzo. Confirma antes de comprar."),
+"x-77":dict(dates_note="La fecha del jueves 13 aparece en una sola agenda, y la segunda noche del 14, solo en una página antigua. Confirma antes de comprar."),
+"x-151":dict(dates_note="Martes 20 de abril; otra agenda alarga la fecha hasta el 23."),
+"x-118":dict(dates_note="Del 8 al 10 de abril. Una web da las tres noches por agotadas; otra aún mostraba precios."),
+"x-160":dict(price="20 a 59 €",src=["https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/325382-samuel-bambi-s-machine-at-the-folies-bergere-in-march-2027"]),"6-x13":dict(why="Metal y techno en clave de fiesta: directo muy teatral."),
  "3-37":dict(time="Mar 11:00-22:00; mié-dom 11:00-20:00",why="Excusa para ver el nuevo edificio de Jean Nouvel, con suelos móviles; abre hasta tarde los martes."),
  "3-04":dict(time="Mar-dom 10:00-19:30; vie hasta 22:00"),
  "7-11":dict(dates_note="Empieza el lunes 12 de abril; fin sin anunciar. Una previsión de afluencia de terceros marca el 11 de mayo entre los días tranquilos."),
@@ -268,7 +288,7 @@ WAYID={'x-170': 'unos 45 min, tranvía T2 y T3a',
  'x-145': 'unos 30 min, metro 1 y 4',
  'x-147': 'unos 30 min, RER A y metro 4'}
 PAINT={"3-11","3-24","3-58","3-20","3-01","3-34","3-19","3-06","x-84","3-07","3-04","3-14","3-13","3-08","3-25","3-51","x-85","3-x01","3-21","3-05","4-x12","7-02","3-09","5-25","x-137"}
-CONFIRM={"6-55","3-74","x-170","x-59","2-54","5-32"}  # one organiser listing only; show a visible reminder
+CONFIRM={"6-55","3-74","x-170","x-59","2-54","5-32","x-51","x-77","x-09"}  # one organiser listing only; show a visible reminder
 RERA="Entre el 28 de febrero y el 24 de marzo no hay RER A entre Étoile y Nation desde las 23:00, de domingo a miércoles: vuelve en metro 1."
 def rer_a(e):
     if "RER A" not in e.get("way","") or e["category"] not in ("musica","escena","deporte"): return
@@ -290,6 +310,12 @@ def enrich(e):
     if e.get("why"): e["why"]=e["why"].replace("solo si les atrae","solo si te atrae")
     s=" ".join(str(e.get(k) or "") for k in ("title","venue")).lower(); t=(s+" "+str(e.get("why") or "")).lower()
     if e["id"] in PRICE and not e.get("price"): e["price"]=PRICE[e["id"]]
+    r=RESEARCH.get(e["id"],{})
+    for k in ("price","time","why"):
+        if r.get(k) and not e.get(k): e[k]=r[k]
+    for k in ("price_url","url"):
+        if r.get(k) and r[k] not in e["src"] and r[k] not in DEAD: e["src"].append(r[k])
+    if r.get("sold") and not e.get("booking"): e["booking"]="Figura como agotado. Vigila la reventa oficial."; e["sale"]="none"
     e.update(PATCH.get(e["id"],{}))
     if e["category"] in ("deporte","juegos","escapada","salon"):
         sp=[n for n,r in SPORT if re.search(r,s)]
