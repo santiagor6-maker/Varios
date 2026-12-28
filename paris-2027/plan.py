@@ -66,11 +66,12 @@ W = [
    ("2027-03-14","Domingo","Feria de vinos en Saint-Germain-en-Laye. Ya conoces la ciudad; esta vez vas a catar, en las antiguas caballerizas reales. Si no fuiste a Chatou, queda de camino y es su último día.",["5-14","5-08"])],
   week=[("Escapada opcional a las Fallas, del 15 al 19 de marzo","7-20"),("Banlieues Bleues, jazz hasta el 2 de abril","6-67"),("San Patricio, miércoles 17","4-07")],
   rain=('En lugar de Chatou, biombos japoneses en el Guimet.', '3-26'), free="3-62", study=("Exposición sobre tenis femenino en Roland-Garros","3-52")),
- dict(id="f06", label="19–21 mar", name="Vinos y ballet", start="2027-03-19", end="2027-03-21", budget="desde unos 145 €; con el PSG, 180 € a precio de referencia", title="Joffrey Ballet y viñadores independientes",
+ dict(id="f06", label="19–21 mar", name="Vinos y ballet", start="2027-03-19", end="2027-03-21", budget="desde unos 130 €; con el PSG en lugar del jazz, 180 € a precio de referencia", title="Joffrey Ballet, jazz, vinos y karts",
   slots=[
    ("2027-03-19","Viernes, 19:30","The Joffrey Ballet en el Théâtre des Champs-Élysées.",["6-27"]),
    ("2027-03-20","Sábado, mediodía","Salón de los Viñadores Independientes en Champerret. Lleva carrito para las botellas y ve comido.",["5-17"]),
-   ("2027-03-20","Sábado, noche","Clausura de Au Fil des Voix, con Kolinga y Edmony Krater, en el Cabaret Sauvage.",["x-52"]),
+   ("2027-03-20","Sábado, 20:00","Mande-Jazz Ensemble con el pianista Mario Canonge, jazz africano y antillano, en la Cité de la musique.",["6-x06"]),
+   ("2027-03-20","O bien, sábado noche","Clausura de Au Fil des Voix, con Kolinga y Edmony Krater, en el Cabaret Sauvage.",["x-52"]),
    ("2027-03-20","O bien, si la liga lo pone en sábado","PSG–Estrasburgo o, si no, Stade Français–Pau. Espera a que salgan los horarios antes de comprar el concierto.",["1-22","1-24"]),
    ("2027-03-21","Domingo, mañana","Brocante de diseño, un mercadillo de antigüedades y vintage, junto a Jussieu.",["5-20"]),
    ("2027-03-21","Domingo, tarde","Karts, por fin: carreras con karts de verdad y gafas de realidad virtual en EVA, en Montreuil, en metro 9. Reserva la sesión.",["x-11"]),
@@ -84,7 +85,7 @@ W = [
    ("2027-03-27","Sábado, 20:15","Final masculina de la Copa de Francia de voleibol en la Adidas Arena, desde 15 €.",["2-48"]),
    ("2027-03-27","O bien, si se confirma","La segunda fecha de Cumbia Ya!: si la sala la publica, cambia el voleibol por la cumbia.",["x-60"]),
    ("2027-03-28","O bien, domingo 15:00 o 18:00","Star Wars con orquesta en directo en el Zénith, 50 años después del estreno. Las fuentes no coinciden en la hora: si es a las 18:00, acaba hacia las 20:30 y no llegas al partido, así que elige uno de los dos. Ve en metro 1 y 5: ese fin de semana el RER E no cruza París. Esa madrugada se adelanta el reloj.",["6-61","7-56","7-x01"]),
-   ("2027-03-28","Domingo, 20:45","Francia–España, en un bar con pantalla. En el estadio solo si aparece una entrada en la reventa oficial.",["1-27"]),
+   ("2027-03-28","Domingo, 20:45","Francia–España, en un bar con pantalla. Recibiste el correo de venta: prueba primero si ese acceso sigue activo. Si no, para el estadio solo queda la reventa oficial.",["1-27"]),
    ("2027-03-29","Lunes festivo","Foire du Trône, la feria de atracciones del bosque de Vincennes: entrada libre y pagas solo lo que montes. Al lado, en el Parc Floral, Salon Vivre Autrement gratis con registro.",["5-22","5-21"])],
   week=[('Estreno del Centre Pompidou Francilien en Massy, con el día por anunciar', 'x-137'),('CLaP, cine latinoamericano, desde el martes 30', 'x-70'),("30 de marzo, 10:00: venta de Roland-Garros","2-02"),("Company, musical de Sondheim en inglés","6-31"),("La Orangerie celebra su centenario desde el 31","3-08")],
   rain=('En lugar de los jardines, quédate dentro del palacio de Versalles.', '3-49'), free="x-162", study=("Józef Czapski en el Museo de Arte Moderno","3-14")),
@@ -139,41 +140,47 @@ W = [
  dict(id="f13", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el sábado 8, la noche en que vuelves del Loira. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="6–9 may", name="Ascensión", start="2027-05-06", end="2027-05-09", budget="unos 320–470 €: el Loira con trenes, una noche, entradas y comidas, más JeuXdi; U2 aparte, desde 84 € por persona", title="Puente: Loira y carreras; U2 si hay entradas",
   slots=[
    ("2027-05-06","Jueves festivo, tarde","JeuXdi en ParisLongchamp: carreras y DJ al atardecer. Confirma que haya sesión el 6; algunas ofertas empiezan el 13.",["2-x02","7-58"]),
+   ("2027-05-06","O bien, si no hay carreras","La Foire de Paris abre ese festivo de 10:00 a 19:00. Entrada, 14 € en línea.",["5-41"]),
    ("2027-05-07","Viernes","Tren desde Austerlitz hasta Onzain y unos 20 minutos a pie, o en lanzadera si circula, hasta el festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",["7-14","x-22"]),
    ("2027-05-08","Sábado festivo","Castillo Real de Amboise a primera hora y, si quieres más, el Clos Lucé de Leonardo a pie. Vuelta a París por la tarde.",["x-23"]),
    ("2027-05-09","Domingo, noche","U2 en el Stade de France, si aún queda venta normal. Sin entrada, a las 20:00 tienes Paris Basketball–Nanterre 92. Si alquilas coche, de día hay coches de preguerra en Montlhéry; en transporte público no compensa.",["6-45","2-62","2-33"])],
   week=[('Molière y Lully en el teatro del Palacio de Versalles, del 11 al 16', 'x-142'),('Kurt Elling, voz de jazz, el martes 11', 'x-76'),('Rogê, samba de Río, el jueves 13', 'x-66'),("Disneyland: entre semana, mejor que en puente","7-11"),("Vivaldi y hip-hop, 10, 11 o 13 de mayo","6-28"),("Colección Bemberg en el Grand Palais","3-05")],
   rain=('En el Loira, refúgiate en el castillo de Amboise. En París, la Foire de Paris sigue abierta.', '5-41'), freetext="Solo si no viajas al Loira: el Louvre, el viernes por la noche.", free="3-71", study=("Solange Pessoa y Kishio Suga en la Fondation Cartier","3-38")),
- dict(id="f14", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el viernes 14 y el sábado 15. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="14–17 may", name="Pentecostés", start="2027-05-14", end="2027-05-17", budget="desde unos 195 €, sin Vaux-le-Vicomte", title="Puente: ballet, balonmano, aviones y tenis",
+ dict(id="f14", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el viernes 14 y el sábado 15. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="14–17 may", name="Pentecostés", start="2027-05-14", end="2027-05-17", budget="desde unos 195 €, sin Vaux-le-Vicomte", title="Puente: ballet, balonmano, pintura y tenis",
   slots=[
    ("2027-05-14","Viernes, 19:30","La Fille mal gardée en el Palais Garnier, que cierra su escenario en julio durante cinco años.",["6-11"]),
    ("2027-05-15","Sábado, 10:30–19:15","Finales de la Copa de Francia de balonmano en Bercy. El orden de los partidos aún no está publicado: mira cuáles te interesan. Las finales siguen el domingo de 9:30 a 17:30.",["2-47"]),
    ("2027-05-15","O bien, sábado desde las 17:00","En lugar del balonmano, Vaux-le-Vicomte a la luz de las velas, si confirma que abre ese sábado. Cuenta casi dos horas de ida y comprueba antes la lanzadera y el último tren de vuelta. La final de la Coupe de France es ese mismo día en el Stade de France: solo da tiempo a una de las tres cosas.",["7-04","1-50"]),
-   ("2027-05-16","Domingo","Festival aéreo de La Ferté-Alais, con la fecha aún por confirmar. Alternativa: Journées des Plantes en Chantilly, ese mismo fin de semana según su web; confírmalo también. Si fallan las dos, haz el plan de lluvia. Ya viste el castillo; esto es un gran mercado de flores en el parque.",["7-12","4-18"]),
+   ("2027-05-16","Domingo","Colección Bemberg en el Grand Palais: de Veronés a Bonnard, recién abierta. Reserva hora; la venta empieza el 19 de enero.",["3-05"]),
+   ("2027-05-16","O bien, domingo al aire libre","En cuanto uno confirme fecha, merece más que el museo: el festival aéreo de La Ferté-Alais o las Journées des Plantes de Chantilly. Ya viste el castillo; esto es un gran mercado de flores en el parque.",["7-12","4-18"]),
    ("2027-05-17","Lunes festivo","Primer día de la Opening Week de Roland-Garros: clasificación, pistas anexas y precios contenidos. Del 15 al 17 el RER E no cruza París.",["2-03","7-x01"])],
   week=[("Ricardo Arjona en L'Olympia, miércoles 19: confirma la fecha y reserva pronto","x-184"),("Resto de la Opening Week, hasta el viernes 21","2-03"),("JeuXdi en Longchamp, jueves 20","2-x02"),("Jazz à Saint-Germain-des-Prés","6-68")],
-  rain=('En lugar de los aviones o Chantilly, la colección Bemberg en el Grand Palais.', '3-05'), free="5-45", study=("Especias y océano Índico en el Guimet","3-27")),
- dict(id="f15", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el viernes 21 y el sábado 22. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="21–23 may", name="Flamenco y mariachi", start="2027-05-21", end="2027-05-23", budget="desde unos 250 € con el ballet; 140 € si lo cambias por la Noche de los Museos, y 30 € menos si ya viste Billie Holiday en febrero. El hipódromo va aparte", title="Flamenco, ballet, Gran Steeple y mariachi",
+  rain=('Solo el tenis queda al aire libre. Si llueve el lunes, el Louvre abre: «L’Objet», su muestra con el Pompidou.', '3-01'), free="5-45", study=("Especias y océano Índico en el Guimet","3-27")),
+ dict(id="f15", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el viernes 21 y el sábado 22. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", label="21–23 may", name="Flamenco y mariachi", start="2027-05-21", end="2027-05-23", budget="desde unos 140 €, 30 € menos si ya viste Billie Holiday en febrero; 250 € con el ballet. El hipódromo va aparte", title="Flamenco, noche de museos, Gran Steeple y mariachi",
   slots=[
    ("2027-05-21","Viernes, 21:15","Joselito Acedo, guitarra flamenca en La Scala.",["6-57"]),
    ("2027-05-22","Sábado, 11:00","Exposición de Billie Holiday en la Philharmonie, si no la viste en febrero.",["6-17"]),
    ("2027-05-22","Opcional, sábado de día","Journée Yannick Noah en Roland-Garros, solo si compraste el 30 de marzo.",["2-04"]),
-   ("2027-05-22","Sábado, 20:00","London City Ballet con «El pájaro de fuego», en Le 13e Art.",["x-183"]),
-   ("2027-05-22","O bien, sábado noche y gratis","La Noche de los Museos, prevista para ese mismo sábado. Te ahorras los 110 € del ballet.",["3-74"]),
-   ("2027-05-22","Si se confirma, sábado noche","Paris Salsa Festival con Maykel Blanco y su Salsa Mayor, en lugar del ballet. Solo lo anuncia su propia página de venta y la entrada no se devuelve: no compres hasta ver el cartel también en la web del artista o de la sala. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas.",["6-55","6-23"]),
+   ("2027-05-22","Sábado, noche","Noche Europea de los Museos: entrada gratis y actividades hasta tarde. Está prevista para ese sábado; el programa sale en primavera.",["3-74"]),
+   ("2027-05-22","O bien, sábado 20:00","London City Ballet con «El pájaro de fuego», en Le 13e Art. Suma unos 110 € para dos.",["x-183"]),
+   ("2027-05-22","Si se confirma, sábado noche","Paris Salsa Festival con Maykel Blanco y su Salsa Mayor, en lugar de los museos. Solo lo anuncia su propia página de venta y la entrada no se devuelve: no compres hasta ver el cartel también en la web del artista o de la sala. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas.",["6-55","6-23"]),
    ("2027-05-23","Domingo, tarde","Grand Steeple-Chase en Auteuil. Si te toca Roland-Garros en el sorteo, el cuadro principal empieza ese mismo día.",["2-69","2-05"]),
    ("2027-05-23","Domingo, 19:00","Flor de Toloache, mariachi de mujeres de Nueva York, en la Philharmonie. Mira la hora de la gran carrera para salir de Auteuil a tiempo.",["6-24"])],
   week=[('Semanas de América Latina y el Caribe, con fechas aún por anunciar', 'x-148'),("Ana Carla Maza en L'Olympia el martes 25","6-54"),("Circulation(s), fotografía en el CENTQUATRE","x-38"),("The Tokyo Ballet en Garnier, del 26 al 29","6-12"),("JeuXdi, jueves 27","2-x02")],
   rain=('En lugar de Roland-Garros o Auteuil, William Klein en el Jeu de Paume.', '3-39'), free="4-20", study=("Reyes y reinas de África en el Quai Branly","3-23")),
- dict(id="f16", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el viernes 28 y el sábado 29. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", weekname="También esos días", label="28–31 may", name="Despedida", start="2027-05-28", end="2027-05-31", budget="desde unos 140 €, con el PSG a precio de referencia y sin el baile de Versalles", title="Garnier, último partido y calle",
+ dict(id="f16", notice="Céline Dion llena la Plenitude Arena, junto a casa, a las 19:30: el viernes 28 y el sábado 29. Evita la estación de La Défense a la salida del concierto, hacia las 22:00–23:00.", weekname="También esos días", label="28–31 may", name="Despedida", start="2027-05-28", end="2027-05-31", budget="desde unos 145 €, con el PSG a precio de referencia y sin el baile de Versalles", title="Magia, último partido y arte gratis",
   slots=[
-   ("2027-05-28","Viernes, 19:30","The Tokyo Ballet: buena última noche en el Palais Garnier.",["6-12"]),
-   ("2027-05-29","Sábado, tarde","Printemps des Rues, artes de calle gratis junto al canal (fecha estimada).",["4-25"]),
-   ("2027-05-29","Sábado, hora por fijar","PSG–Toulouse, última jornada de liga. Si prefieres música, Lang Lang toca ese sábado a las 20:00.",["1-60","6-26"]),
+   ("2027-05-28","Viernes, 20:00","Noche de magia nueva en La Villette, con la compañía 14:20: ilusionismo, teatro y luz.",["x-80"]),
+   ("2027-05-28","O bien, viernes 19:30","The Tokyo Ballet: última noche en el Palais Garnier antes de las obras.",["6-12"]),
+   ("2027-05-28","O bien, escapada de rugby","Gran final mundial de rugby 7 en Burdeos, tres días, con pases de dos desde 39 €. Está a unas dos horas en TGV y sustituye a todo el fin de semana.",["1-59"]),
+   ("2027-05-29","Sábado, tarde","Expo4Art, feria de arte gratuita en el Marais.",["4-x12"]),
+   ("2027-05-29","O bien, sábado en la calle","Printemps des Rues, artes de calle gratis junto al canal, si confirma la fecha.",["4-25"]),
+   ("2027-05-29","Sábado, hora por fijar","PSG–Toulouse, última jornada de liga.",["1-60"]),
+   ("2027-05-29","O bien, sábado 20:00","Lang Lang toca Beethoven en la Philharmonie.",["6-26"]),
    ("2027-05-30","Domingo","Roland-Garros si tienes entrada. Si no, Festival Jogging en el Carreau du Temple, con entrada libre.",["2-05","4-x11"]),
    ("2027-05-31","Lunes","Cierre y maletas para junio. Capricho aparte: el baile barroco de Versalles, desde 360 € y con traje obligatorio.",["4-28"])],
   week=[('Semanas de América Latina y el Caribe, con fechas aún por anunciar', 'x-148'),("Paris Beer Festival, finales de mayo","5-47")],
-  rain=('En lugar del arte de calle, «Tiburón» en la Cinémathèque.', '3-x02'), free="4-x12", study=("Fotografía en el Musée de la Vie romantique","x-178")),
+  rain=('En lugar del Festival Jogging, «Tiburón» en la Cinémathèque.', '3-x02'), free="x-219", study=("Fotografía en el Musée de la Vie romantique","x-178")),
 ]
 # (when, title, text, [uids])
 BOOK = [
@@ -184,7 +191,7 @@ BOOK = [
  ("Ya: en venta","Ópera, danza y circo del plan","En Garnier, evita las plazas de 10 y 12 €: casi no se ve.",["6-06","6-08","6-11","6-12","6-78","x-43","6-27"]),
  ("Esta semana y cada mes","PSG–Lens","Hora fijada, pero la web del club aún no mostraba el botón de compra. Activa la alerta.",["1-11"]),
  ("Por confirmar","Zingaro, teatro con caballos","No lo he puesto en el plan: varias guías lo terminan el 31 de diciembre y solo algunas agendas muestran pases en 2027.",["6-79"]),
- ("Vigilar reventa oficial","Sin entradas el 23 de diciembre","No pagues en webs no oficiales.",["1-27","6-23","6-22"]),
+ ("Vigilar reventa oficial","Sin entradas el 23 de diciembre","Para Francia–España, prueba antes el enlace del correo de venta que recibiste. No pagues en webs no oficiales.",["1-27","6-23","6-22"]),
  ("Ya: en venta","Junio con acento latino","Morat el 16 de junio, Don Omar el 25 y Karol G el 1 de julio, al lado de casa. Comprueba si quedan entradas.",["x-33","x-03","x-04"]),
  ("Ya: en venta","Grandes conciertos","Compra solo si el fin de semana te sirve.",["6-45","6-43","6-x08"]),
  ("Cuando elijas semana","Nieve y trenes","Los TGV están a la venta hasta el 2 de julio. Cierra primero la semana de esquí y después PSG–Lens. Francia–Escocia es la excepción: la venta es dudosa y manda la entrada.",["7-66","1-08"]),
@@ -206,12 +213,12 @@ SNOW = [
  dict(name="Andorra", week="14–21 de febrero", uid="x-30", way="Tren a Toulouse y autobús, unas 9 h puerta a puerta", trip="350–550 €", pas="725–800 €, según la fecha", bed="825–1.000 € un estudio", total="1.900–2.350 €", clases="Ninguno si el centro sigue el calendario escolar de París: vacaciones del 6 al 22 de febrero", miss="Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."),
 ]
 # Rough cost for two in euros with the cheapest seats, from the weekend budgets; f01-f03 depend on the ski week.
-COST = {"f01":{"a":0,"b":50},"f02":{"a":0,"b":140},"f03":{"a":235,"b":90},"f04":45,"f05":155,"f06":145,"f07":120,"f08":20,"f09":200,
- "f10":600,"f11":260,"f12":170,"f13":320,"f14":195,"f15":{"a":220,"b":250},"f16":140}
+COST = {"f01":{"a":0,"b":50},"f02":{"a":0,"b":140},"f03":{"a":235,"b":90},"f04":45,"f05":155,"f06":130,"f07":120,"f08":20,"f09":200,
+ "f10":600,"f11":260,"f12":170,"f13":320,"f14":195,"f15":{"a":110,"b":140},"f16":145}
 # Optional extras for two, on top of either level.
-EXTRA = {"f03":{"a":40,"b":0},"f05":10,"f06":35,"f07":90,"f13":170}
+EXTRA = {"f03":{"a":40,"b":0},"f05":10,"f06":50,"f07":90,"f13":170,"f15":110}
 # Extra for two if every seat with a published range is mid-price instead of the cheapest; f03 adds a 60 EUR cushion for Lens.
-MID = {"f01":{"a":0,"b":20},"f02":{"a":0,"b":170},"f03":{"a":110,"b":60},"f05":100,"f06":95,"f07":110,"f09":65,"f10":200,"f12":50,"f13":75,"f14":205,"f15":15,"f16":120}
+MID = {"f01":{"a":0,"b":20},"f02":{"a":0,"b":170},"f03":{"a":110,"b":60},"f05":100,"f06":105,"f07":110,"f09":65,"f10":200,"f12":50,"f13":75,"f14":205,"f15":15}
 SNOWTIP = "Primero, las clases de tu pareja. Si tiene vacaciones del 6 al 22 de febrero y no puede faltar después, elige la semana del 14 al 21. Si puede faltar del 22 al 26, mi recomendación es Les Sept Laux, del 21 al 28, con un estudio por menos de unos 1.300 €: es el viaje más corto y te deja una semana para instalarte. Por encima de ese precio, Andorra sale igual o mejor."
 SNOWNOTE = """Los totales son para dos: 7 noches en estudio, 6 días de forfait y transporte. No incluyen material ni comidas.
 Alojamiento en Les Sept Laux: los particulares piden de 400 a 550 €, sin fecha. El único precio que vi para el 20 de febrero, de una agencia, es de 1.608 €: con él, el viaje sube a unos 2.250–2.450 €, como Andorra o más.
@@ -231,7 +238,7 @@ JUNE = [
 WISH = [
  ("A vigilar: Maluma","Su gira de 2027 anuncia París, todavía sin fecha ni sala. Mira de vez en cuando su web oficial.",[],("Anuncio de la gira","https://www.ticketnews.com/2026/11/maluma-announces-60-date-world-tour-for-2027/"),None),
  ("América Latina en París","Las Semanas de América Latina y el Caribe suelen ir de finales de mayo a principios de junio. El programa sale poco antes.",["x-148"],None,"f16"),
- ("Francia en el Stade de France","Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles: solo reventa oficial.",["1-27","1-08"],None,"f07"),
+ ("Francia en el Stade de France","Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles. Para España, prueba el correo de venta que recibiste; si no, reventa oficial.",["1-27","1-08"],None,"f07"),
  ("PSG","Lens tiene la hora fijada; Toulouse cierra la liga.",["1-11","1-60"],None,"f03"),
  ("Paris FC","El derbi contra el PSG es el partido del año.",["1-30"],None,"f08"),
  ("Rugby","Stade Français–Racing 92 en Jean-Bouin.",["1-41"],None,"f11"),

@@ -15,7 +15,7 @@
    },
    "f04": 45,
    "f05": 155,
-   "f06": 145,
+   "f06": 130,
    "f07": 120,
    "f08": 20,
    "f09": 200,
@@ -25,10 +25,10 @@
    "f13": 320,
    "f14": 195,
    "f15": {
-    "a": 220,
-    "b": 250
+    "a": 110,
+    "b": 140
    },
-   "f16": 140
+   "f16": 145
   },
   "mid": {
    "f01": {
@@ -44,15 +44,14 @@
     "b": 60
    },
    "f05": 100,
-   "f06": 95,
+   "f06": 105,
    "f07": 110,
    "f09": 65,
    "f10": 200,
    "f12": 50,
    "f13": 75,
    "f14": 205,
-   "f15": 15,
-   "f16": 120
+   "f15": 15
   },
   "extra": {
    "f03": {
@@ -60,9 +59,10 @@
     "b": 0
    },
    "f05": 10,
-   "f06": 35,
+   "f06": 50,
    "f07": 90,
-   "f13": 170
+   "f13": 170,
+   "f15": 110
   },
   "w": [
    {
@@ -650,8 +650,8 @@
     "name": "Vinos y ballet",
     "start": "2027-03-19",
     "end": "2027-03-21",
-    "budget": "desde unos 145 €; con el PSG, 180 € a precio de referencia",
-    "title": "Joffrey Ballet y viñadores independientes",
+    "budget": "desde unos 130 €; con el PSG en lugar del jazz, 180 € a precio de referencia",
+    "title": "Joffrey Ballet, jazz, vinos y karts",
     "slots": [
      [
       "2027-03-19",
@@ -673,12 +673,21 @@
      ],
      [
       "2027-03-20",
-      "Sábado, noche",
+      "Sábado, 20:00",
+      "Mande-Jazz Ensemble con el pianista Mario Canonge, jazz africano y antillano, en la Cité de la musique.",
+      [
+       "6-x06"
+      ],
+      false
+     ],
+     [
+      "2027-03-20",
+      "O bien, sábado noche",
       "Clausura de Au Fil des Voix, con Kolinga y Edmony Krater, en el Cabaret Sauvage.",
       [
        "x-52"
       ],
-      false
+      true
      ],
      [
       "2027-03-20",
@@ -807,7 +816,7 @@
      [
       "2027-03-28",
       "Domingo, 20:45",
-      "Francia–España, en un bar con pantalla. En el estadio solo si aparece una entrada en la reventa oficial.",
+      "Francia–España, en un bar con pantalla. Recibiste el correo de venta: prueba primero si ese acceso sigue activo. Si no, para el estadio solo queda la reventa oficial.",
       [
        "1-27"
       ],
@@ -1332,6 +1341,15 @@
       false
      ],
      [
+      "2027-05-06",
+      "O bien, si no hay carreras",
+      "La Foire de Paris abre ese festivo de 10:00 a 19:00. Entrada, 14 € en línea.",
+      [
+       "5-41"
+      ],
+      true
+     ],
+     [
       "2027-05-07",
       "Viernes",
       "Tren desde Austerlitz hasta Onzain y unos 20 minutos a pie, o en lanzadera si circula, hasta el festival de jardines de Chaumont. Por la tarde, tren regional a Amboise para dormir allí. Es puente: reserva pronto.",
@@ -1407,7 +1425,7 @@
     "start": "2027-05-14",
     "end": "2027-05-17",
     "budget": "desde unos 195 €, sin Vaux-le-Vicomte",
-    "title": "Puente: ballet, balonmano, aviones y tenis",
+    "title": "Puente: ballet, balonmano, pintura y tenis",
     "slots": [
      [
       "2027-05-14",
@@ -1440,12 +1458,21 @@
      [
       "2027-05-16",
       "Domingo",
-      "Festival aéreo de La Ferté-Alais, con la fecha aún por confirmar. Alternativa: Journées des Plantes en Chantilly, ese mismo fin de semana según su web; confírmalo también. Si fallan las dos, haz el plan de lluvia. Ya viste el castillo; esto es un gran mercado de flores en el parque.",
+      "Colección Bemberg en el Grand Palais: de Veronés a Bonnard, recién abierta. Reserva hora; la venta empieza el 19 de enero.",
+      [
+       "3-05"
+      ],
+      false
+     ],
+     [
+      "2027-05-16",
+      "O bien, domingo al aire libre",
+      "En cuanto uno confirme fecha, merece más que el museo: el festival aéreo de La Ferté-Alais o las Journées des Plantes de Chantilly. Ya viste el castillo; esto es un gran mercado de flores en el parque.",
       [
        "7-12",
        "4-18"
       ],
-      false
+      true
      ],
      [
       "2027-05-17",
@@ -1477,8 +1504,8 @@
      ]
     ],
     "rain": [
-     "En lugar de los aviones o Chantilly, la colección Bemberg en el Grand Palais.",
-     "3-05"
+     "Solo el tenis queda al aire libre. Si llueve el lunes, el Louvre abre: «L’Objet», su muestra con el Pompidou.",
+     "3-01"
     ],
     "free": "5-45",
     "study": [
@@ -1493,8 +1520,8 @@
     "name": "Flamenco y mariachi",
     "start": "2027-05-21",
     "end": "2027-05-23",
-    "budget": "desde unos 250 € con el ballet; 140 € si lo cambias por la Noche de los Museos, y 30 € menos si ya viste Billie Holiday en febrero. El hipódromo va aparte",
-    "title": "Flamenco, ballet, Gran Steeple y mariachi",
+    "budget": "desde unos 140 €, 30 € menos si ya viste Billie Holiday en febrero; 250 € con el ballet. El hipódromo va aparte",
+    "title": "Flamenco, noche de museos, Gran Steeple y mariachi",
     "slots": [
      [
       "2027-05-21",
@@ -1525,26 +1552,26 @@
      ],
      [
       "2027-05-22",
-      "Sábado, 20:00",
-      "London City Ballet con «El pájaro de fuego», en Le 13e Art.",
+      "Sábado, noche",
+      "Noche Europea de los Museos: entrada gratis y actividades hasta tarde. Está prevista para ese sábado; el programa sale en primavera.",
       [
-       "x-183"
+       "3-74"
       ],
       false
      ],
      [
       "2027-05-22",
-      "O bien, sábado noche y gratis",
-      "La Noche de los Museos, prevista para ese mismo sábado. Te ahorras los 110 € del ballet.",
+      "O bien, sábado 20:00",
+      "London City Ballet con «El pájaro de fuego», en Le 13e Art. Suma unos 110 € para dos.",
       [
-       "3-74"
+       "x-183"
       ],
       true
      ],
      [
       "2027-05-22",
       "Si se confirma, sábado noche",
-      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor, en lugar del ballet. Solo lo anuncia su propia página de venta y la entrada no se devuelve: no compres hasta ver el cartel también en la web del artista o de la sala. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas.",
+      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor, en lugar de los museos. Solo lo anuncia su propia página de venta y la entrada no se devuelve: no compres hasta ver el cartel también en la web del artista o de la sala. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas.",
       [
        "6-55",
        "6-23"
@@ -1611,36 +1638,71 @@
     "name": "Despedida",
     "start": "2027-05-28",
     "end": "2027-05-31",
-    "budget": "desde unos 140 €, con el PSG a precio de referencia y sin el baile de Versalles",
-    "title": "Garnier, último partido y calle",
+    "budget": "desde unos 145 €, con el PSG a precio de referencia y sin el baile de Versalles",
+    "title": "Magia, último partido y arte gratis",
     "slots": [
      [
       "2027-05-28",
-      "Viernes, 19:30",
-      "The Tokyo Ballet: buena última noche en el Palais Garnier.",
+      "Viernes, 20:00",
+      "Noche de magia nueva en La Villette, con la compañía 14:20: ilusionismo, teatro y luz.",
+      [
+       "x-80"
+      ],
+      false
+     ],
+     [
+      "2027-05-28",
+      "O bien, viernes 19:30",
+      "The Tokyo Ballet: última noche en el Palais Garnier antes de las obras.",
       [
        "6-12"
       ],
-      false
+      true
+     ],
+     [
+      "2027-05-28",
+      "O bien, escapada de rugby",
+      "Gran final mundial de rugby 7 en Burdeos, tres días, con pases de dos desde 39 €. Está a unas dos horas en TGV y sustituye a todo el fin de semana.",
+      [
+       "1-59"
+      ],
+      true
      ],
      [
       "2027-05-29",
       "Sábado, tarde",
-      "Printemps des Rues, artes de calle gratis junto al canal (fecha estimada).",
+      "Expo4Art, feria de arte gratuita en el Marais.",
       [
-       "4-25"
+       "4-x12"
       ],
       false
      ],
      [
       "2027-05-29",
-      "Sábado, hora por fijar",
-      "PSG–Toulouse, última jornada de liga. Si prefieres música, Lang Lang toca ese sábado a las 20:00.",
+      "O bien, sábado en la calle",
+      "Printemps des Rues, artes de calle gratis junto al canal, si confirma la fecha.",
       [
-       "1-60",
-       "6-26"
+       "4-25"
+      ],
+      true
+     ],
+     [
+      "2027-05-29",
+      "Sábado, hora por fijar",
+      "PSG–Toulouse, última jornada de liga.",
+      [
+       "1-60"
       ],
       false
+     ],
+     [
+      "2027-05-29",
+      "O bien, sábado 20:00",
+      "Lang Lang toca Beethoven en la Philharmonie.",
+      [
+       "6-26"
+      ],
+      true
      ],
      [
       "2027-05-30",
@@ -1673,10 +1735,10 @@
      ]
     ],
     "rain": [
-     "En lugar del arte de calle, «Tiburón» en la Cinémathèque.",
+     "En lugar del Festival Jogging, «Tiburón» en la Cinémathèque.",
      "3-x02"
     ],
-    "free": "4-x12",
+    "free": "x-219",
     "study": [
      "Fotografía en el Musée de la Vie romantique",
      "x-178"
@@ -1836,7 +1898,7 @@
    [
     "Vigilar reventa oficial",
     "Sin entradas el 23 de diciembre",
-    "No pagues en webs no oficiales.",
+    "Para Francia–España, prueba antes el enlace del correo de venta que recibiste. No pagues en webs no oficiales.",
     [
      "1-27",
      "6-23",
@@ -1999,7 +2061,7 @@
    ],
    [
     "Francia en el Stade de France",
-    "Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles: solo reventa oficial.",
+    "Domingo 28 de marzo contra España, o 21 de febrero en rugby. Los dos están muy difíciles. Para España, prueba el correo de venta que recibiste; si no, reventa oficial.",
     [
      "1-27",
      "1-08"
