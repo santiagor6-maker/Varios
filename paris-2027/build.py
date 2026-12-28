@@ -78,7 +78,7 @@ def when(w,t,u):
     return s,f
 for w in P.W:
     w["week"].sort(key=lambda x:(lambda s,f:(1,f) if (f-s).days>21 else (0,max(s,D.date.fromisoformat(w["end"]))))(*when(w,*x)))
-json.dump([dict(cost=P.COST,mid=P.MID,w=P.W,snow=P.SNOW,tip=P.SNOWTIP,note=P.SNOWNOTE,june=P.JUNE,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
+json.dump([dict(cost=P.COST,mid=P.MID,extra=P.EXTRA,w=P.W,snow=P.SNOW,tip=P.SNOWTIP,note=P.SNOWNOTE,june=P.JUNE,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
 
 # --- workbook, same layout as the previous agenda, expanded ---
 from openpyxl import Workbook
@@ -146,20 +146,22 @@ for n,w in enumerate(P.W):
         a,z=when(w,t,u); line(a.isoformat() if a==z else None,w.get("weekname","Entre semana, después")+away,t+".",[u],g)
         if a!=z: ws.cell(ws.max_row,1).value=f"{a.day} o {z.day} {MON[z.month-1]}" if re.search(r"(?<!, )\b\d{1,2} o (?:el |jueves )?\d",t) else (f"{a.day} {MON[a.month-1]} a " if a>=D.date.fromisoformat(w["start"]) else "hasta ")+f"{z.day} {MON[z.month-1]}"
 def cost(w,k):
-    c=P.COST[w["id"]]; return c[k] if isinstance(c,dict) else c
-cal=ws; ws=sheet("Presupuesto",["Fin de semana","Plan","Mínimo, para dos","Con extras o tarifas altas","Precio medio probable","Gasto real","Qué cubre"],[18,48,18,18,20,16,80])
-def mid(w,k):
-    c=P.MID.get(w["id"],0); return c[k] if isinstance(c,dict) else c
+    v=[]
+    for t in (P.COST,P.MID,P.EXTRA):
+        c=t.get(w["id"],0); v.append((v[-1] if v else 0)+(c[k] if isinstance(c,dict) else c))
+    return v
+cal=ws; ws=sheet("Presupuesto",["Fin de semana","Plan","Mínimo, para dos","Precio medio (recomendado)","Precio medio y extras","Gasto real","Qué cubre"],[18,48,18,18,20,16,80])
+snow3=lambda x:(lambda t:[t[0],sum(t)//2,t[1]])(eur(x["total"]))
 eur=lambda t:[int(x.replace(".","")) for x in re.findall(r"[\d.]+",t)]
 for w in P.W:
-    v=(w.get("variants") or {}).get("b",w); a,z=cost(w,"b"); add(ws,[w["label"],v["title"],a,z,a+mid(w,"b"),None,v.get("budget") or w.get("budget","")])
+    v=(w.get("variants") or {}).get("b",w); add(ws,[w["label"],v["title"],*cost(w,"b"),None,v.get("budget") or w.get("budget","")])
 n=ws.max_row
-add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan. La segunda cifra suma los extras y, en Holanda y el Loira, el tren y el hotel más caros. El precio medio usa el punto medio de los precios publicados, sin extras. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
-add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*eur(P.SNOW[0]["total"]),None,None,"Viaje, forfaits y estudio para dos; sin material ni comidas. Con el estudio a 1.608 €, unos 2.250–2.450 €."],"FFF4D6")
-d=[sum(cost(w,"a")[k]-cost(w,"b")[k] for w in P.W) for k in (0,1)]; d.append(d[0]+sum(mid(w,"a")-mid(w,"b") for w in P.W))
+add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",*[f"=SUM({c}2:{c}{n})" for c in "CDEF"],"El mínimo usa la entrada más barata de cada plan. El precio medio usa el punto medio de los precios publicados: es la cifra que conviene reservar. La última suma los extras: barbacoa a precio de enero, PSG–Estrasburgo, Star Wars, U2 y el ballet de mayo. Holanda y el Loira incluyen tren, hotel y comidas. Faltan el derbi, el Café Festival, las apuestas, el transporte y las comidas del resto."],"E3EAFB",True)
+add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*snow3(P.SNOW[0]),None,"De la opción barata a la cara, con el punto medio en el centro. Viaje, forfaits y estudio para dos; sin material ni comidas. Con el estudio a 1.608 €, unos 2.250–2.450 €."],"FFF4D6")
+d=[sum(cost(w,"a")[k]-cost(w,"b")[k] for w in P.W) for k in (0,1,2)]
 add(ws,["Si eliges Andorra","Diferencia en los tres primeros fines de semana",*d,None,"La nieve del 14 al 21 cambia el plan de febrero."],"E3F1FB")
 add(ws,["Total","16 fines de semana, con Andorra",*[f"={c}{n+1}+{c}{n+3}" for c in "CDE"],None,"Se recalcula si cambias los importes de marzo a mayo."],"E3F1FB",True)
-add(ws,["Nieve aparte","Andorra, 7 noches",*eur(P.SNOW[2]["total"]),None,None,"Viaje, forfaits y estudio para dos; sin material ni comidas."],"E3F1FB")
+add(ws,["Nieve aparte","Andorra, 7 noches",*snow3(P.SNOW[2]),None,"De la opción barata a la cara, con el punto medio en el centro. Viaje, forfaits y estudio para dos; sin material ni comidas."],"E3F1FB")
 for row in ws.iter_rows(min_row=2,min_col=3,max_col=6):
     for c in row: c.number_format='#,##0" €"'
 ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Te pierdes","Enlace"],[18,20,18,16,24,22,38,40,34])

@@ -2,87 +2,30 @@
  {
   "cost": {
    "f01": {
-    "a": [
-     0,
-     0
-    ],
-    "b": [
-     50,
-     50
-    ]
+    "a": 0,
+    "b": 50
    },
    "f02": {
-    "a": [
-     0,
-     0
-    ],
-    "b": [
-     140,
-     140
-    ]
+    "a": 0,
+    "b": 140
    },
    "f03": {
-    "a": [
-     110,
-     240
-    ],
-    "b": [
-     90,
-     90
-    ]
+    "a": 110,
+    "b": 90
    },
-   "f04": [
-    45,
-    45
-   ],
-   "f05": [
-    155,
-    165
-   ],
-   "f06": [
-    145,
-    180
-   ],
-   "f07": [
-    120,
-    210
-   ],
-   "f08": [
-    20,
-    20
-   ],
-   "f09": [
-    200,
-    200
-   ],
-   "f10": [
-    600,
-    1000
-   ],
-   "f11": [
-    260,
-    260
-   ],
-   "f12": [
-    170,
-    170
-   ],
-   "f13": [
-    320,
-    640
-   ],
-   "f14": [
-    195,
-    195
-   ],
-   "f15": [
-    140,
-    250
-   ],
-   "f16": [
-    140,
-    140
-   ]
+   "f04": 45,
+   "f05": 155,
+   "f06": 145,
+   "f07": 120,
+   "f08": 20,
+   "f09": 200,
+   "f10": 600,
+   "f11": 260,
+   "f12": 170,
+   "f13": 320,
+   "f14": 195,
+   "f15": 140,
+   "f16": 140
   },
   "mid": {
    "f01": {
@@ -106,6 +49,17 @@
    "f14": 205,
    "f15": 15,
    "f16": 120
+  },
+  "extra": {
+   "f03": {
+    "a": 130,
+    "b": 0
+   },
+   "f05": 10,
+   "f06": 35,
+   "f07": 90,
+   "f13": 170,
+   "f15": 110
   },
   "w": [
    {
@@ -482,7 +436,7 @@
      [
       "2027-03-05",
       "Viernes, 18:00–21:00",
-      "Noche gratuita del Louvre.",
+      "Noche gratuita del Louvre. Reserva franja unos días antes: la última entrada es a las 20:00.",
       [
        "3-69"
       ],
@@ -585,6 +539,7 @@
    },
    {
     "id": "f05",
+    "notice": "Kyo toca en la Plenitude Arena, junto a casa, el sábado 13 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.",
     "label": "12–14 mar",
     "name": "Eliades Ochoa",
     "start": "2027-03-12",
@@ -754,6 +709,7 @@
    },
    {
     "id": "f07",
+    "notice": "Ferré Gola canta en la Plenitude Arena, junto a casa, el sábado 27 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.",
     "label": "26–29 mar",
     "name": "Pascua",
     "start": "2027-03-26",
@@ -854,6 +810,7 @@
    },
    {
     "id": "f08",
+    "notice": "El Star Academy Tour pasa en la Plenitude Arena, junto a casa, el sábado 3 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30.",
     "label": "2–4 abr",
     "name": "Derbi y maratón",
     "start": "2027-04-02",
@@ -864,7 +821,7 @@
      [
       "2027-04-02",
       "Viernes, 18:00–21:00",
-      "Noche gratuita del Louvre.",
+      "Noche gratuita del Louvre. Reserva franja unos días antes: la última entrada es a las 20:00.",
       [
        "3-70"
       ],
@@ -893,7 +850,7 @@
      [
       "2027-04-04",
       "Domingo, mañana",
-      "La 50.ª edición del maratón, desde los Campos Elíseos o el bosque de Vincennes.",
+      "La 50.ª edición del maratón: mira la salida en los Campos Elíseos o la zona de animación de la place de Varsovie, frente a la Torre Eiffel. El recorrido es nuevo y ya no pasa por el bosque de Vincennes.",
       [
        "2-07"
       ],
@@ -1116,6 +1073,7 @@
    },
    {
     "id": "f11",
+    "notice": "Olivia Rodrigo canta en la Plenitude Arena, junto a casa, el viernes 23 y el sábado 24 a las 20:00. Cuenta con mucha gente en la estación de La Défense a la salida, hacia las 22:30, justo cuando vuelves de La Cigale el viernes.",
     "label": "23–25 abr",
     "name": "Derbi de rugby",
     "start": "2027-04-23",
@@ -1865,6 +1823,16 @@
     "La inscripción cerró el 17 de diciembre y la tuya está hecha. Si te toca, avisan por correo: revisa también el spam.",
     [
      "2-05"
+    ]
+   ],
+   [
+    "Unos días antes",
+    "Louvre gratis, primer viernes",
+    "Las franjas del 5 de marzo, 2 de abril y 7 de mayo salen pocos días antes en ticket.louvre.fr. El museo no deja claro si son obligatorias: resérvala y evitas la duda.",
+    [
+     "3-69",
+     "3-70",
+     "3-71"
     ]
    ],
    [

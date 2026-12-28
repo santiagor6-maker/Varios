@@ -189,6 +189,7 @@ EXTRA=[
  ev('x-220','Festival Paris Music: conciertos en lugares insólitos','festival','2027-03-01','2027-03-31','D',['https://parisjetaime.com/eng/event/paris-music-festival-e253'],venue='Varias sedes',area='París',date_flex='marzo, días por anunciar',dates_note='La oficina de turismo lo anuncia para marzo, sin días.',why='Música en museos, iglesias y edificios que no suelen acoger conciertos.',priority=3),
  ev('x-221','Beth Hart','musica','2027-03-11','2027-03-11','B',['https://www.infoconcert.com/concerts/concert-beth-hart-paris-1935267'],venue='Le Grand Rex',area='París 2',price='63 a 151 €',why='Blues rock con una voz enorme.',priority=3),
  ev('x-222','Cucamaras','musica','2027-04-24','2027-04-24','B',['https://www.paris.fr/evenements/cucamaras-en-concert-a-paris-129098'],venue='Supersonic Records',area='París 12',time='20:00-22:30',dates_note='La misma ficha da las 20:00 y las 21:00: confirma la hora.',price='15 €',why='Rock independiente británico en sala pequeña.',priority=3),
+ ev('x-223','Cuervo: teatro chileno bajo la dictadura','escena','2027-05-12','2027-05-22','B',['https://www.paris.fr/evenements/cuervo-une-histoire-extraordinaire-de-theatre-sous-la-dictature-au-theatre-silvia-monfort-115311'],venue='Théâtre Silvia Monfort',area='París 15',time='Mié a vie 19:30; sáb 20:00',price='5 a 28 €',dates_note='La ficha no dice en qué idioma es: pregunta al teatro.',why='La historia de Óscar Castro, que hizo teatro preso en los campos de Pinochet, contada por sus hijos.',priority=2),
  ev('x-175','La Mano 1.9','musica','2027-05-07','2027-05-07','A',['https://www.accorarena.com/en/events-and-tickets/la-mano-19--1eacb'],venue='Accor Arena (Bercy)',area='París 12',time='20:00',why='Rap francés en gran formato.',priority=3),
  ev('x-162','Urbex & Graffiti: inmersión en una refinería','expo','2027-02-13','2027-04-18','B',['https://www.paris.fr/evenements/urbex-graffiti-immersion-en-raffinerie-128750', 'https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/58381-which-exhibitions-to-see-in-2027-the-most-anticipated-shows-at-paris-museums'],venue='Fluctuart, 2 port du Gros Caillou',area='París 7',time='Mié y dom 12:00-24:00; jue-sáb 12:00-2:00',price='Gratis',free=True,dates_note='Del 14 de enero al 18 de abril.',why='Arte urbano y fábricas abandonadas en un barco del Sena, con bar y abierto hasta tarde.',priority=2),
  ev('x-163','Georges Rousse: Lacis','expo','2027-02-13','2027-02-21','B',['https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/guides/58381-which-exhibitions-to-see-in-2027-the-most-anticipated-shows-at-paris-museums'],venue='Le Bon Marché Rive Gauche',area='París 7',price='Gratis',free=True,dates_note='Del 9 de enero al 21 de febrero.',why='Dibujos gigantes dentro de unos grandes almacenes: solo cuadran si los miras desde el punto exacto.',priority=2),
@@ -392,7 +393,7 @@ def enrich(e):
     if re.search(r"longchamp|hippodrome|hipódromo|auteuil",norm_v(e)): kw+=" longchamp"*("longchamp" in norm_v(e))+" hipodromo hippodrome carreras de caballos"
     if e["id"]=="x-209": kw+=" colombia colombiana colombiano"
     kw+=XKW.get(e["id"],"")
-    if e["category"]=="gastronomia": kw+=" restaurante comer comida cena"
+    if e["category"]=="gastronomia": kw+=" restaurante comer comida"
     if "kerry" not in e["title"].lower() and "capa" not in e["title"].lower() and "kyo" not in e["title"].lower() and "grands âges" not in e["title"].lower(): e["src"]=[u for u in e["src"] if not any(b in u for b in BADSRC)] or e["src"]
     if kw: e["kw"]=kw.strip()
     if e["category"]=="escapada" or re.search(r"Annecy|Auxerre|Bollenstreek|Bourges|Colmar|Dunkerque|Estrasburgo|Le Mans|Londres|Lyon|Menton|Metz|Niza|Reims|Sedan|Sevilla|Valencia|Lille|Ámsterdam",e.get("area") or ""): e["far"]=True
@@ -406,6 +407,7 @@ def enrich(e):
             if re.search(r,(e.get("venue") or "").lower()): e["way"]=w; break
     if e["id"] in WAYID: e["way"]=WAYID[e["id"]]
     if flag(e): e["flag"]=flag(e)
+    if e.get("kw") and re.match(r"(Ópera|Ballet|Hammer|L.École de danse)",e["title"]): e["kw"]=e["kw"].replace("humor ","").strip()
     if e["category"]=="musica" and e.get("kw"): e["kw"]=e["kw"].replace("humor comedia","").replace("monologo stand up","").strip()
     if e["id"] in CONFIRM: e["check"]=True
     rer_a(e)
