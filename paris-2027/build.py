@@ -97,7 +97,7 @@ def price(us):
     p=[(short(ids[u]["title"]),ids[u].get("price") or "Gratis") for u in us[:3] if ids[u].get("price") or ids[u].get("free")]
     if len(us)>1: return "\n".join(f"{a}: {b}" for a,b in p)
     return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:3] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
-ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,22,32,32,40,40,40,40])
+ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,20,42,32,40,40,40,40])
 def head(t,color=BLUE):
     ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=7)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
@@ -136,12 +136,14 @@ span=lambda e:(dt(e["end"])-dt(e["start"])).days
 main=[e for e in evs if not e.get("june") and e["category"]!="practico"]
 dump("Actividades",sorted((e for e in main if span(e)<=21),key=lambda e:(max(e["start"],"2027-02-13"),e["end"])))
 dump("Exposiciones y temporadas",sorted((e for e in main if span(e)>21),key=lambda e:e["end"]))
-ws=sheet("Reservas",["Cuándo","Bloque","Evento","Fecha","Precio","Consejo","Hecho","Enlace"],[26,30,44,22,36,56,10,42])
+ws=sheet("Reservas",["Cuándo","Bloque","Evento","Fecha","Precio","Consejo","Hecho","Enlace"],[26,30,44,22,44,56,10,42])
 for n,(a,b_,c,us) in enumerate(P.BOOK):
     for k,u in enumerate(us):
         e=ids[u]; f=lambda x:dt(x).strftime("%d/%m/%Y")
         add(ws,[a,b_,e["title"]+(" (sin entradas el 23 dic)" if e.get("sale") else ""),f(e["start"]) if e["start"]==e["end"] else f(e["start"])+" a "+f(e["end"]),e.get("price",""),c if k==0 else e.get("booking",""),"",(link(e),link(e))],"F4F6FA" if n%2 else None)
 ws.auto_filter.ref=ws.dimensions
+from openpyxl.worksheet.datavalidation import DataValidation
+dv=DataValidation(type="list",formula1='"Sí,No,No hace falta"',allow_blank=True); ws.add_data_validation(dv); dv.add(f"G2:G{ws.max_row}")
 ws=sheet("Lista pendiente",["Actividad","Propuesta","REAL","Enlace 1","Enlace 2","Enlace 3"],[28,60,22,36,36,36])
 for a,b_,us,l,w in P.WISH: add(ws,[a,b_,""]+([(l[0],l[1])]+[""]*2 if l and not us else evs3(us,3)))
 for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))

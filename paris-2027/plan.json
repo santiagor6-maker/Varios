@@ -52,7 +52,7 @@
        [
         "2027-02-14",
         "O bien, gratis",
-        "Desfile lunar del distrito 13 y después Inglaterra–Francia en un pub a las 16:10. No da tiempo a combinarlo con el meeting.",
+        "Desfile lunar del distrito 13, si se confirma el día 14: alguna guía apunta al 7 y la fecha oficial sale en enero. Después, Inglaterra–Francia en un pub a las 16:10. No da tiempo a combinarlo con el meeting.",
         [
          "4-01",
          "1-04"
@@ -195,8 +195,8 @@
     "end": "2027-02-28",
     "variants": {
      "a": {
-      "budget": "desde unos 185 €, más el PSG: 90 € a precio de referencia, y Lens costará más",
-      "title": "Billie Holiday, cumbia y PSG–Lens",
+      "budget": "desde unos 185 € sin contar Vallotton, con tarifa por publicar; más el PSG: 90 € a precio de referencia, y Lens costará más",
+      "title": "Billie Holiday, circo y PSG–Lens",
       "slots": [
        [
         "2027-02-26",
@@ -226,7 +226,7 @@
        ],
        [
         "2027-02-27",
-        "Sábado, 21:30",
+        "Si se confirma, sábado 21:30",
         "Cumbia Ya!, orquesta colombiana de once músicos, en el Studio de l'Ermitage. Compra pronto, caben unas 250 personas, y confirma la fecha con la sala. Si falla, una agenda anuncia otra el 27 de marzo.",
         [
          "x-59"
@@ -265,7 +265,7 @@
        [
         "2027-02-27",
         "Si vuelves el sábado",
-        "Cumbia Ya! toca esa noche a las 21:30. Si no llegas, una agenda anuncia otra fecha el 27 de marzo.",
+        "Si la sala confirma la fecha, Cumbia Ya! toca esa noche a las 21:30. No adelantes la vuelta por esto: si no llegas, una agenda anuncia otra fecha el 27 de marzo.",
         [
          "x-59"
         ]
@@ -731,11 +731,11 @@
    {
     "id": "f09",
     "label": "9–11 abr",
-    "name": "Juegos de mesa",
+    "name": "Maalouf",
     "start": "2027-04-09",
     "end": "2027-04-11",
     "budget": "desde unos 200 €, casi todo por Maalouf; kart aparte",
-    "title": "Ludiverse, Maalouf y baile latino gratis",
+    "title": "Maalouf, baile latino gratis y juegos de mesa",
     "slots": [
      [
       "2027-04-09",
@@ -912,7 +912,7 @@
     "name": "Derbi de rugby",
     "start": "2027-04-23",
     "end": "2027-04-25",
-    "budget": "desde unos 225 €; el rugby supone 160 € a precio de referencia y baja mucho con tarifa de estudiante",
+    "budget": "desde unos 225 €; el rugby supone 160 € a precio de referencia y baja mucho con tarifa de estudiante. Sin contar el Café Festival, con tarifa por publicar",
     "title": "Cumbia, derbi de rugby y Fontainebleau",
     "slots": [
      [
@@ -1225,11 +1225,11 @@
    {
     "id": "f15",
     "label": "21–23 may",
-    "name": "Noche latina",
+    "name": "Flamenco y mariachi",
     "start": "2027-05-21",
     "end": "2027-05-23",
-    "budget": "desde unos 260 €, más el hipódromo",
-    "title": "Salsa cubana, Gran Steeple y mariachi",
+    "budget": "desde unos 250 €, más el hipódromo; 140 € si el sábado eliges la Noche de los Museos",
+    "title": "Flamenco, ballet, Gran Steeple y mariachi",
     "slots": [
      [
       "2027-05-21",
@@ -1257,11 +1257,19 @@
      ],
      [
       "2027-05-22",
-      "Sábado, noche",
-      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor. La entrada no se devuelve: confirma el cartel antes de pagar. Si no se celebra, la Noche de los Museos es ese mismo sábado y es gratis. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas: si aparece una, cambia el plan.",
+      "Sábado, 20:00",
+      "London City Ballet con «El pájaro de fuego», en Le 13e Art. Si prefieres gratis, la Noche de los Museos está prevista para ese mismo sábado.",
+      [
+       "x-183",
+       "3-74"
+      ]
+     ],
+     [
+      "2027-05-22",
+      "Si se confirma, sábado noche",
+      "Paris Salsa Festival con Maykel Blanco y su Salsa Mayor, en lugar del ballet. Solo lo anuncia su propia página de venta y la entrada no se devuelve: no compres hasta ver el cartel también en la web del artista o de la sala. Natalia Lafourcade toca a la misma hora en la Philharmonie, pero ya no mostraba entradas.",
       [
        "6-55",
-       "3-74",
        "6-23"
       ]
      ],
