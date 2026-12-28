@@ -11,7 +11,7 @@ W = [
      ("2027-02-14","Domingo, 15:00","Meeting de Paris Indoor en Bercy: una tarde de atletismo de primer nivel con entrada barata.",["2-52"]),
      ("2027-02-14","O bien, gratis","Desfile lunar del distrito 13, si se confirma el día 14: alguna guía apunta al 7 y la fecha oficial sale en enero. Después, Inglaterra–Francia en un pub a las 16:10. No da tiempo a combinarlo con el meeting.",["4-01","1-04"]),
      ("2027-02-14","O bien, 15:00, gratis","Bal Pop' en el Centquatre: baile gratis con swing manouche. Solo lo recoge una agenda: míralo en la web del centro antes de ir.",["x-208"]),
-     ("2027-02-14","Si quieres cena de San Valentín, 19:00","Candlelight en el Grand Rex, una hora de música a la luz de las velas. Encaja después de cualquiera de los tres planes, aunque acaba tarde para un domingo.",["6-77"])])),
+     ("2027-02-14","Extra de San Valentín, 19:00","Candlelight en el Grand Rex, una hora de música a la luz de las velas. Encaja después de cualquiera de los tres planes, aunque acaba tarde para un domingo.",["6-77"])])),
   week=[("Jazz manouche gratis el lunes","6-x37")],
   rain=('El desfile es al aire libre. A cubierto, Bruselas 1900 en el Petit Palais.', '3-10'), free="5-01", study=("Órgano gratis en Saint-Eustache, domingo a las 17:00","6-75")),
  dict(id="f02", label="19–21 feb", name="Ballet y circo", start="2027-02-19", end="2027-02-21",
