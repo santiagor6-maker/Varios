@@ -213,7 +213,8 @@ PRICE={"2-23":"Sin tarifa oficial; referencia: frente al Barcelona, desde 46 €
  "2-04":"Sin publicar. Opening Week 2026: desde unos 15–29 € según la fuente",
  "3-19":"No encontrado para esta muestra",
 }
-PATCH={"x-30":dict(src=["https://www.estiber.com/blog/precios-de-los-forfait-en-grandvalira-2024-2025/","https://www.skiinfo.fr/andorre/grandvalira/forfaits-de-ski.html","https://www.grandvalira.com/en/ski-pass/season-andorra-pass","https://www.grifovacances.com/property/alquiler-estudio-5-18-consuegra-1-estudi-2-pers-150-m-piste-pas-de-la-casa-007582-pas-de-la-casa-13380/","https://pedrous.com/detalle-del-alojamiento/alquiler-estudio-29-residencia-pas-de-la-casa-12058/"]),
+PATCH={"3-74":dict(title="Noche Europea de los Museos"),
+"x-30":dict(src=["https://www.estiber.com/blog/precios-de-los-forfait-en-grandvalira-2024-2025/","https://www.skiinfo.fr/andorre/grandvalira/forfaits-de-ski.html","https://www.grandvalira.com/en/ski-pass/season-andorra-pass","https://www.grifovacances.com/property/alquiler-estudio-5-18-consuegra-1-estudi-2-pers-150-m-piste-pas-de-la-casa-007582-pas-de-la-casa-13380/","https://pedrous.com/detalle-del-alojamiento/alquiler-estudio-29-residencia-pas-de-la-casa-12058/"]),
 "x-31":dict(src=["https://www.lejma.fr/2026/12/13/les-7-laux-hiver-2026-2027-forfaits-wizluge-offres-malines-et-nouveautes-a-connaitre-avant-de-chausser-les-skis/","https://www.forfait2ski.com/les-7-laux/","https://www.mediavacances.com/locations-vacances-les-sept-laux-prapoutel/000a349000/","https://vacances.ski-express.com/vacances-ski/les-granges-des-7-laux-a-prapoutel/res-24762.html"]),
 "6-61":dict(time="15:00 o 18:00, según la fuente",dates_note="Domingo 28 mar (Pascua). Una agenda da las 15:00 e InfoConcert las 18:00: mira la hora en la entrada antes de pagar."),
 "x-137":dict(dates_note="Abre en primavera de 2027; la oficina de turismo dice marzo. El día exacto, el horario y el precio no están publicados."),
