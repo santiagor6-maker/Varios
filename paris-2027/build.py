@@ -40,7 +40,7 @@ prev=None
 for w in P.W:
     if D.date.fromisoformat(w["start"]).weekday() > 5: err.append((w["id"],"bad start"))
     for v in (w.get("variants") or {"":w}).values():
-        for d,m,t,us in v["slots"]:
+        for d,m,t,us,*_ in v["slots"]:
             chk(w["id"]+" "+m,us,d)
             day="lunes martes miércoles jueves viernes sábado domingo".split()[D.date.fromisoformat(d).weekday()]
             if re.match("lunes|martes|miércoles|jueves|viernes|sábado|domingo",m.lower()) and not (day in m.lower()): err.append((w["id"],m,d,day))
@@ -61,6 +61,12 @@ print(len(evs),{l:sum(e["level"]==l for e in evs) for l in "ABCD"}); print(*err,
 evs.sort(key=lambda e:(e["start"],e["end"],e["title"]))
 with open("events.json","w") as f: f.write("[\n"+",\n".join(json.dumps(e,ensure_ascii=False) for e in evs)+"\n]\n")
 # weekday rows: find the day each one happens and sort them by date
+ALTR=re.compile(r"^(O bien|Opcional|Si |Extra|Domingo en París|Día por fijar$)")
+KEEP={"1-30","1-41"}  # undated matches that are the main plan
+for w in P.W:
+    for v in (w.get("variants") or {"":w}).values():
+        s=[(*x[:4],bool(ALTR.search(x[1])) and not KEEP&set(x[3])) for x in v["slots"]]
+        v["slots"]=s
 MON="ene feb mar abr may jun jul ago sep oct nov dic".split()
 def when(w,t,u):
     e=ids[u]; a=D.date.fromisoformat(w["start"]); m=re.search(r"(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) (\d{1,2})\b",t)
@@ -109,7 +115,7 @@ def price(us):
     p=[(short(ids[u]["title"]),ids[u].get("price") or "Gratis") for u in us[:3] if ids[u].get("price") or ids[u].get("free")]
     if len(us)>1: return "\n".join(f"{a}: {b}" for a,b in p)
     return " / ".join(dict.fromkeys(ids[u].get("price") or ("Gratis" if ids[u].get("free") else "") for u in us[:3] if ids[u].get("price") or ids[u].get("free"))).strip(" /")
-ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[12,7,22,56,20,42,32,40,40,40,40])
+ws=sheet("Calendario Semana",["Fecha","Día","Momento","PLAN","REAL","Precio","Desde La Défense (aprox.)","Evento 1","Evento 2","Evento 3","Evento 4"],[17,7,24,56,20,42,32,40,40,40,40])
 def head(t,color=BLUE):
     ws.append([t]); r=ws.max_row; ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=7)
     c=ws.cell(r,1); c.font=Font(bold=True,size=13 if color==BLUE else 11,color="FFFFFF"); c.fill=PatternFill("solid",fgColor=color); c.alignment=Alignment(vertical="center"); ws.row_dimensions[r].height=24 if color==BLUE else 19
@@ -126,7 +132,10 @@ for n,w in enumerate(P.W):
     for key,v in (vs or {"":w}).items():
         f={"a":"E3F1FB","b":"FFF4D6","":base}[key]
         if vs: head({"a":"Si la nieve es del 14 al 21 de febrero: ","b":"Si la nieve es del 21 al 28 de febrero: "}[key]+v["title"]+" · "+v["budget"],"5B7FC7" if key=="a" else "8A6A10")
-        for d,m,t,us in v["slots"]: line(d,m,t,us,f)
+        for d,m,t,us,alt in v["slots"]:
+            line(d,("Alternativa · " if alt else "")+m,t,us,f)
+            if alt:
+                for c in ws[ws.max_row][:7]: c.font=Font(italic=True,color="55607A")
     g="F4F6FA"
     away=" (solo si estás en París)" if vs else ""
     line(None,"Si llueve"+away,w["rain"][0],[w["rain"][1]],g)

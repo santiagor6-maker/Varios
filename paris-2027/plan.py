@@ -67,9 +67,10 @@ W = [
    ("2027-03-20","Sábado, mediodía","Salón de los Viñadores Independientes en Champerret. Lleva carrito para las botellas y ve comido.",["5-17"]),
    ("2027-03-20","Sábado, noche","PSG–Estrasburgo o Stade Français–Pau, según el día que fije la liga. Si no encajan, clausura de Au Fil des Voix en el Cabaret Sauvage.",["1-22","1-24","x-52"]),
    ("2027-03-21","Domingo, mañana","Brocante de diseño, un mercadillo de antigüedades y vintage, junto a Jussieu.",["5-20"]),
-   ("2027-03-21","Domingo, tarde","Les Folies Gruss, circo con caballos en el Bois de Boulogne: es su penúltimo domingo. Mira el horario. Por menos dinero, cine a 5 € si se confirma el Printemps du Cinéma.",["x-43","6-65"])],
+   ("2027-03-21","Domingo, tarde","Karts, por fin: carreras con karts de verdad y gafas de realidad virtual en EVA, en Montreuil, en metro 9. Reserva la sesión.",["x-11"]),
+   ("2027-03-21","O bien, domingo tarde","Les Folies Gruss, circo con caballos en el Bois de Boulogne: es su penúltimo domingo. Mira el horario. Por menos dinero, cine a 5 € si se confirma el Printemps du Cinéma.",["x-43","6-65"])],
   week=[('Emmet Cohen, piano de jazz, el jueves 25', 'x-73'),("L'Elisir d'amore en la Bastilla desde el 23 de marzo","6-06"),("Paris Basketball–Olimpia Milano el martes 23","2-25"),("Marcel Duchamp en el Grand Palais","3-04")],
-  rain=('En lugar de la brocante, la Alhambra: el Instituto del Mundo Árabe está enfrente.', '3-42'), free="4-08", study=("Coleccionistas en el Hôtel de la Marine, a 20 minutos en metro 1","x-177")),
+  rain=('En lugar de la brocante, la Alhambra: el Instituto del Mundo Árabe está enfrente.', '3-42'), free="4-08", study=("Johanna Calle, artista colombiana, en LE BAL","x-209")),
  dict(id="f07", label="26–29 mar", name="Pascua", start="2027-03-26", end="2027-03-29", budget="desde unos 210 €; 120 € sin Star Wars", title="Pascua: Versalles y Francia–España",
   slots=[
    ("2027-03-26","Viernes, 19:30","L'Elisir d'amore, la ópera más ligera de la temporada.",["6-06"]),
@@ -89,11 +90,10 @@ W = [
    ("2027-04-04","Domingo, tarde","Museo gratis del primer domingo con reserva previa.",["3-66"])],
   week=[("Paris Basketball–FC Barcelona el jueves 8","2-29"),("Aura, luz y música en los Invalides","x-55"),("Champions: posibles cuartos del PSG","1-31")],
   rain=('Después de ver un rato del maratón, Duchamp en el Grand Palais queda junto a los Campos Elíseos.', '3-04'), free="3-63", study=("Paseo corto bajo los cerezos del Jardin des Plantes","4-14")),
- dict(id="f09", label="9–11 abr", name="Maalouf", start="2027-04-09", end="2027-04-11", budget="desde unos 200 €, casi todo por Maalouf; kart aparte", title="Maalouf, baile latino gratis y juegos de mesa",
+ dict(id="f09", label="9–11 abr", name="Maalouf", start="2027-04-09", end="2027-04-11", budget="desde unos 200 €, casi todo por Maalouf", title="Maalouf, baile latino gratis y juegos de mesa",
   slots=[
    ("2027-04-09","Viernes, 20:30","«Por un puñado de dólares» con orquesta en el Grand Rex.",["6-62"]),
    ("2027-04-10","Sábado, 9:30–16:00","Ludiverse en Montreuil: juegos de mesa, rol y miniaturas. Confirma la fecha en su web antes de comprar. Si cambia, hay noche de juegos gratis de La Vie en Jeux todos los miércoles. Sal antes de las 16:00.",["5-32","5-x04"]),
-   ("2027-04-10","Opcional, sábado 16:15","Kart con realidad virtual en EVA, también en Montreuil. Va justo con el concierto: si llegas cansado, déjalo para otro día.",["x-11"]),
    ("2027-04-10","Sábado, 20:00","Ibrahim Maalouf celebra 20 años de directo en la Plenitude Arena, al lado de casa.",["6-x08"]),
    ("2027-04-11","Domingo, mañana","Hanami en el Parc de Sceaux si los cerezos acompañan. En 2026 hizo falta reserva gratuita.",["4-13"]),
    ("2027-04-11","Domingo, 15:00","Bal Pop' en el Centquatre: baile gratis con Eddy y Son Picante, que toca salsa, son cubano y vallenato.",["x-61"]),
@@ -190,15 +190,15 @@ BOOK = [
  ("Abril","Jardines y aviones","Giverny y La Ferté-Alais no han publicado su calendario de 2027.",["7-01","7-12"]),
 ]
 SNOW = [
- dict(name="Les Sept Laux", week="21–28 de febrero", uid="x-31", way="TGV a Grenoble, unas 3 h, y autobús de una hora a Prapoutel (10–12 € por trayecto)", trip="200–400 €", pas="450 €", bed="380–580 € un estudio", total="1.030–1.430 €", miss="Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."),
+ dict(name="Les Sept Laux", week="21–28 de febrero", uid="x-31", way="TGV a Grenoble, unas 3 h, y autobús de una hora a Prapoutel (10–12 € por trayecto)", trip="200–400 €", pas="450 €", bed="400–900 € un estudio", total="1.050–1.750 €", miss="Francia–Escocia y Salsa Atelier. El circo y Billie Holiday caben en otras fechas."),
  dict(name="Sierra Nevada", week="21–28 de febrero", uid="x-32", way="Vuelo a Málaga, unas 2 h 30, y autobús por Granada", trip="250–500 €", pas="620–830 €, a precio de día suelto", bed="600–1.000 € un estudio", total="1.470–2.330 €", miss="Lo mismo que con Les Sept Laux."),
- dict(name="Andorra", week="14–21 de febrero", uid="x-30", way="Tren a Toulouse y autobús, unas 9 h puerta a puerta", trip="350–550 €", pas="725–800 €, según la fecha", bed="600–1.000 € un estudio", total="1.670–2.350 €", miss="Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."),
+ dict(name="Andorra", week="14–21 de febrero", uid="x-30", way="Tren a Toulouse y autobús, unas 9 h puerta a puerta", trip="350–550 €", pas="725–800 €, según la fecha", bed="825–1.000 € un estudio", total="1.900–2.350 €", miss="Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."),
 ]
 # Rough cost for two in euros, (base, with extras), from the weekend budgets; f01-f03 depend on the ski week.
 COST = {"f01":{"a":(0,0),"b":(0,50)},"f02":{"a":(0,0),"b":(140,140)},"f03":{"a":(150,240),"b":(90,90)},"f04":(45,45),"f05":(155,165),"f06":(145,180),"f07":(120,210),"f08":(20,20),"f09":(200,200),
  "f10":(600,1000),"f11":(225,225),"f12":(170,170),"f13":(300,620),"f14":(195,195),"f15":(140,250),"f16":(140,140)}
 SNOWTIP = "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte."
-SNOWNOTE = "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Las dos webs de Les Sept Laux no aclaran la temporada, y la oficial no se pudo abrir. El alojamiento se compara siempre como estudio para dos, y es estimación mía: un estudio en Pas de la Casa salía desde 469 € en enero, fuera de vacaciones. Comprueba el precio de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos."
+SNOWNOTE = "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Las dos webs de Les Sept Laux no aclaran la temporada, y la oficial no se pudo abrir. El alojamiento se compara siempre como estudio para dos. En Pas de la Casa vi dos estudios a 826 y 847 € para esas semanas de febrero. En Les Sept Laux los anuncios de particulares piden de 400 a 550 €, sin fecha, y una agencia, 1.608 € para el 20 de febrero: por eso pongo un margen amplio. Sin contar la cama, Les Sept Laux cuesta unos 425 a 500 € menos, así que sale más barato mientras el estudio no pase de unos 1.300 €. En Sierra Nevada el alojamiento es estimación mía. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos."
 JUNE = [
  ("Suiza, del 19 al 26","Trenes de montaña ya abiertos y menos riesgo de nieve; el Tour de Suisse pasa por Andermatt el 19.",["7-49","7-46"]),
  ("Costa atlántica en coche","Puy du Fou de noche el viernes 18, y Burdeos el sábado 19 con una semifinal de rugby.",["7-45","1-62"]),
