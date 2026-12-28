@@ -80,7 +80,7 @@ def sheet(name,head,widths,filt=True):
 def add(ws,vals,fill=None,bold=False,h=None):
     ws.append([v[0] if isinstance(v,tuple) else v for v in vals]); r=ws.max_row; lines=1
     for i,v in enumerate(vals):
-        c=ws.cell(r,i+1); c.alignment=Alignment(vertical="top",wrap_text=True,indent=1 if i else 0); c.border=Border(bottom=thin,right=thin); c.font=Font(bold=bold)
+        c=ws.cell(r,i+1); c.alignment=Alignment(vertical="top",horizontal="left",wrap_text=True,indent=1 if i else 0); c.border=Border(bottom=thin,right=thin); c.font=Font(bold=bold)
         if fill: c.fill=PatternFill("solid",fgColor=fill)
         if isinstance(v,tuple): c.hyperlink=v[1]; c.font=Font(color=LINK,underline="single")
         if isinstance(c.value,D.date): c.number_format="dd/mm/yyyy"; c.alignment=Alignment(vertical="top",horizontal="left")
@@ -147,7 +147,7 @@ dv=DataValidation(type="list",formula1='"Sí,No,No hace falta"',allow_blank=True
 ws=sheet("Lista pendiente",["Actividad","Propuesta","REAL","Enlace 1","Enlace 2","Enlace 3"],[28,60,22,36,36,36])
 for a,b_,us,l,w in P.WISH: add(ws,[a,b_,""]+([(l[0],l[1])]+[""]*2 if l and not us else evs3(us,3)))
 for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
-dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT])
+dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT]+[e for e in evs if e["category"]=="practico" and not e.get("june") and e["id"] not in P.PRACT])
 from openpyxl.worksheet.page import PageMargins
 for ws in wb:  # print only the columns that matter on paper: A4 landscape
     last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"H"}.get(ws.title,"I")

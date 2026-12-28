@@ -63,8 +63,8 @@
     },
     "week": [
      [
-      "Órgano gratis en Saint-Eustache, domingo a las 17:00",
-      "6-75"
+      "Candlelight de San Valentín en el Grand Rex, domingo a las 19:00",
+      "6-77"
      ],
      [
       "Jazz manouche gratis el lunes",
@@ -77,8 +77,8 @@
     ],
     "free": "5-01",
     "study": [
-     "Una hora de velas y música en el Grand Rex",
-     "6-77"
+     "Órgano gratis en Saint-Eustache, domingo a las 17:00",
+     "6-75"
     ]
    },
    {
@@ -195,7 +195,7 @@
     "end": "2027-02-28",
     "variants": {
      "a": {
-      "budget": "desde unos 185 € sin contar Vallotton, con tarifa por publicar; más el PSG: 90 € a precio de referencia, y Lens costará más",
+      "budget": "desde unos 150 € sin contar Vallotton, con tarifa por publicar; más el PSG: 90 € a precio de referencia, y Lens costará más",
       "title": "Billie Holiday, circo y PSG–Lens",
       "slots": [
        [
@@ -354,6 +354,14 @@
       ]
      ],
      [
+      "2027-03-06",
+      "O bien, sábado",
+      "Boléro del Béjart Ballet en La Seine Musicale, hasta el domingo. Si el fútbol no te cuadra, es el mejor plan de la noche; no está en el presupuesto.",
+      [
+       "x-185"
+      ]
+     ],
+     [
       "2027-03-07",
       "Domingo, primera hora",
       "Versalles gratis por última vez en la temporada, con franja reservada. Primero el palacio y, desde las 12:00, el Petit Trianon: es el último día de la muestra de Sofia Coppola.",
@@ -373,8 +381,8 @@
     ],
     "week": [
      [
-      "L'Avare en la Comédie-Française, hasta el martes 9",
-      "x-143"
+      "Circo aéreo sin palabras: La Chute des Anges, hasta el 21",
+      "x-201"
      ],
      [
       "Orchestra Baobab, el miércoles 10 en el Casino de Paris",
@@ -594,8 +602,8 @@
      ],
      [
       "2027-03-28",
-      "Domingo, 15:00",
-      "Star Wars con orquesta en directo en el Zénith, 50 años después del estreno. Confirma la hora. Ve en metro 1 y 5: ese fin de semana el RER E no cruza París. Esa madrugada se adelanta el reloj.",
+      "Domingo, 15:00 o 18:00",
+      "Star Wars con orquesta en directo en el Zénith, 50 años después del estreno. Las fuentes no coinciden en la hora: si es a las 18:00, acaba hacia las 20:30 y no llegas al partido, así que elige uno de los dos. Ve en metro 1 y 5: ese fin de semana el RER E no cruza París. Esa madrugada se adelanta el reloj.",
       [
        "6-61",
        "7-56",
@@ -902,8 +910,8 @@
     ],
     "free": "x-56",
     "study": [
-     "Paris Racket Playground: probar palas y raquetas",
-     "5-35"
+     "Arte urbano gratis en un barco junto al puente de los Inválidos",
+     "x-162"
     ]
    },
    {
@@ -1200,6 +1208,10 @@
     ],
     "week": [
      [
+      "Ricardo Arjona en L'Olympia, miércoles 19: confirma la fecha y reserva pronto",
+      "x-184"
+     ],
+     [
       "Resto de la Opening Week, hasta el viernes 21",
       "2-03"
      ],
@@ -1491,6 +1503,14 @@
      "6-24",
      "6-50",
      "6-19"
+    ]
+   ],
+   [
+    "Ya, en cuanto lo confirmes",
+    "Ricardo Arjona en L'Olympia, 19 de mayo",
+    "Solo lo recoge una agenda, desde 101,50 €. Compruébalo en la web de la sala y compra solo allí.",
+    [
+     "x-184"
     ]
    ],
    [
