@@ -1,5 +1,89 @@
 [
  {
+  "cost": {
+   "f01": {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     0,
+     50
+    ]
+   },
+   "f02": {
+    "a": [
+     0,
+     0
+    ],
+    "b": [
+     140,
+     140
+    ]
+   },
+   "f03": {
+    "a": [
+     150,
+     240
+    ],
+    "b": [
+     90,
+     90
+    ]
+   },
+   "f04": [
+    45,
+    45
+   ],
+   "f05": [
+    155,
+    165
+   ],
+   "f06": [
+    145,
+    180
+   ],
+   "f07": [
+    120,
+    210
+   ],
+   "f08": [
+    20,
+    20
+   ],
+   "f09": [
+    200,
+    200
+   ],
+   "f10": [
+    600,
+    1000
+   ],
+   "f11": [
+    225,
+    225
+   ],
+   "f12": [
+    170,
+    170
+   ],
+   "f13": [
+    300,
+    620
+   ],
+   "f14": [
+    195,
+    195
+   ],
+   "f15": [
+    140,
+    250
+   ],
+   "f16": [
+    140,
+    140
+   ]
+  },
   "w": [
    {
     "id": "f01",
@@ -57,15 +141,27 @@
          "4-01",
          "1-04"
         ]
+       ],
+       [
+        "2027-02-14",
+        "O bien, 15:00, gratis",
+        "Bal Pop' en el Centquatre: baile gratis con swing manouche. Solo lo recoge una agenda: míralo en la web del centro antes de ir.",
+        [
+         "x-208"
+        ]
+       ],
+       [
+        "2027-02-14",
+        "Si quieres cena de San Valentín, 19:00",
+        "Candlelight en el Grand Rex, una hora de música a la luz de las velas. Encaja después de cualquiera de los tres planes, aunque acaba tarde para un domingo.",
+        [
+         "6-77"
+        ]
        ]
       ]
      }
     },
     "week": [
-     [
-      "Candlelight de San Valentín en el Grand Rex, domingo a las 19:00",
-      "6-77"
-     ],
      [
       "Jazz manouche gratis el lunes",
       "6-x37"
@@ -96,7 +192,7 @@
       "slots": [
        [
         "2027-02-19",
-        "Viernes y sábado",
+        "Viernes 19 y sábado 20",
         "Últimos días en Andorra.",
         []
        ],
@@ -161,16 +257,16 @@
     },
     "week": [
      [
-      "Ezra Collective, jazz para bailar, el miércoles 24 en el Zénith",
-      "x-138"
-     ],
-     [
       "Werther en la Bastilla el 22 o el 25 de febrero",
       "6-01"
      ],
      [
       "Órgano en Notre-Dame el martes 23",
       "6-70"
+     ],
+     [
+      "Ezra Collective, jazz para bailar, el miércoles 24 en el Zénith",
+      "x-138"
      ],
      [
       "La Fondation Cartier, nueva sede frente al Louvre: Mahama termina el 28",
@@ -292,20 +388,20 @@
     },
     "week": [
      [
-      "Chris Potter, saxo de jazz, el miércoles 3",
-      "x-71"
+      "Salón de la Agricultura, mejor martes o jueves",
+      "5-06"
      ],
      [
       "Filarmónica Joven de Colombia el martes 2",
       "6-x04"
      ],
      [
-      "Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €. Vuelve en metro 14 y 1, porque esa noche el RER A central cierra a las 23:00",
-      "2-40"
+      "Chris Potter, saxo de jazz, el miércoles 3",
+      "x-71"
      ],
      [
-      "Salón de la Agricultura, mejor martes o jueves",
-      "5-06"
+      "Balonmano: PSG–Füchse Berlin el miércoles 3, desde 10 €. Vuelve en metro 14 y 1, porque esa noche el RER A central cierra a las 23:00",
+      "2-40"
      ]
     ],
     "rain": [
@@ -385,16 +481,8 @@
       "x-201"
      ],
      [
-      "Orchestra Baobab, el miércoles 10 en el Casino de Paris",
-      "x-100"
-     ],
-     [
       "Au Fil des Voix, músicas del mundo del 8 al 20",
       "x-50"
-     ],
-     [
-      "Paris Basketball–Panathinaikos el jueves 11",
-      "2-23"
      ],
      [
       "El anillo del nibelungo, por jornadas",
@@ -403,6 +491,14 @@
      [
       "Champions: posible partido del PSG en casa",
       "1-21"
+     ],
+     [
+      "Orchestra Baobab, el miércoles 10 en el Casino de Paris",
+      "x-100"
+     ],
+     [
+      "Paris Basketball–Panathinaikos el jueves 11",
+      "2-23"
      ]
     ],
     "rain": [
@@ -467,12 +563,12 @@
       "7-20"
      ],
      [
-      "Banlieues Bleues, jazz hasta el 2 de abril",
-      "6-67"
-     ],
-     [
       "San Patricio, miércoles 17",
       "4-07"
+     ],
+     [
+      "Banlieues Bleues, jazz hasta el 2 de abril",
+      "6-67"
      ]
     ],
     "rain": [
@@ -540,16 +636,16 @@
     ],
     "week": [
      [
-      "Emmet Cohen, piano de jazz, el jueves 25",
-      "x-73"
-     ],
-     [
       "L'Elisir d'amore en la Bastilla desde el 23 de marzo",
       "6-06"
      ],
      [
       "Paris Basketball–Olimpia Milano el martes 23",
       "2-25"
+     ],
+     [
+      "Emmet Cohen, piano de jazz, el jueves 25",
+      "x-73"
      ],
      [
       "Marcel Duchamp en el Grand Palais",
@@ -562,8 +658,8 @@
     ],
     "free": "4-08",
     "study": [
-     "Mande-Jazz Ensemble, sábado a las 20:00",
-     "6-x06"
+     "Coleccionistas en el Hôtel de la Marine, a 20 minutos en metro 1",
+     "x-177"
     ]
    },
    {
@@ -630,10 +726,6 @@
     ],
     "week": [
      [
-      "Estreno del Centre Pompidou Francilien en Massy, con el día por anunciar",
-      "x-137"
-     ],
-     [
       "CLaP, cine latinoamericano, desde el martes 30",
       "x-70"
      ],
@@ -646,6 +738,10 @@
       "6-31"
      ],
      [
+      "Estreno del Centre Pompidou Francilien en Massy, con el día por anunciar",
+      "x-137"
+     ],
+     [
       "La Orangerie celebra su centenario desde el 31",
       "3-08"
      ]
@@ -656,8 +752,8 @@
     ],
     "free": "x-162",
     "study": [
-     "Chaplin con orquesta, sábado a las 16:00",
-     "6-x07"
+     "Józef Czapski en el Museo de Arte Moderno",
+     "3-14"
     ]
    },
    {
@@ -714,16 +810,16 @@
     ],
     "week": [
      [
+      "Champions: posibles cuartos del PSG",
+      "1-31"
+     ],
+     [
       "Paris Basketball–FC Barcelona el jueves 8",
       "2-29"
      ],
      [
       "Aura, luz y música en los Invalides",
       "x-55"
-     ],
-     [
-      "Champions: posibles cuartos del PSG",
-      "1-31"
      ]
     ],
     "rain": [
@@ -814,12 +910,12 @@
       "6-19"
      ],
      [
-      "Giverny entre semana, a primera hora",
-      "7-01"
-     ],
-     [
       "Amazonas, en el Louvre desde el 14",
       "3-02"
+     ],
+     [
+      "Giverny entre semana, a primera hora",
+      "7-01"
      ]
     ],
     "rain": [
@@ -892,16 +988,16 @@
       "x-149"
      ],
      [
+      "Salto ecuestre en Fontainebleau, entrada libre",
+      "2-54"
+     ],
+     [
       "Lucía La Bronce, flamenco en Suresnes, el jueves 22",
       "x-64"
      ],
      [
       "The Broad en la Fondation Louis Vuitton desde el 21",
       "3-x01"
-     ],
-     [
-      "Salto ecuestre en Fontainebleau, entrada libre",
-      "2-54"
      ]
     ],
     "rain": [
@@ -957,6 +1053,14 @@
       ]
      ],
      [
+      "2027-04-24",
+      "O bien, sábado 19:00",
+      "Elba Ramalho, forró brasileño para bailar, en el New Morning.",
+      [
+       "6-53"
+      ]
+     ],
+     [
       "2027-04-25",
       "Domingo",
       "Último día del CSI 5* de salto en Fontainebleau, con entrada libre. Ya conoces la ciudad; esta vez vas por los caballos y el Napoleón de LEGO. Segunda vuelta electoral esa tarde.",
@@ -969,16 +1073,16 @@
     ],
     "week": [
      [
-      "Chucho Valdés en el Châtelet, miércoles 28: el concierto de la semana",
-      "x-58"
-     ],
-     [
       "Joyaux, de Balanchine, martes 27 o jueves 29",
       "6-09"
      ],
      [
       "Notre-Dame: música francesa el martes 27",
       "6-73"
+     ],
+     [
+      "Chucho Valdés en el Châtelet, miércoles 28: el concierto de la semana",
+      "x-58"
      ],
      [
       "El Gran Trianón de Luis XIV",
@@ -991,8 +1095,8 @@
     ],
     "free": "5-38",
     "study": [
-     "Elba Ramalho, sábado a las 19:00",
-     "6-53"
+     "Lucy McKenzie en el Palais Galliera, desde el sábado",
+     "3-18"
     ]
    },
    {
@@ -1040,6 +1144,14 @@
     ],
     "week": [
      [
+      "Champions: posibles semifinales del PSG",
+      "1-42"
+     ],
+     [
+      "John Legend en L'Olympia, 3 y 4 de mayo",
+      "6-x32"
+     ],
+     [
       "La Salida, ballet flamenco, el martes 4",
       "x-63"
      ],
@@ -1048,16 +1160,8 @@
       "6-45"
      ],
      [
-      "John Legend en L'Olympia, 3 y 4 de mayo",
-      "6-x32"
-     ],
-     [
       "Kinky Boots, hasta el domingo 9",
       "x-53"
-     ],
-     [
-      "Champions: posibles semifinales del PSG",
-      "1-42"
      ]
     ],
     "rain": [
@@ -1118,6 +1222,10 @@
     ],
     "week": [
      [
+      "Vivaldi y hip-hop, 10, 11 o 13 de mayo",
+      "6-28"
+     ],
+     [
       "Molière y Lully en el teatro del Palacio de Versalles, del 11 al 16",
       "x-142"
      ],
@@ -1132,10 +1240,6 @@
      [
       "Disneyland: entre semana, mejor que en puente",
       "7-11"
-     ],
-     [
-      "Vivaldi y hip-hop, 10, 11 o 13 de mayo",
-      "6-28"
      ],
      [
       "Colección Bemberg en el Grand Palais",
@@ -1208,20 +1312,20 @@
     ],
     "week": [
      [
-      "Ricardo Arjona en L'Olympia, miércoles 19: confirma la fecha y reserva pronto",
-      "x-184"
-     ],
-     [
       "Resto de la Opening Week, hasta el viernes 21",
       "2-03"
      ],
      [
-      "JeuXdi en Longchamp, jueves 20",
-      "2-x02"
-     ],
-     [
       "Jazz à Saint-Germain-des-Prés",
       "6-68"
+     ],
+     [
+      "Ricardo Arjona en L'Olympia, miércoles 19: confirma la fecha y reserva pronto",
+      "x-184"
+     ],
+     [
+      "JeuXdi en Longchamp, jueves 20",
+      "2-x02"
      ]
     ],
     "rain": [
@@ -1313,16 +1417,16 @@
       "6-54"
      ],
      [
-      "Circulation(s), fotografía en el CENTQUATRE",
-      "x-38"
-     ],
-     [
       "The Tokyo Ballet en Garnier, del 26 al 29",
       "6-12"
      ],
      [
       "JeuXdi, jueves 27",
       "2-x02"
+     ],
+     [
+      "Circulation(s), fotografía en el CENTQUATRE",
+      "x-38"
      ]
     ],
     "rain": [
@@ -1404,8 +1508,8 @@
     ],
     "free": "4-x12",
     "study": [
-     "Grande Tablée de Pigalle, viernes",
-     "4-24"
+     "Fotografía en el Musée de la Vie romantique",
+     "x-178"
     ]
    }
   ],
@@ -1428,7 +1532,7 @@
     "way": "Vuelo a Málaga, unas 2 h 30, y autobús por Granada",
     "trip": "250–500 €",
     "pas": "620–830 €, a precio de día suelto",
-    "bed": "600–1.000 €",
+    "bed": "600–1.000 € un estudio",
     "total": "1.470–2.330 €",
     "miss": "Lo mismo que con Les Sept Laux."
    },
@@ -1439,13 +1543,13 @@
     "way": "Tren a Toulouse y autobús, unas 9 h puerta a puerta",
     "trip": "350–550 €",
     "pas": "725–800 €, según la fecha",
-    "bed": "600–1.000 €",
+    "bed": "600–1.000 € un estudio",
     "total": "1.670–2.350 €",
     "miss": "Meeting de atletismo, desfile lunar y el fin de semana de ballet. Sales al día siguiente de aterrizar."
    }
   ],
   "tip": "Mi recomendación: Les Sept Laux, del 21 al 28. Es el viaje más corto y barato, y te deja una semana para instalarte.",
-  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Los precios de alojamiento son estimación mía: comprueba el de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos.",
+  "note": "Totales para dos: 7 noches, 6 días de forfait y transporte, sin material ni comidas. Forfaits: Les Sept Laux, 225 € por persona según dos webs; Andorra, entre 362 y 396 € según dos webs, con precio que cambia cada día. Las dos webs de Les Sept Laux no aclaran la temporada, y la oficial no se pudo abrir. El alojamiento se compara siempre como estudio para dos, y es estimación mía: un estudio en Pas de la Casa salía desde 469 € en enero, fuera de vacaciones. Comprueba el precio de tus fechas. Muchos apartamentos franceses se alquilan de sábado a sábado: mira también del 20 al 27, aunque pierdas la tarde de circo. No elijas semana por Francia–Escocia: la federación no tenía entradas de venta general en diciembre, así que consigue antes la tuya. En las dos semanas hay vacaciones escolares en dos zonas de Francia, y Málaga suele tener la Semana Blanca a finales de febrero, así que Sierra Nevada también puede estar llena. Antes de pagar, comprueba que tu pareja no tenga esa semana exámenes ni clases obligatorias: son cinco días lectivos.",
   "june": [
    [
     "Suiza, del 19 al 26",
@@ -1499,7 +1603,6 @@
      "x-58",
      "x-100",
      "6-x04",
-     "x-59",
      "6-24",
      "6-50",
      "6-19"
@@ -1507,10 +1610,11 @@
    ],
    [
     "Ya, en cuanto lo confirmes",
-    "Ricardo Arjona en L'Olympia, 19 de mayo",
-    "Solo lo recoge una agenda, desde 101,50 €. Compruébalo en la web de la sala y compra solo allí.",
+    "Ricardo Arjona y Cumbia Ya!",
+    "Pregunta la fecha a la sala antes de pagar: a L'Olympia por Arjona, que solo recoge una agenda, y al Studio de l'Ermitage por Cumbia Ya!, que caben unas 250 personas.",
     [
-     "x-184"
+     "x-184",
+     "x-59"
     ]
    ],
    [

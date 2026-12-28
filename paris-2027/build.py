@@ -60,7 +60,19 @@ for e in evs:
 print(len(evs),{l:sum(e["level"]==l for e in evs) for l in "ABCD"}); print(*err,sep="\n")
 evs.sort(key=lambda e:(e["start"],e["end"],e["title"]))
 with open("events.json","w") as f: f.write("[\n"+",\n".join(json.dumps(e,ensure_ascii=False) for e in evs)+"\n]\n")
-json.dump([dict(w=P.W,snow=P.SNOW,tip=P.SNOWTIP,note=P.SNOWNOTE,june=P.JUNE,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
+# weekday rows: find the day each one happens and sort them by date
+MON="ene feb mar abr may jun jul ago sep oct nov dic".split()
+def when(w,t,u):
+    e=ids[u]; a=D.date.fromisoformat(w["start"]); m=re.search(r"(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) (\d{1,2})\b",t)
+    day=lambda d: next(x for x in (a+D.timedelta(n) for n in range(28)) if x.day==int(d))
+    two=re.search(r"(?<!, )\b(\d{1,2}) o (?:el |jueves )?(\d{1,2})",t)
+    if two: return day(two[1]),day(two[2])
+    if m and not re.search(r"\b(?:hasta|desde)\b[^:;]*"+re.escape(m[0]),t): return day(m[1]),day(m[1])
+    s,f=D.date.fromisoformat(e["start"]),D.date.fromisoformat(e["end"])
+    return s,f
+for w in P.W:
+    w["week"].sort(key=lambda x:(lambda s,f:(1,f) if (f-s).days>21 else (0,max(s,D.date.fromisoformat(w["end"]))))(*when(w,*x)))
+json.dump([dict(cost=P.COST,w=P.W,snow=P.SNOW,tip=P.SNOWTIP,note=P.SNOWNOTE,june=P.JUNE,book=P.BOOK,wish=P.WISH,pract=P.PRACT)],open("plan.json","w"),ensure_ascii=False,indent=1)
 
 # --- workbook, same layout as the previous agenda, expanded ---
 from openpyxl import Workbook
@@ -119,9 +131,20 @@ for n,w in enumerate(P.W):
     away=" (solo si estás en París)" if vs else ""
     line(None,"Si llueve"+away,w["rain"][0],[w["rain"][1]],g)
     line(None,"Gratis"+away,w.get("freetext") or ids[w["free"]].get("why",""),[w["free"]],g)
-    line(None,"Si toca estudiar"+away,w["study"][0]+".",[w["study"][1]],g)
-    for t,u in w["week"]: line(None,w.get("weekname","Entre semana, después")+away,t+".",[u],g)
-cal=ws; ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Te pierdes","Enlace"],[18,20,18,16,24,22,38,40,34])
+    line(None,"Si toca estudiar (visita corta)"+away,w["study"][0]+".",[w["study"][1]],g)
+    for t,u in w["week"]:
+        a,z=when(w,t,u); line(a.isoformat() if a==z else None,w.get("weekname","Entre semana, después")+away,t+".",[u],g)
+        if a!=z: ws.cell(ws.max_row,1).value=f"{a.day} o {z.day} {MON[z.month-1]}" if re.search(r"(?<!, )\b\d{1,2} o (?:el |jueves )?\d",t) else (f"{a.day} {MON[a.month-1]} a " if a>=D.date.fromisoformat(w["start"]) else "hasta ")+f"{z.day} {MON[z.month-1]}"
+def cost(w,k):
+    c=P.COST[w["id"]]; return c[k] if isinstance(c,dict) else c
+cal=ws; ws=sheet("Presupuesto",["Fin de semana","Plan","Base, para dos (€)","Con extras, para dos (€)","Qué cubre"],[16,50,20,24,80])
+for w in P.W:
+    v=(w.get("variants") or {}).get("b",w); a,z=cost(w,"b"); add(ws,[w["label"],v["title"],a,z,v.get("budget") or w.get("budget","")])
+n=ws.max_row
+add(ws,["Total","16 fines de semana, con la nieve del 21 al 28",f"=SUM(C2:C{n})",f"=SUM(D2:D{n})","Entradas con precio conocido. Holanda y el Loira incluyen tren, hotel y comidas; el resto, no."],"E3EAFB",True)
+add(ws,["Nieve aparte","Les Sept Laux, 7 noches",*[int(x.replace(".","")) for x in re.findall(r"[\d.]+",P.SNOW[0]["total"])],"Viaje, forfaits y estudio para dos; sin material ni comidas."],"FFF4D6")
+add(ws,["Si eliges Andorra","Los fines de semana suman "+str(sum(cost(w,"a")[0] for w in P.W))+" a "+str(sum(cost(w,"a")[1] for w in P.W))+" €",*[int(x.replace(".","")) for x in re.findall(r"[\d.]+",P.SNOW[2]["total"])],"Coste de la semana de nieve en Andorra."],"E3F1FB")
+ws=sheet("Nieve",["Destino","Semana","Total para dos","Transporte","Forfaits","Alojamiento","Cómo se llega","Te pierdes","Enlace"],[18,20,18,16,24,22,38,40,34])
 for x in P.SNOW: add(ws,[x["name"],x["week"],x["total"],x["trip"],x["pas"],x["bed"],x["way"],x["miss"],evs3([x["uid"]],1)[0]])
 for t in [P.SNOWTIP]+re.split(r"(?<=[.]) (?=Forfaits|Los precios|Muchos|No elijas|En las dos|Antes de pagar)",P.SNOWNOTE):
     ws.append([t]); ws.merge_cells(start_row=ws.max_row,start_column=1,end_row=ws.max_row,end_column=8); c=ws.cell(ws.max_row,1); c.alignment=Alignment(wrap_text=True,vertical="top"); ws.row_dimensions[ws.max_row].height=15*(-(-len(t)//180))+5
@@ -150,7 +173,7 @@ for a,b_,us in P.JUNE: add(ws,["Junio: "+a,b_,""]+evs3(us,3))
 dump("Junio",[e for e in evs if e.get("june")]); dump("Práctico",[ids[u] for u in P.PRACT]+[e for e in evs if e["category"]=="practico" and not e.get("june") and e["id"] not in P.PRACT])
 from openpyxl.worksheet.page import PageMargins
 for ws in wb:  # print only the columns that matter on paper: A4 landscape
-    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"H"}.get(ws.title,"I")
+    last={"Calendario Semana":"G","Reservas":"G","Lista pendiente":"C","Nieve":"H","Presupuesto":"E"}.get(ws.title,"I")
     ws.print_area=f"A1:{last}{ws.max_row}"; ws.page_setup.paperSize=9; ws.page_margins=PageMargins(.3,.3,.4,.4,.2,.2); ws.oddFooter.center.text="&A · &P de &N"
 wb["Calendario Semana"].column_dimensions["D"].width=60
 wb.save("agenda-paris-2027.xlsx")
